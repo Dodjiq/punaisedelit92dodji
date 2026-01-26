@@ -274,6 +274,76 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* ===== TEAM SECTION ===== */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Images */}
+            <div className="grid grid-cols-2 gap-4">
+              <div className="space-y-4">
+                <img 
+                  src={BRAND.images.teamPortrait} 
+                  alt="Équipe Expert Punaise 92 - Techniciens certifiés"
+                  className="rounded-2xl w-full h-64 object-cover shadow-lg"
+                />
+                <img 
+                  src={BRAND.images.teamAction} 
+                  alt="Traitement thermique HugeTri400 en action"
+                  className="rounded-2xl w-full h-48 object-cover shadow-lg"
+                />
+              </div>
+              <div className="pt-8">
+                <img 
+                  src={BRAND.images.teamVehicle} 
+                  alt="Véhicule Le Congélo Thermique - Intervention discrète"
+                  className="rounded-2xl w-full h-80 object-cover shadow-lg"
+                />
+              </div>
+            </div>
+
+            {/* Content */}
+            <div>
+              <span className="text-[#10B981] font-semibold text-sm uppercase tracking-wider">Notre équipe</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-6">
+                Des experts certifiés à votre service
+              </h2>
+              <p className="text-gray-600 mb-6">
+                Notre équipe de techniciens est formée aux dernières techniques de traitement thermique. 
+                Équipés du matériel <strong>HugeTri400</strong>, ils interviennent avec professionnalisme 
+                et discrétion dans tout le département des Hauts-de-Seine.
+              </p>
+              
+              <div className="space-y-4">
+                {[
+                  { title: 'Formation certifiée', desc: '120h de formation initiale + recyclages annuels' },
+                  { title: 'Véhicules banalisés', desc: 'Discrétion totale pour préserver votre image' },
+                  { title: 'Matériel professionnel', desc: 'Technologie HugeTri400 dernière génération' }
+                ].map((item, i) => (
+                  <div key={i} className="flex items-start gap-4">
+                    <div className="w-8 h-8 bg-[#10B981]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="w-5 h-5 text-[#10B981]" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-[#1A1A2E]">{item.title}</h4>
+                      <p className="text-sm text-gray-600">{item.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-8">
+                <Link to="/certifications">
+                  <Button className="bg-[#0066B3] hover:bg-[#004A82] text-white">
+                    Voir nos certifications
+                    <ArrowRight className="w-4 h-4 ml-2" />
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ===== TESTIMONIALS SECTION ===== */}
       <section className="py-16 md:py-24 bg-gray-50">
         <div className="container mx-auto px-4">
