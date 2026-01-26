@@ -20,7 +20,13 @@ export const BRAND = {
   process: "Multi AIR-AIR°",
   tempRange: "58°C - 88°C",
   logoUrl: "https://customer-assets.emergentagent.com/job_44634b46-d697-4497-85f9-4b294cdc06d0/artifacts/4dwe9buq_imageskjhgf.png",
-  logoAlt: "https://customer-assets.emergentagent.com/job_44634b46-d697-4497-85f9-4b294cdc06d0/artifacts/to6px955_images.png"
+  logoAlt: "https://customer-assets.emergentagent.com/job_44634b46-d697-4497-85f9-4b294cdc06d0/artifacts/to6px955_images.png",
+  // Photos équipe et matériel
+  images: {
+    teamVehicle: "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/24wbvae1_Remove_the_street_202601262135.jpeg",
+    teamPortrait: "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/go65nmnt_Theres_a_bear_202601262131.jpeg",
+    teamAction: "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/4u52oozv_Remove_the_bear_202601262156.jpeg"
+  }
 };
 
 export const STATS = {
