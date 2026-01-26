@@ -51,8 +51,20 @@ const VilleDetailPage = () => {
       </div>
 
       {/* Hero */}
-      <section className={`relative py-16 md:py-20 ${riskStyle.light}`}>
-        <div className="container mx-auto px-4">
+      <section className={`relative py-16 md:py-20 ${riskStyle.light} overflow-hidden`}>
+        {/* Background City Image */}
+        {city.image && (
+          <div className="absolute inset-0 z-0">
+            <img 
+              src={city.image} 
+              alt={`${city.name} - Hauts-de-Seine`}
+              className="w-full h-full object-cover opacity-15"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/80" />
+          </div>
+        )}
+        
+        <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl">
             {/* Risk Badge */}
             <div className={`inline-flex items-center gap-2 ${riskStyle.bg} text-white px-4 py-2 rounded-full text-sm font-bold mb-6`}>
