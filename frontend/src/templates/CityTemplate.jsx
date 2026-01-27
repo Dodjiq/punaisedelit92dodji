@@ -495,6 +495,107 @@ const CityTemplate = () => {
         </div>
       </section>
 
+      {/* SECTION INTERVENTIONS & GUIDES */}
+      <section className="py-16 md:py-20 bg-slate-900">
+        <div className="container mx-auto px-4">
+          {/* Header */}
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-10">
+            <div>
+              <h2 className="text-3xl font-bold text-white mb-2">
+                Interventions & Guides à {city_name}
+              </h2>
+              <p className="text-slate-400">
+                Nos dernières interventions et ressources pour {city_name}
+              </p>
+            </div>
+            <Link 
+              to={`/interventions-punaises/${slug}`}
+              className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white px-6 py-3 rounded-full font-medium hover:bg-white/20 transition-all"
+            >
+              Voir tout le hub {city_name}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+
+          <div className="grid lg:grid-cols-3 gap-6">
+            {/* Interventions récentes */}
+            {contentData.interventions.slice(0, 2).map((intervention) => (
+              <Link 
+                key={intervention.intervention_slug}
+                to={`/intervention/${intervention.intervention_slug}`}
+                className="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl overflow-hidden hover:border-[#E31E24]/50 transition-all"
+              >
+                {/* Image Placeholder */}
+                <div className="h-40 bg-gradient-to-br from-slate-700 to-slate-800 relative">
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <Building className="w-10 h-10 text-slate-500" />
+                  </div>
+                  <div className="absolute top-3 right-3">
+                    <span className="bg-[#10B981] text-white text-xs font-bold px-2 py-1 rounded-full">
+                      100%
+                    </span>
+                  </div>
+                  <div className="absolute bottom-3 left-3">
+                    <span className="bg-black/50 backdrop-blur-sm text-white text-xs px-2 py-1 rounded-full flex items-center gap-1">
+                      <MapPin className="w-3 h-3" />
+                      {intervention.city_name}
+                    </span>
+                  </div>
+                </div>
+                <div className="p-5">
+                  <div className="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                    <Calendar className="w-3 h-3" />
+                    {intervention.date_display}
+                  </div>
+                  <h3 className="font-bold text-white group-hover:text-[#E31E24] transition-colors mb-2">
+                    {intervention.titre}
+                  </h3>
+                  <p className="text-sm text-slate-400 line-clamp-2">
+                    {intervention.type_logement}
+                  </p>
+                  <div className="flex items-center gap-1 mt-3">
+                    {[...Array(intervention.temoignage.note)].map((_, i) => (
+                      <Star key={i} className="w-3 h-3 text-yellow-400 fill-yellow-400" />
+                    ))}
+                  </div>
+                </div>
+              </Link>
+            ))}
+
+            {/* Article Guide */}
+            <div className="space-y-4">
+              {contentData.articles_info.slice(0, 2).map((article) => (
+                <Link 
+                  key={article.article_slug}
+                  to={`/guide/${article.article_slug}`}
+                  className="group block bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 hover:border-[#0066B3]/50 transition-all"
+                >
+                  <div className="inline-flex items-center gap-2 bg-[#0066B3]/20 text-[#0066B3] text-xs font-bold px-2 py-1 rounded-full mb-3">
+                    <FileText className="w-3 h-3" />
+                    {article.categorie_label}
+                  </div>
+                  <h3 className="font-bold text-white group-hover:text-[#0066B3] transition-colors mb-2 line-clamp-2">
+                    {article.titre_court}
+                  </h3>
+                  <div className="flex items-center gap-2 text-xs text-slate-500">
+                    <Clock className="w-3 h-3" />
+                    {article.temps_lecture}
+                  </div>
+                </Link>
+              ))}
+              
+              {/* CTA vers tous les guides */}
+              <Link 
+                to={`/interventions-punaises/${slug}`}
+                className="block text-center py-4 text-[#0066B3] font-medium hover:text-white transition-colors"
+              >
+                Voir tous les guides →
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* SECTION FORMULAIRE DEVIS EXPRESS */}
       <section className="py-16 md:py-20 bg-gradient-to-br from-[#0066B3]/5 via-white to-[#10B981]/5">
         <div className="container mx-auto px-4">
