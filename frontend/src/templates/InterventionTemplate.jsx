@@ -133,13 +133,30 @@ const InterventionTemplate = () => {
               </div>
             </div>
 
-            {/* Image Placeholder */}
-            <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-8 aspect-video flex items-center justify-center">
-              <div className="text-center">
-                <Building className="w-16 h-16 text-slate-500 mx-auto mb-4" />
-                <p className="text-slate-400">Photos de l&apos;intervention</p>
-                <p className="text-sm text-slate-500">{type_logement}</p>
-              </div>
+            {/* Image / Slider Avant-Après */}
+            <div>
+              {hasGallery ? (
+                <BeforeAfterSlider 
+                  beforeImage={galleryUrls[0]}
+                  afterImage={galleryUrls[1]}
+                  beforeLabel="Avant"
+                  afterLabel="Après"
+                />
+              ) : imageUrl ? (
+                <DynamicImage 
+                  src={imageUrl}
+                  alt={`Intervention ${titre}`}
+                  aspectRatio="video"
+                  fallbackText={type_logement}
+                />
+              ) : (
+                <DynamicImage 
+                  src={null}
+                  alt={`Intervention ${titre}`}
+                  aspectRatio="video"
+                  fallbackText={type_logement}
+                />
+              )}
             </div>
           </div>
         </div>
