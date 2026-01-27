@@ -13,7 +13,7 @@ export const CityCard = ({ city }) => {
 
   return (
     <Link 
-      to={`/traitement-punaises-de-lit-${city.slug}`}
+      to={`/traitement-punaises-de-lit/${city.slug}`}
       className="group bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl hover:shadow-gray-200/50 hover:-translate-y-1 transition-all duration-300"
     >
       {/* City Image */}
