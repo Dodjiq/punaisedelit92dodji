@@ -69,7 +69,7 @@ const VillesPage = () => {
                 return (
                   <Link 
                     key={city.id}
-                    to={`/traitement-punaises-de-lit-${city.slug}`}
+                    to={`/traitement-punaises-de-lit/${city.slug}`}
                     className="group flex items-center gap-3 p-3 bg-white/10 rounded-lg hover:bg-white/20 transition-colors"
                   >
                     <div className={`w-3 h-3 rounded-full ${riskColors[city.riskLevel]}`} />
