@@ -51,81 +51,94 @@ const VilleDetailPage = () => {
       </div>
 
       {/* Hero */}
-      <section className={`relative py-16 md:py-20 ${riskStyle.light} overflow-hidden`}>
-        {/* Background City Image */}
-        {city.image && (
-          <div className="absolute inset-0 z-0">
-            <img 
-              src={city.image} 
-              alt={`${city.name} - Hauts-de-Seine`}
-              className="w-full h-full object-cover opacity-15"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/80" />
-          </div>
-        )}
-        
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl">
-            {/* Risk Badge */}
-            <div className={`inline-flex items-center gap-2 ${riskStyle.bg} text-white px-4 py-2 rounded-full text-sm font-bold mb-6`}>
-              <AlertTriangle className="w-4 h-4" />
-              Risque d'infestation {city.infestationRisk.toLowerCase()}
+      <section className={`relative py-12 md:py-16 ${riskStyle.light}`}>
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-8 items-center">
+            {/* Content */}
+            <div>
+              {/* Risk Badge */}
+              <div className={`inline-flex items-center gap-2 ${riskStyle.bg} text-white px-4 py-2 rounded-full text-sm font-bold mb-6`}>
+                <AlertTriangle className="w-4 h-4" />
+                Risque d'infestation {city.infestationRisk.toLowerCase()}
+              </div>
+
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A2E] mb-4">
+                Traitement punaises de lit à <span className="text-[#0066B3]">{city.name}</span>
+              </h1>
+
+              <p className="text-lg text-gray-600 mb-6">
+                Expert certifié en élimination de punaises de lit à {city.name} ({city.postalCode}). 
+                Intervention rapide en {city.avgResponseTime}, traitement thermique HugeTri400 garanti 188 jours.
+              </p>
+
+              {/* Quick Stats */}
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+                <div className="bg-white rounded-xl p-3 shadow-sm border border-gray-100">
+                  <Users className="w-4 h-4 text-[#0066B3] mb-1" />
+                  <div className="text-lg font-bold text-[#1A1A2E]">
+                    <AnimatedCounter end={city.population} />
+                  </div>
+                  <div className="text-xs text-gray-500">habitants</div>
+                </div>
+                <div className="bg-white rounded-xl p-3 shadow-sm border border-gray-100">
+                  <MapPin className="w-4 h-4 text-[#E31E24] mb-1" />
+                  <div className="text-lg font-bold text-[#1A1A2E]">
+                    <AnimatedCounter end={city.density} />
+                  </div>
+                  <div className="text-xs text-gray-500">hab/km²</div>
+                </div>
+                <div className="bg-white rounded-xl p-3 shadow-sm border border-gray-100">
+                  <Clock className="w-4 h-4 text-[#10B981] mb-1" />
+                  <div className="text-lg font-bold text-[#1A1A2E]">{city.avgResponseTime}</div>
+                  <div className="text-xs text-gray-500">intervention</div>
+                </div>
+                <div className="bg-white rounded-xl p-3 shadow-sm border border-gray-100">
+                  <CheckCircle className="w-4 h-4 text-orange-500 mb-1" />
+                  <div className="text-lg font-bold text-[#1A1A2E]">
+                    <AnimatedCounter end={city.localInterventions} />
+                  </div>
+                  <div className="text-xs text-gray-500">interventions</div>
+                </div>
+              </div>
+
+              {/* CTA */}
+              <div className="flex flex-wrap gap-3">
+                <a 
+                  href={`tel:${CONTACT.phoneRaw}`}
+                  className="flex items-center gap-2 bg-[#E31E24] hover:bg-[#B91C20] text-white px-5 py-3 rounded-full font-bold transition-all pulse-glow"
+                >
+                  <Phone className="w-5 h-5" />
+                  <span>{CONTACT.phone}</span>
+                </a>
+                <Link to="/devis">
+                  <Button variant="outline" className="h-12 px-5 border-2 border-[#0066B3] text-[#0066B3] hover:bg-[#0066B3] hover:text-white">
+                    Devis gratuit à {city.name}
+                  </Button>
+                </Link>
+              </div>
             </div>
 
-            <h1 className="text-4xl md:text-5xl font-bold text-[#1A1A2E] mb-4">
-              Traitement punaises de lit à <span className="text-[#0066B3]">{city.name}</span>
-            </h1>
-
-            <p className="text-xl text-gray-600 mb-8">
-              Expert certifié en élimination de punaises de lit à {city.name} ({city.postalCode}). 
-              Intervention rapide en {city.avgResponseTime}, traitement thermique HugeTri400 garanti 188 jours.
-            </p>
-
-            {/* Quick Stats */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-              <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
-                <Users className="w-5 h-5 text-[#0066B3] mb-2" />
-                <div className="text-2xl font-bold text-[#1A1A2E]">
-                  <AnimatedCounter end={city.population} />
+            {/* City Image */}
+            {city.image && (
+              <div className="relative">
+                <img 
+                  src={city.image} 
+                  alt={`${city.name} - Hauts-de-Seine 92`}
+                  className="w-full h-72 md:h-96 object-cover rounded-2xl shadow-xl"
+                />
+                <div className="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur-sm rounded-xl p-4">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <div className="font-bold text-[#1A1A2E]">{city.name}</div>
+                      <div className="text-sm text-gray-500">Hauts-de-Seine ({city.postalCode})</div>
+                    </div>
+                    <div className={`${riskStyle.bg} text-white px-3 py-1 rounded-full text-sm font-semibold`}>
+                      {city.infestationRisk}
+                    </div>
+                  </div>
                 </div>
-                <div className="text-xs text-gray-500">habitants</div>
               </div>
-              <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
-                <MapPin className="w-5 h-5 text-[#E31E24] mb-2" />
-                <div className="text-2xl font-bold text-[#1A1A2E]">
-                  <AnimatedCounter end={city.density} />
-                </div>
-                <div className="text-xs text-gray-500">hab/km²</div>
-              </div>
-              <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
-                <Clock className="w-5 h-5 text-[#10B981] mb-2" />
-                <div className="text-2xl font-bold text-[#1A1A2E]">{city.avgResponseTime}</div>
-                <div className="text-xs text-gray-500">intervention</div>
-              </div>
-              <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
-                <CheckCircle className="w-5 h-5 text-orange-500 mb-2" />
-                <div className="text-2xl font-bold text-[#1A1A2E]">
-                  <AnimatedCounter end={city.localInterventions} />
-                </div>
-                <div className="text-xs text-gray-500">interventions</div>
-              </div>
-            </div>
-
-            {/* CTA */}
-            <div className="flex flex-wrap gap-4">
-              <a 
-                href={`tel:${CONTACT.phoneRaw}`}
-                className="flex items-center gap-2 bg-[#E31E24] hover:bg-[#B91C20] text-white px-6 py-3 rounded-full font-bold transition-all pulse-glow"
-              >
-                <Phone className="w-5 h-5" />
-                <span>Appeler : {CONTACT.phone}</span>
-              </a>
-              <Link to="/devis">
-                <Button variant="outline" className="h-12 px-6 border-2 border-[#0066B3] text-[#0066B3] hover:bg-[#0066B3] hover:text-white">
-                  Devis gratuit à {city.name}
-                </Button>
-              </Link>
-            </div>
+            )}
           </div>
         </div>
       </section>
