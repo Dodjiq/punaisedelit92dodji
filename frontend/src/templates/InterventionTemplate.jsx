@@ -1,0 +1,338 @@
+import React from 'react';
+import { Link, useParams, Navigate } from 'react-router-dom';
+import { 
+  Phone, MapPin, Calendar, Clock, Shield, ChevronRight,
+  ArrowLeft, ArrowRight, Home, Star, CheckCircle, Thermometer,
+  Award, User, Building, AlertTriangle
+} from 'lucide-react';
+import { Button } from '../components/ui/button';
+import contentData from '../data/content_data.json';
+import TrustBar from '../components/shared/TrustBar';
+
+// ============================================
+// TEMPLATE INTERVENTION - PAGE PREUVE SOCIALE
+// Design System 2026 High-Tech / Glassmorphism
+// ============================================
+
+const InterventionTemplate = () => {
+  const { slug } = useParams();
+  
+  // Récupération des données de l'intervention
+  const intervention = contentData.interventions.find(i => i.intervention_slug === slug);
+  
+  if (!intervention) {
+    return <Navigate to="/villes" replace />;
+  }
+
+  const {
+    titre,
+    quartier,
+    city_name,
+    city_slug,
+    zip_code,
+    date_display,
+    type_logement,
+    surface,
+    niveau_infestation,
+    technique_utilisee,
+    duree_intervention,
+    resultat,
+    temoignage,
+    tags,
+    seo_title
+  } = intervention;
+
+  // Couleurs selon niveau d'infestation
+  const infestationColors = {
+    'Critique': { bg: 'bg-red-500', text: 'text-red-400', border: 'border-red-500/50' },
+    'Élevé': { bg: 'bg-orange-500', text: 'text-orange-400', border: 'border-orange-500/50' },
+    'Modéré': { bg: 'bg-yellow-500', text: 'text-yellow-400', border: 'border-yellow-500/50' }
+  };
+  const infestationStyle = infestationColors[niveau_infestation] || infestationColors['Modéré'];
+
+  // Autres interventions (pour suggestions)
+  const otherInterventions = contentData.interventions.filter(
+    i => i.intervention_slug !== slug
+  ).slice(0, 2);
+
+  return (
+    <main className="bg-slate-900 min-h-screen">
+      {/* Hero Section */}
+      <section className="relative py-12 md:py-20 overflow-hidden">
+        {/* Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900" />
+        <div className="absolute top-20 right-10 w-72 h-72 bg-[#E31E24]/10 rounded-full blur-3xl" />
+        <div className="absolute bottom-10 left-10 w-56 h-56 bg-[#10B981]/10 rounded-full blur-3xl" />
+
+        <div className="container mx-auto px-4 relative z-10">
+          {/* Breadcrumb */}
+          <nav className="flex items-center gap-2 text-sm text-slate-400 mb-8 flex-wrap">
+            <Link to="/" className="hover:text-white transition-colors">Accueil</Link>
+            <ChevronRight className="w-4 h-4" />
+            <Link to={`/interventions-punaises-${city_slug}`} className="hover:text-white transition-colors">
+              Interventions {city_name}
+            </Link>
+            <ChevronRight className="w-4 h-4" />
+            <span className="text-[#E31E24] truncate">{titre}</span>
+          </nav>
+
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Content */}
+            <div>
+              {/* Badges */}
+              <div className="flex flex-wrap gap-3 mb-6">
+                <div className={`inline-flex items-center gap-2 ${infestationStyle.bg} text-white text-sm font-bold px-4 py-2 rounded-full`}>
+                  <AlertTriangle className="w-4 h-4" />
+                  Infestation {niveau_infestation}
+                </div>
+                <div className="inline-flex items-center gap-2 bg-[#10B981] text-white text-sm font-bold px-4 py-2 rounded-full">
+                  <CheckCircle className="w-4 h-4" />
+                  Succès 100%
+                </div>
+              </div>
+
+              {/* Title */}
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+                {titre}
+              </h1>
+
+              {/* Location & Date */}
+              <div className="flex flex-wrap items-center gap-4 text-slate-300 mb-6">
+                <div className="flex items-center gap-2">
+                  <MapPin className="w-5 h-5 text-[#E31E24]" />
+                  <span>{quartier}, {city_name} ({zip_code})</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Calendar className="w-5 h-5 text-[#0066B3]" />
+                  <span>{date_display}</span>
+                </div>
+              </div>
+
+              {/* Description */}
+              <p className="text-lg text-slate-400 mb-8">
+                Intervention réussie sur un {type_logement.toLowerCase()} avec la technologie {technique_utilisee}. 
+                Éradication totale confirmée, résultat garanti {contentData.site_config.guarantee_days} jours.
+              </p>
+
+              {/* CTA */}
+              <div className="flex flex-wrap gap-4">
+                <a 
+                  href={`tel:${contentData.site_config.phone_raw}`}
+                  className="inline-flex items-center gap-2 bg-gradient-to-r from-[#E31E24] to-[#ff4444] text-white px-8 py-4 rounded-full font-bold pulse-glow hover:shadow-lg hover:shadow-[#E31E24]/30 transition-all"
+                >
+                  <Phone className="w-5 h-5" />
+                  {contentData.site_config.phone}
+                </a>
+              </div>
+            </div>
+
+            {/* Image Placeholder */}
+            <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-8 aspect-video flex items-center justify-center">
+              <div className="text-center">
+                <Building className="w-16 h-16 text-slate-500 mx-auto mb-4" />
+                <p className="text-slate-400">Photos de l'intervention</p>
+                <p className="text-sm text-slate-500">{type_logement}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Bar */}
+      <div className="container mx-auto px-4 -mt-4 relative z-20">
+        <TrustBar variant="dark" />
+      </div>
+
+      {/* Details Section */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-3 gap-8">
+            {/* Main Content */}
+            <div className="lg:col-span-2 space-y-8">
+              {/* Fiche Technique */}
+              <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
+                <h2 className="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                  <Thermometer className="w-6 h-6 text-[#E31E24]" />
+                  Fiche Technique
+                </h2>
+
+                <div className="grid md:grid-cols-2 gap-4">
+                  {[
+                    { label: 'Type de logement', value: type_logement, icon: Home },
+                    { label: 'Surface traitée', value: surface, icon: Building },
+                    { label: 'Niveau d\'infestation', value: niveau_infestation, icon: AlertTriangle },
+                    { label: 'Technique utilisée', value: technique_utilisee, icon: Thermometer },
+                    { label: 'Durée intervention', value: duree_intervention, icon: Clock },
+                    { label: 'Quartier', value: quartier, icon: MapPin }
+                  ].map((item, index) => (
+                    <div key={index} className="bg-white/5 rounded-xl p-4 border border-white/5">
+                      <div className="flex items-center gap-3 mb-2">
+                        <item.icon className="w-4 h-4 text-[#0066B3]" />
+                        <span className="text-sm text-slate-400">{item.label}</span>
+                      </div>
+                      <span className="text-white font-semibold">{item.value}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Résultat */}
+              <div className="bg-gradient-to-r from-[#10B981]/20 to-[#10B981]/5 border border-[#10B981]/30 rounded-2xl p-6 md:p-8">
+                <h2 className="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                  <CheckCircle className="w-6 h-6 text-[#10B981]" />
+                  Résultat
+                </h2>
+                <p className="text-lg text-slate-300">{resultat}</p>
+                <div className="flex items-center gap-2 mt-4 text-[#10B981]">
+                  <Shield className="w-5 h-5" />
+                  <span className="font-semibold">Garantie {contentData.site_config.guarantee_days} jours incluse</span>
+                </div>
+              </div>
+
+              {/* Témoignage */}
+              <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
+                <h2 className="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                  <User className="w-6 h-6 text-[#E31E24]" />
+                  Témoignage Client
+                </h2>
+
+                <blockquote className="relative">
+                  <div className="absolute -top-2 -left-2 text-6xl text-[#E31E24]/20 font-serif">"</div>
+                  <p className="text-lg text-slate-300 italic pl-8 mb-6 leading-relaxed">
+                    {temoignage.texte}
+                  </p>
+                  <footer className="flex items-center justify-between pl-8">
+                    <div>
+                      <cite className="text-white font-semibold not-italic">{temoignage.auteur}</cite>
+                      <div className="text-sm text-slate-500">{city_name}</div>
+                    </div>
+                    <div className="flex">
+                      {[...Array(temoignage.note)].map((_, i) => (
+                        <Star key={i} className="w-5 h-5 text-yellow-400 fill-yellow-400" />
+                      ))}
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+
+              {/* Tags */}
+              <div className="flex flex-wrap gap-2">
+                {tags.map((tag, i) => (
+                  <span key={i} className="bg-white/5 text-slate-300 px-4 py-2 rounded-full text-sm border border-white/10">
+                    #{tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            {/* Sidebar */}
+            <div className="space-y-6">
+              {/* CTA Card */}
+              <div className="bg-gradient-to-br from-[#E31E24] to-[#B91C20] rounded-2xl p-6 text-white sticky top-24">
+                <h3 className="text-xl font-bold mb-4">
+                  Même situation chez vous ?
+                </h3>
+                <p className="text-white/90 text-sm mb-6">
+                  Notre équipe intervient en moins de 2h à {city_name} avec la même technologie HugeTri400™.
+                </p>
+
+                <a 
+                  href={`tel:${contentData.site_config.phone_raw}`}
+                  className="flex items-center justify-center gap-3 bg-white text-[#E31E24] px-6 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition-colors mb-4"
+                >
+                  <Phone className="w-6 h-6" />
+                  {contentData.site_config.phone}
+                </a>
+
+                <Link to="/devis">
+                  <Button variant="outline" className="w-full border-white text-white hover:bg-white hover:text-[#E31E24]">
+                    Demander un devis
+                  </Button>
+                </Link>
+
+                {/* Badges */}
+                <div className="mt-6 pt-6 border-t border-white/20 space-y-3">
+                  <div className="flex items-center gap-2 text-white/80 text-sm">
+                    <Shield className="w-4 h-4" />
+                    Garantie {contentData.site_config.guarantee_days} jours
+                  </div>
+                  <div className="flex items-center gap-2 text-white/80 text-sm">
+                    <Award className="w-4 h-4" />
+                    Certifié Certibiocide
+                  </div>
+                </div>
+              </div>
+
+              {/* Retour Page Ville */}
+              <Link 
+                to={`/interventions-punaises-${city_slug}`}
+                className="flex items-center gap-3 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 hover:border-[#0066B3]/50 transition-all group"
+              >
+                <ArrowLeft className="w-5 h-5 text-[#0066B3] group-hover:-translate-x-1 transition-transform" />
+                <div>
+                  <span className="text-white font-medium">Retour Hub {city_name}</span>
+                  <p className="text-sm text-slate-400">Voir toutes les interventions</p>
+                </div>
+              </Link>
+
+              {/* Lien Hub National */}
+              <a 
+                href={contentData.site_config.hub_national_links.processus.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 hover:border-[#E31E24]/50 transition-all group"
+              >
+                <Thermometer className="w-5 h-5 text-[#E31E24]" />
+                <div>
+                  <span className="text-white font-medium">{contentData.site_config.hub_national_links.processus.label}</span>
+                  <p className="text-sm text-slate-400">Procédé Multi AIR-AIR°</p>
+                </div>
+                <ArrowRight className="w-5 h-5 text-slate-500 ml-auto group-hover:translate-x-1 group-hover:text-[#E31E24] transition-all" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Autres Interventions */}
+      {otherInterventions.length > 0 && (
+        <section className="py-16 bg-slate-800/50">
+          <div className="container mx-auto px-4">
+            <h2 className="text-2xl font-bold text-white mb-8">
+              Autres Interventions Récentes
+            </h2>
+
+            <div className="grid md:grid-cols-2 gap-6">
+              {otherInterventions.map((otherIntervention) => (
+                <Link 
+                  key={otherIntervention.intervention_slug}
+                  to={`/intervention/${otherIntervention.intervention_slug}`}
+                  className="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-[#E31E24]/50 transition-all"
+                >
+                  <div className="flex items-start justify-between mb-4">
+                    <div>
+                      <h3 className="text-lg font-bold text-white group-hover:text-[#E31E24] transition-colors">
+                        {otherIntervention.titre}
+                      </h3>
+                      <p className="text-sm text-slate-400">
+                        {otherIntervention.city_name} • {otherIntervention.date_display}
+                      </p>
+                    </div>
+                    <span className="bg-[#10B981]/20 text-[#10B981] text-xs font-bold px-3 py-1 rounded-full">
+                      100%
+                    </span>
+                  </div>
+                  <p className="text-sm text-slate-400">
+                    {otherIntervention.type_logement}
+                  </p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+    </main>
+  );
+};
+
+export default InterventionTemplate;
