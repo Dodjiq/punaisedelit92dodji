@@ -285,6 +285,162 @@ async def get_content():
         raise HTTPException(status_code=500, detail=f"Erreur lecture: {str(e)}")
 
 
+# ============================================
+# ENDPOINTS PARTIELS (mise à jour par section)
+# ============================================
+
+def update_json_section(section_name: str, new_data: Any):
+    """Helper pour mettre à jour une section spécifique du JSON"""
+    import json
+    content_file = Path(__file__).parent.parent / "frontend" / "src" / "data" / "content_data.json"
+    
+    # Lire le contenu actuel
+    with open(content_file, "r", encoding="utf-8") as f:
+        content = json.load(f)
+    
+    # Mettre à jour la section
+    content[section_name] = new_data
+    
+    # Sauvegarder
+    with open(content_file, "w", encoding="utf-8") as f:
+        json.dump(content, f, ensure_ascii=False, indent=2)
+    
+    return content
+
+
+@api_router.patch("/content/homepage")
+async def update_homepage(homepage: Dict[str, Any]):
+    """
+    Modifier UNIQUEMENT la section homepage.
+    Exemple: {"hero": {...}, "stats": {...}, "services": [...]}
+    """
+    try:
+        content = update_json_section("homepage", homepage)
+        logger.info("Homepage updated successfully")
+        return {"success": True, "message": "Homepage mise à jour", "section": "homepage"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@api_router.patch("/content/site-config")
+async def update_site_config(site_config: Dict[str, Any]):
+    """
+    Modifier UNIQUEMENT site_config (téléphone, email, garantie, etc.)
+    """
+    try:
+        content = update_json_section("site_config", site_config)
+        logger.info("Site config updated successfully")
+        return {"success": True, "message": "Site config mis à jour", "section": "site_config"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@api_router.patch("/content/interventions")
+async def update_interventions(interventions: List[Dict[str, Any]]):
+    """
+    Modifier UNIQUEMENT la liste des interventions.
+    """
+    try:
+        content = update_json_section("interventions", interventions)
+        logger.info(f"Interventions updated: {len(interventions)} items")
+        return {"success": True, "message": f"{len(interventions)} interventions mises à jour", "section": "interventions"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@api_router.post("/content/interventions/add")
+async def add_intervention(intervention: Dict[str, Any]):
+    """
+    AJOUTER une seule intervention (sans écraser les autres).
+    """
+    import json
+    content_file = Path(__file__).parent.parent / "frontend" / "src" / "data" / "content_data.json"
+    
+    try:
+        with open(content_file, "r", encoding="utf-8") as f:
+            content = json.load(f)
+        
+        # Vérifier si l'intervention existe déjà (par slug)
+        existing_slugs = [i.get("intervention_slug") for i in content.get("interventions", [])]
+        if intervention.get("intervention_slug") in existing_slugs:
+            # Remplacer l'existante
+            content["interventions"] = [
+                intervention if i.get("intervention_slug") == intervention.get("intervention_slug") else i 
+                for i in content["interventions"]
+            ]
+            message = f"Intervention '{intervention.get('intervention_slug')}' mise à jour"
+        else:
+            # Ajouter la nouvelle
+            content.setdefault("interventions", []).append(intervention)
+            message = f"Intervention '{intervention.get('intervention_slug')}' ajoutée"
+        
+        with open(content_file, "w", encoding="utf-8") as f:
+            json.dump(content, f, ensure_ascii=False, indent=2)
+        
+        logger.info(message)
+        return {"success": True, "message": message, "total": len(content["interventions"])}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@api_router.patch("/content/articles")
+async def update_articles(articles_info: List[Dict[str, Any]]):
+    """
+    Modifier UNIQUEMENT la liste des articles.
+    """
+    try:
+        content = update_json_section("articles_info", articles_info)
+        logger.info(f"Articles updated: {len(articles_info)} items")
+        return {"success": True, "message": f"{len(articles_info)} articles mis à jour", "section": "articles_info"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@api_router.post("/content/articles/add")
+async def add_article(article: Dict[str, Any]):
+    """
+    AJOUTER un seul article (sans écraser les autres).
+    """
+    import json
+    content_file = Path(__file__).parent.parent / "frontend" / "src" / "data" / "content_data.json"
+    
+    try:
+        with open(content_file, "r", encoding="utf-8") as f:
+            content = json.load(f)
+        
+        existing_slugs = [a.get("article_slug") for a in content.get("articles_info", [])]
+        if article.get("article_slug") in existing_slugs:
+            content["articles_info"] = [
+                article if a.get("article_slug") == article.get("article_slug") else a 
+                for a in content["articles_info"]
+            ]
+            message = f"Article '{article.get('article_slug')}' mis à jour"
+        else:
+            content.setdefault("articles_info", []).append(article)
+            message = f"Article '{article.get('article_slug')}' ajouté"
+        
+        with open(content_file, "w", encoding="utf-8") as f:
+            json.dump(content, f, ensure_ascii=False, indent=2)
+        
+        logger.info(message)
+        return {"success": True, "message": message, "total": len(content["articles_info"])}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@api_router.patch("/content/cities")
+async def update_cities(cities: List[Dict[str, Any]]):
+    """
+    Modifier UNIQUEMENT la liste des villes.
+    """
+    try:
+        content = update_json_section("cities", cities)
+        logger.info(f"Cities updated: {len(cities)} items")
+        return {"success": True, "message": f"{len(cities)} villes mises à jour", "section": "cities"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
 # Include the router in the main app
 app.include_router(api_router)
 
