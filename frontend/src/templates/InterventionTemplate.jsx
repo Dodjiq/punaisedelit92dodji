@@ -41,8 +41,13 @@ const InterventionTemplate = () => {
     resultat,
     temoignage,
     tags,
-    seo_title
+    seo_title,
+    imageUrl,
+    galleryUrls
   } = intervention;
+
+  // Vérifier si on a des images pour le slider Avant/Après
+  const hasGallery = galleryUrls && galleryUrls.length >= 2;
 
   // Couleurs selon niveau d'infestation
   const infestationColors = {
