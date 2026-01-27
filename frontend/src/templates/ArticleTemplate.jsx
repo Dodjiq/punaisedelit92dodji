@@ -209,7 +209,7 @@ const ArticleTemplate = () => {
               {/* CTA Card */}
               <div className="bg-gradient-to-br from-[#E31E24] to-[#B91C20] rounded-2xl p-6 text-white sticky top-24">
                 <h3 className="text-xl font-bold mb-4">
-                  Besoin d'un expert ?
+                  Besoin d&apos;un expert ?
                 </h3>
                 <p className="text-white/90 text-sm mb-6">
                   Notre équipe intervient en moins de 2h dans tout le 92. Diagnostic gratuit et devis immédiat.
