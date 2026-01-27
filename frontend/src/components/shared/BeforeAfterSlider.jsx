@@ -1,10 +1,20 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { ChevronLeft, ChevronRight, Thermometer } from 'lucide-react';
 
 // ============================================
 // COMPOSANT SLIDER AVANT/APRÈS
 // Pour les interventions avec galleryUrls
 // ============================================
+
+// Fallback component - défini en dehors du composant principal
+const SliderFallback = ({ label }) => (
+  <div className="absolute inset-0 bg-gradient-to-br from-[#0066B3]/30 via-slate-800 to-[#E31E24]/30 flex items-center justify-center">
+    <div className="text-center">
+      <Thermometer className="w-10 h-10 text-white/40 mx-auto mb-2" />
+      <span className="text-white/40 text-sm">{label}</span>
+    </div>
+  </div>
+);
 
 const BeforeAfterSlider = ({ 
   beforeImage, 
@@ -20,27 +30,27 @@ const BeforeAfterSlider = ({
   const containerRef = useRef(null);
 
   // Handle mouse/touch movement
-  const handleMove = (clientX) => {
+  const handleMove = useCallback((clientX) => {
     if (!containerRef.current) return;
     
     const rect = containerRef.current.getBoundingClientRect();
     const x = clientX - rect.left;
     const percentage = Math.max(0, Math.min(100, (x / rect.width) * 100));
     setSliderPosition(percentage);
-  };
+  }, []);
 
-  const handleMouseMove = (e) => {
+  const handleMouseMove = useCallback((e) => {
     if (!isDragging) return;
     handleMove(e.clientX);
-  };
+  }, [isDragging, handleMove]);
 
-  const handleTouchMove = (e) => {
+  const handleTouchMove = useCallback((e) => {
     if (!isDragging) return;
     handleMove(e.touches[0].clientX);
-  };
+  }, [isDragging, handleMove]);
 
   const handleStart = () => setIsDragging(true);
-  const handleEnd = () => setIsDragging(false);
+  const handleEnd = useCallback(() => setIsDragging(false), []);
 
   useEffect(() => {
     if (isDragging) {
@@ -56,23 +66,13 @@ const BeforeAfterSlider = ({
       window.removeEventListener('touchmove', handleTouchMove);
       window.removeEventListener('touchend', handleEnd);
     };
-  }, [isDragging]);
-
-  // Fallback component
-  const Fallback = ({ label }) => (
-    <div className="absolute inset-0 bg-gradient-to-br from-[#0066B3]/30 via-slate-800 to-[#E31E24]/30 flex items-center justify-center">
-      <div className="text-center">
-        <Thermometer className="w-10 h-10 text-white/40 mx-auto mb-2" />
-        <span className="text-white/40 text-sm">{label}</span>
-      </div>
-    </div>
-  );
+  }, [isDragging, handleMouseMove, handleTouchMove, handleEnd]);
 
   // If both images are missing, show simple fallback
   if ((!beforeImage && !afterImage) || (imageErrors.before && imageErrors.after)) {
     return (
       <div className={`relative aspect-video rounded-2xl shadow-lg border border-white/10 overflow-hidden ${className}`}>
-        <Fallback label="Photos intervention" />
+        <SliderFallback label="Photos intervention" />
       </div>
     );
   }
@@ -97,7 +97,7 @@ const BeforeAfterSlider = ({
             className="w-full h-full object-cover"
           />
         ) : (
-          <Fallback label={afterLabel} />
+          <SliderFallback label={afterLabel} />
         )}
         {/* After Label */}
         <div className="absolute bottom-4 right-4 bg-[#10B981] text-white text-sm font-bold px-3 py-1 rounded-full">
@@ -121,7 +121,7 @@ const BeforeAfterSlider = ({
             className="w-full h-full object-cover"
           />
         ) : (
-          <Fallback label={beforeLabel} />
+          <SliderFallback label={beforeLabel} />
         )}
         {/* Before Label */}
         <div className="absolute bottom-4 left-4 bg-[#E31E24] text-white text-sm font-bold px-3 py-1 rounded-full">

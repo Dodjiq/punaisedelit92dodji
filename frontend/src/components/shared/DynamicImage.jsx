@@ -6,6 +6,18 @@ import { Thermometer } from 'lucide-react';
 // Lazy loading, fallback Glassmorphism, optimisé LCP
 // ============================================
 
+// Fallback Glassmorphism Placeholder - défini en dehors du composant
+const FallbackPlaceholder = ({ fallbackText }) => (
+  <div className="absolute inset-0 bg-gradient-to-br from-[#0066B3]/30 via-slate-800 to-[#E31E24]/30 flex items-center justify-center">
+    <div className="text-center p-4">
+      <div className="w-16 h-16 mx-auto mb-3 bg-white/10 backdrop-blur-sm rounded-2xl flex items-center justify-center border border-white/20">
+        <Thermometer className="w-8 h-8 text-[#E31E24]" />
+      </div>
+      <span className="text-white/60 text-sm font-medium">{fallbackText}</span>
+    </div>
+  </div>
+);
+
 const DynamicImage = ({ 
   src, 
   alt, 
@@ -33,23 +45,11 @@ const DynamicImage = ({
     ${className}
   `;
 
-  // Fallback Glassmorphism Placeholder
-  const FallbackPlaceholder = () => (
-    <div className="absolute inset-0 bg-gradient-to-br from-[#0066B3]/30 via-slate-800 to-[#E31E24]/30 flex items-center justify-center">
-      <div className="text-center p-4">
-        <div className="w-16 h-16 mx-auto mb-3 bg-white/10 backdrop-blur-sm rounded-2xl flex items-center justify-center border border-white/20">
-          <Thermometer className="w-8 h-8 text-[#E31E24]" />
-        </div>
-        <span className="text-white/60 text-sm font-medium">{fallbackText}</span>
-      </div>
-    </div>
-  );
-
   // If no src or error, show fallback
   if (!src || hasError) {
     return (
       <div className={containerStyles}>
-        <FallbackPlaceholder />
+        <FallbackPlaceholder fallbackText={fallbackText} />
       </div>
     );
   }
