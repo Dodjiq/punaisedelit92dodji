@@ -1,7 +1,29 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, Clock, Shield, Award, CheckCircle } from 'lucide-react';
-import { CONTACT, BRAND, FOOTER_LINKS, CERTIFICATIONS } from '../../data/mock';
+import { Phone, Mail, MapPin, Clock, Shield, CheckCircle } from 'lucide-react';
+import { CONTACT, BRAND, FOOTER_LINKS } from '../../data/mock';
+
+// Logos de certification
+const CERTIFICATION_LOGOS = [
+  {
+    id: 'certibiocide',
+    name: 'Certibiocide',
+    src: '/assets/logos/certibiocide.png',
+    alt: 'Certification Certibiocide'
+  },
+  {
+    id: 'google',
+    name: 'Google Avis',
+    src: '/assets/logos/google.webp',
+    alt: 'Avis Google'
+  },
+  {
+    id: 'certiphyto',
+    name: 'Certiphyto',
+    src: '/assets/logos/certiphyto.jpg',
+    alt: 'Certification Certiphyto'
+  }
+];
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
