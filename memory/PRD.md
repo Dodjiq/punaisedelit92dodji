@@ -1,109 +1,161 @@
 # PRD - Expert Punaise de Lit 92
 
 ## Problématique Originale
-Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des punaises de lit dans les Hauts-de-Seine (92). Le site sert de template frontend pour reproduction sur WordPress avec Elementor Pro.
+Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des punaises de lit dans les Hauts-de-Seine (92). Plateforme Data-Driven capable de gérer trois types de templates via un fichier `content_data.json`, connectée au réseau national "Le Congélo Thermique".
 
-## Exigences Produit
+## Architecture SEO "Hub & Spoke"
 
-### Architecture
-- **15 pages** avec structure en silo
-- **Contenu géo-ciblé** pour 8 villes du 92
-- **Moteur de contenu dynamique** basé sur `content_data.json`
-- Route dynamique SEO-friendly: `/traitement-punaises-de-lit/{{city_slug}}`
+### Structure des Templates
 
-### Design
-- Style moderne "2026" avec Glassmorphism
-- Palette: Rouge #E31E24, Bleu #0066B3, Vert #10B981
-- Animations et micro-interactions
-- Mobile First
+| Template | Route | Objectif SEO |
+|----------|-------|--------------|
+| **City** | `/traitement-punaises-de-lit/:slug` | Page principale ville (conversion) |
+| **Pillar** | `/interventions-punaises/:slug` | Hub Local - liste interventions & guides |
+| **Intervention** | `/intervention/:slug` | Preuve sociale géolocalisée (conversion) |
+| **Info** | `/guide/:slug` | Longue traîne SEO (acquisition Google) |
 
-### Fonctionnalités Clés
-1. **Barre de Réassurance** avec logos certifications (Certibiocide, Google, Certiphyto)
-2. **Formulaire "Urgence 2026"** - Multi-étapes (type logement → niveau infestation → coordonnées)
-3. **Données dynamiques par ville** (population, densité, quartiers, FAQ locales)
-4. **Contact:** Tél 07 85 71 62 07 | Email contact@expertpunaise92.fr
+### Maillage Interne
+- Pages **Info** → Hub National Le Congélo Thermique
+- Pages **Intervention** → Hub Local ville parente
+- Hub **Pillar** → Pages villes + Hub National
+- Tout le "jus SEO" remonte vers les pages villes et Hub National
 
-### Villes Couvertes
-- Boulogne-Billancourt (92100)
-- Nanterre (92000)
-- Colombes (92700)
-- Courbevoie (92400)
-- Asnières-sur-Seine (92600)
-- Rueil-Malmaison (92500)
-- Levallois-Perret (92300)
-- Issy-les-Moulineaux (92130)
+## Design System "2026 High-Tech"
 
-## Ce qui a été implémenté
+### Templates Sombres (Pillar, Intervention, Info)
+- Fond **Slate-900** (#0f172a)
+- **Glassmorphism radical** : backdrop-blur-md, borders white/10
+- Gradients animés rouge **#E31E24**
+- Badges technologiques **HugeTri400™**
+- Bouton appel **Pulse Glow** persistant
 
-### ✅ Phase 1 - Architecture Dynamique (Complété)
+### Templates Clairs (City, Home)
+- Fond blanc/gris clair
+- Trust Bar avec logos certifications
+- Formulaire "Urgence 2026" multi-étapes
+
+### Palette Couleurs
+- Rouge marque: **#E31E24**
+- Bleu secondaire: **#0066B3**
+- Vert accent: **#10B981**
+- Fond sombre: **#0f172a** (Slate-900)
+
+## Exigences Produit Réalisées
+
+### ✅ Phase 1 - Architecture Dynamique
 - Moteur de rendu dynamique avec `content_data.json`
-- Template ville unique `CityTemplate.jsx`
+- 8 villes du 92 configurées
 - Route SEO `/traitement-punaises-de-lit/:slug`
-- Pages statiques: Home, Urgence, Professionnels, Technologie, Garantie, Certifications, Devis, Villes
 
-### ✅ Phase 2 - Formulaire Conversion (Complété - 27/01/2026)
-- Composant `QuickQuoteForm.jsx` créé et intégré dans CityTemplate
-- Formulaire multi-étapes avec glassmorphism
-- Backend endpoint `POST /api/quote-request` fonctionnel
-- Données sauvegardées en MongoDB
+### ✅ Phase 2 - Formulaire Conversion (27/01/2026)
+- `QuickQuoteForm.jsx` multi-étapes intégré
+- Backend endpoint `POST /api/quote-request`
 
-### ✅ Phase 3 - Éléments de Confiance (Complété - 27/01/2026)
-- Logos téléchargés: `/app/frontend/public/assets/logos/`
-- Composant `TrustBar.jsx` créé
-- Intégration sous le hero des pages villes
-- Intégration dans le footer
+### ✅ Phase 3 - Éléments de Confiance (27/01/2026)
+- Logos certifications : Certibiocide, Google, Certiphyto
+- `TrustBar.jsx` sous hero et dans footer
 
-### ✅ Nettoyage Code
-- Ancienne route `/ville/:slug` redirigée vers `/villes`
-- Import VilleDetailPage supprimé de App.js
+### ✅ Phase 4 - Templates SEO Avancés (27/01/2026)
+- **PillarTemplate** : Hub Local avec interventions + articles
+- **InterventionTemplate** : Preuve sociale avec témoignage
+- **ArticleTemplate** : Longue traîne avec sections numérotées
+- Design High-Tech Glassmorphism
+- Liens Hub National Le Congélo Thermique
 
-## Intégrations 3rd Party
+## Structure des Données JSON
 
-### Configuré
-- **MongoDB** - Stockage des demandes de devis
+### Interventions (4 exemples)
+```json
+{
+  "intervention_slug": "residence-pablo-picasso-nanterre",
+  "titre": "Résidence Pablo Picasso",
+  "quartier": "Pablo Picasso",
+  "city_slug": "nanterre",
+  "type_logement": "Appartement T4 - Logement social",
+  "niveau_infestation": "Critique",
+  "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
+  "temoignage": { "texte": "...", "auteur": "...", "note": 5 }
+}
+```
 
-### MOCKED (non connecté)
-- **n8n Webhook** - Variable `N8N_WEBHOOK_URL` vide dans backend/.env
-  - Le formulaire sauvegarde en DB mais ne transmet pas au webhook
-  - Prêt pour connexion quand l'URL sera fournie
+### Articles Info (3 exemples)
+```json
+{
+  "article_slug": "prix-traitement-punaises-nanterre-2026",
+  "titre_seo": "Prix Traitement Punaises de Lit à Nanterre en 2026",
+  "categorie": "tarifs",
+  "temps_lecture": "8 min",
+  "corps_texte": { "introduction": "...", "sections": [...], "conclusion": "..." },
+  "lien_hub_national": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
+  "ancre_lien_hub": "Découvrir le procédé thermique Multi AIR-AIR°"
+}
+```
+
+## Intégrations
+
+### Hub National
+- **URL**: https://lecongelothermique.fr
+- **Processus**: /processus-traitement-thermique-punaises-de-lit/
+- **Interventions**: /nos-interventions/
+- **Devis**: /devis-rapide/
+
+### Backend
+- **MongoDB** - Stockage demandes devis
+- **N8N Webhook** - MOCKED (variable vide, prêt pour connexion)
 
 ## Architecture Technique
 
 ```
 /app
-├── backend
-│   ├── server.py           # FastAPI + endpoint /api/quote-request
-│   └── .env                 # MONGO_URL, DB_NAME, N8N_WEBHOOK_URL (vide)
-├── frontend
-│   ├── public/assets/logos/ # Logos certifications
-│   ├── src
+├── backend/
+│   ├── server.py           # FastAPI + /api/quote-request
+│   └── .env                 # MONGO_URL, N8N_WEBHOOK_URL (vide)
+├── frontend/
+│   ├── public/assets/logos/ # Certibiocide, Google, Certiphyto
+│   ├── src/
+│   │   ├── data/content_data.json  # Données centralisées
+│   │   ├── templates/
+│   │   │   ├── CityTemplate.jsx
+│   │   │   ├── PillarTemplate.jsx
+│   │   │   ├── InterventionTemplate.jsx
+│   │   │   └── ArticleTemplate.jsx
 │   │   ├── components/
 │   │   │   ├── forms/QuickQuoteForm.jsx
-│   │   │   ├── shared/TrustBar.jsx
-│   │   │   └── layout/Footer.jsx
-│   │   ├── data/content_data.json
-│   │   ├── templates/CityTemplate.jsx
-│   │   └── App.js
+│   │   │   └── shared/TrustBar.jsx
+│   │   └── App.js            # Routes dynamiques
 ```
 
-## Backlog / Tâches Futures
+## Villes Couvertes
+
+| Ville | Code | Slug | Risque |
+|-------|------|------|--------|
+| Boulogne-Billancourt | 92100 | boulogne-billancourt | Très élevé |
+| Nanterre | 92000 | nanterre | Élevé |
+| Colombes | 92700 | colombes | Élevé |
+| Courbevoie | 92400 | courbevoie | Très élevé |
+| Asnières-sur-Seine | 92600 | asnieres-sur-seine | Très élevé |
+| Rueil-Malmaison | 92500 | rueil-malmaison | Modéré |
+| Levallois-Perret | 92300 | levallois-perret | Critique |
+| Issy-les-Moulineaux | 92130 | issy-les-moulineaux | Très élevé |
+
+## Backlog
 
 ### P1 - Priorité Haute
-- [ ] Connecter webhook n8n quand URL disponible
-- [ ] Tests SEO (meta tags, structured data)
+- [ ] Connecter webhook n8n (URL à fournir)
+- [ ] SEO : meta tags dynamiques, schema.org
+- [ ] Ajouter plus d'interventions réelles
 
 ### P2 - Améliorations
-- [ ] Page mentions légales complète
-- [ ] Page CGV complète
-- [ ] Optimisation images (compression, lazy loading avancé)
+- [ ] Photos réelles interventions (remplacer placeholders)
+- [ ] Page mentions légales
+- [ ] Analytics / conversion tracking
 
 ### P3 - Nice to Have
-- [ ] Analytics (Google Analytics, conversion tracking)
-- [ ] Chat en direct / WhatsApp integration
-- [ ] Témoignages clients dynamiques
+- [ ] Intégration WhatsApp
+- [ ] Témoignages clients dynamiques via Airtable
+- [ ] Sitemap XML automatique
 
-## Notes Techniques
-- Frontend: React + TailwindCSS + Shadcn UI
-- Backend: FastAPI + MongoDB
-- Hot reload activé
-- Logos stockés en local (pas de CDN externe)
+## Contact
+- **Téléphone**: 07 85 71 62 07
+- **Email**: contact@expertpunaise92.fr
+- **Réseau**: Le Congélo Thermique
