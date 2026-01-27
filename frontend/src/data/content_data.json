@@ -8,7 +8,7 @@
     "phone": "07 85 71 62 07",
     "phone_raw": "0785716207",
     "email": "contact@expertpunaise92.fr",
-    "guarantee_days": 188,
+    "guarantee_days": 365,
     "temp_range": "58°C - 88°C",
     "colors": {
       "primary": "#E31E24",
@@ -16,553 +16,83 @@
       "accent": "#10B981",
       "dark": "#0f172a"
     },
-    "images": {
-      "team_vehicle": "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/24wbvae1_Remove_the_street_202601262135.jpeg",
-      "team_portrait": "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/go65nmnt_Theres_a_bear_202601262131.jpeg",
-      "team_action": "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/4u52oozv_Remove_the_bear_202601262156.jpeg"
-    },
+    "images": {},
     "hub_national_links": {
       "processus": {
-        "url": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
-        "label": "Découvrir la science du thermique",
-        "anchor": "En savoir plus sur le procédé Multi AIR-AIR°"
+        "url": "https://lecongelothermique.fr/",
+        "label": "Découvrir",
+        "anchor": "Plus"
       },
       "interventions": {
-        "url": "https://lecongelothermique.fr/nos-interventions/",
-        "label": "Voir toutes nos interventions France",
-        "anchor": "Découvrir nos interventions nationales"
+        "url": "https://lecongelothermique.fr/",
+        "label": "Voir",
+        "anchor": "Plus"
       },
       "devis": {
-        "url": "https://lecongelothermique.fr/devis-rapide/",
-        "label": "Devis national",
-        "anchor": "Demander un devis"
+        "url": "https://lecongelothermique.fr/",
+        "label": "Devis",
+        "anchor": "Plus"
       }
     }
   },
   "homepage": {
     "hero": {
-      "badge": "Réseau Le Congélo Thermique - Expert certifié",
-      "title_line1": "Élimination",
-      "title_highlight": "100% garantie",
-      "title_line2": "des punaises de lit dans le",
+      "badge": "🧪 TEST N8N - Ça marche !",
+      "title_line1": "TEST",
+      "title_highlight": "DEPUIS N8N",
+      "title_line2": "modification réussie dans le",
       "title_zone": "92",
-      "subtitle": "Traitement thermique professionnel HugeTri400 - Sans produits chimiques, en 1 seul passage. Intervention en moins de 2h dans tout les Hauts-de-Seine.",
-      "cta_primary": "Appeler",
-      "cta_secondary": "Devis gratuit en ligne"
+      "subtitle": "Si vous voyez ce texte, le test n8n fonctionne parfaitement ! 🎉",
+      "cta_primary": "Appeler maintenant",
+      "cta_secondary": "Test OK"
     },
     "stats": {
-      "interventions": 2847,
-      "interventions_label": "Interventions réalisées",
-      "satisfaction": 98.7,
-      "satisfaction_label": "Clients satisfaits",
-      "guarantee": 188,
-      "guarantee_label": "Jours de garantie",
-      "response_time": 2,
-      "response_time_label": "Temps d'intervention"
+      "interventions": 9999,
+      "interventions_label": "TEST OK",
+      "satisfaction": 100,
+      "satisfaction_label": "Test réussi",
+      "guarantee": 365,
+      "guarantee_label": "Jours TEST",
+      "response_time": 1,
+      "response_time_label": "Heure TEST"
     },
-    "services": [
-      {
-        "id": "urgence",
-        "title": "Urgence 24/7",
-        "description": "Intervention express en moins de 2h. Service d'urgence disponible jour et nuit pour les situations critiques.",
-        "icon": "Clock",
-        "link": "/urgence"
-      },
-      {
-        "id": "thermique",
-        "title": "Traitement Thermique",
-        "description": "Technologie HugeTri400 élève la température à 58°C-88°C. Élimine 100% des punaises et œufs en un passage.",
-        "icon": "Flame",
-        "link": "/technologie"
-      },
-      {
-        "id": "garantie",
-        "title": "Garantie 188 jours",
-        "description": "Nous garantissons nos interventions pendant 188 jours. En cas de récidive, retraitement gratuit.",
-        "icon": "Shield",
-        "link": "/garantie"
-      },
-      {
-        "id": "pro",
-        "title": "Professionnels",
-        "description": "Solutions adaptées pour hôtels, bureaux, commerces. Intervention discrète, véhicules banalisés.",
-        "icon": "Building",
-        "link": "/professionnels"
-      }
-    ],
-    "faq": [
-      {
-        "question": "Combien coûte un traitement punaises de lit dans le 92 ?",
-        "answer": "Le prix dépend de la surface à traiter. Pour un appartement standard (30-70m²), comptez entre 450€ et 750€. Ce tarif comprend le diagnostic, le traitement thermique complet et la garantie 188 jours. Devis gratuit sur place."
-      },
-      {
-        "question": "Le traitement thermique est-il vraiment efficace à 100% ?",
-        "answer": "Oui, le traitement thermique HugeTri400 est efficace à 100% car il élimine tous les stades de développement : adultes, nymphes ET œufs. Les punaises meurent à partir de 45°C, les œufs à 55°C. Notre technologie atteint 58°C-88°C dans toute la pièce."
-      },
-      {
-        "question": "Combien de temps dure une intervention ?",
-        "answer": "Une intervention standard dure entre 4 et 8 heures selon la surface. Contrairement aux traitements chimiques qui nécessitent 3 à 5 passages sur plusieurs semaines, notre méthode thermique résout le problème en une seule journée."
-      },
-      {
-        "question": "Dois-je quitter mon logement pendant le traitement ?",
-        "answer": "Oui, vous devez quitter le logement pendant l'intervention (4-8h) car la température monte à 58°C-88°C. Vous pouvez revenir dès que le technicien vous donne le feu vert, généralement en fin de journée."
-      },
-      {
-        "question": "Le traitement est-il sans danger pour mes meubles et affaires ?",
-        "answer": "Oui, le traitement thermique est sans danger pour vos meubles, vêtements et objets. Seuls les éléments sensibles à la chaleur (bougies, certains cosmétiques) doivent être retirés. Notre technicien vous guidera lors du diagnostic."
-      }
-    ],
-    "testimonials": [
-      {
-        "id": 1,
-        "name": "Marie L.",
-        "city": "Boulogne-Billancourt",
-        "rating": 5,
-        "text": "Intervention rapide et efficace. Les punaises avaient envahi notre appartement après un voyage. En une journée, plus rien ! Merci à l'équipe.",
-        "date": "Janvier 2026"
-      },
-      {
-        "id": 2,
-        "name": "Thomas D.",
-        "city": "Nanterre",
-        "rating": 5,
-        "text": "Après 2 traitements chimiques inefficaces ailleurs, j'ai enfin trouvé la solution. Le thermique, c'est radical. Garanti et vraiment sans récidive.",
-        "date": "Décembre 2025"
-      },
-      {
-        "id": 3,
-        "name": "Sophie M.",
-        "city": "Levallois-Perret",
-        "rating": 5,
-        "text": "Professionnels, discrets et efficaces. Ils ont traité notre immeuble entier. Plus aucun problème depuis 6 mois. Je recommande vivement.",
-        "date": "Novembre 2025"
-      }
-    ],
-    "seo": {
-      "title": "Expert Punaise 92 | Traitement Punaises de Lit Hauts-de-Seine",
-      "description": "Élimination 100% garantie des punaises de lit dans le 92. Traitement thermique HugeTri400 sans chimie. Intervention en 2h, garantie 188 jours.",
-      "keywords": ["punaises de lit 92", "traitement thermique punaises", "expert punaises Hauts-de-Seine", "élimination punaises"]
-    }
+    "services": [],
+    "faq": [],
+    "testimonials": []
   },
   "comparison_table": {
     "chemical": {
-      "title": "Traitement Chimique Classique",
+      "title": "Test",
       "recommended": false,
-      "points": [
-        { "label": "Passages nécessaires", "value": "3 à 5 passages" },
-        { "label": "Produits", "value": "Insecticides toxiques" },
-        { "label": "Durée totale", "value": "6 à 8 semaines" },
-        { "label": "Impact santé", "value": "Risques allergies, irritations" },
-        { "label": "Efficacité", "value": "70-80% (résistances)" },
-        { "label": "Garantie", "value": "Aucune ou 30 jours" }
-      ]
+      "points": []
     },
     "thermal": {
-      "title": "HugeTri400 - Traitement Thermique",
+      "title": "Test",
       "recommended": true,
-      "points": [
-        { "label": "Passages nécessaires", "value": "1 seul passage" },
-        { "label": "Produits", "value": "Aucun (chaleur pure)" },
-        { "label": "Durée totale", "value": "1 journée" },
-        { "label": "Impact santé", "value": "100% sain" },
-        { "label": "Efficacité", "value": "100% (œufs inclus)" },
-        { "label": "Garantie", "value": "188 jours" }
-      ]
+      "points": []
     }
   },
-  "interventions": [
-    {
-      "intervention_slug": "residence-pablo-picasso-nanterre",
-      "city_slug": "nanterre",
-      "titre": "Résidence Pablo Picasso",
-      "quartier": "Pablo Picasso",
-      "city_name": "Nanterre",
-      "zip_code": "92000",
-      "date": "2026-01-15",
-      "date_display": "15 janvier 2026",
-      "type_logement": "Appartement T4 - Logement social",
-      "surface": "85m²",
-      "niveau_infestation": "Critique",
-      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
-      "duree_intervention": "6 heures",
-      "resultat": "Éradication totale confirmée - 0 trace post-intervention",
-      "temoignage": {
-        "texte": "Après 3 échecs avec des traitements chimiques, j'étais désespérée. L'équipe Expert Punaise 92 est intervenue rapidement. En une journée, plus aucune punaise. Je n'y croyais plus, merci infiniment !",
-        "auteur": "Mme Fatima B.",
-        "note": 5
-      },
-      "imageUrl": null,
-      "galleryUrls": [],
-      "tags": ["logement social", "infestation critique", "succès après échec chimique"],
-      "seo_title": "Intervention Punaises Résidence Pablo Picasso Nanterre | Cas Client",
-      "seo_description": "Éradication réussie d'une infestation critique de punaises de lit à la Résidence Pablo Picasso, Nanterre."
-    },
-    {
-      "intervention_slug": "bureaux-tour-la-defense-courbevoie",
-      "city_slug": "courbevoie",
-      "titre": "Bureaux Tour La Défense",
-      "quartier": "La Défense",
-      "city_name": "Courbevoie",
-      "zip_code": "92400",
-      "date": "2026-01-08",
-      "date_display": "8 janvier 2026",
-      "type_logement": "Bureaux professionnels - 3 étages",
-      "surface": "450m²",
-      "niveau_infestation": "Modéré",
-      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
-      "duree_intervention": "12 heures (intervention nocturne)",
-      "resultat": "Traitement complet sans perturbation de l'activité - Aucune récidive",
-      "temoignage": {
-        "texte": "Nous avions des punaises dans notre open space, situation catastrophique pour notre image. L'intervention nocturne nous a permis de continuer notre activité normalement. Discrétion et efficacité remarquables.",
-        "auteur": "M. Jean-Pierre L., Directeur Administratif",
-        "note": 5
-      },
-      "imageUrl": null,
-      "galleryUrls": [],
-      "tags": ["bureaux", "La Défense", "intervention nocturne", "discrétion professionnelle"],
-      "seo_title": "Traitement Punaises Bureaux La Défense Courbevoie | Intervention Pro",
-      "seo_description": "Intervention discrète de nuit dans des bureaux à La Défense."
-    },
-    {
-      "intervention_slug": "immeuble-haussmannien-levallois",
-      "city_slug": "levallois-perret",
-      "titre": "Immeuble Haussmannien Centre-ville",
-      "quartier": "Centre-ville",
-      "city_name": "Levallois-Perret",
-      "zip_code": "92300",
-      "date": "2025-12-20",
-      "date_display": "20 décembre 2025",
-      "type_logement": "Appartement T3 Haussmannien",
-      "surface": "72m²",
-      "niveau_infestation": "Élevé",
-      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
-      "duree_intervention": "5 heures",
-      "resultat": "Élimination complète incluant parquets anciens et moulures",
-      "temoignage": {
-        "texte": "Notre appartement haussmannien avec parquets anciens semblait impossible à traiter. La chaleur a pénétré partout, même sous les moulures. Résultat impeccable, aucune dégradation.",
-        "auteur": "M. et Mme Durand",
-        "note": 5
-      },
-      "imageUrl": null,
-      "galleryUrls": [],
-      "tags": ["haussmannien", "parquet ancien", "patrimoine préservé"],
-      "seo_title": "Traitement Punaises Appartement Haussmannien Levallois | Patrimoine",
-      "seo_description": "Traitement thermique réussi dans un appartement haussmannien à Levallois-Perret."
-    },
-    {
-      "intervention_slug": "hotel-3-etoiles-boulogne",
-      "city_slug": "boulogne-billancourt",
-      "titre": "Hôtel 3 étoiles Pont de Sèvres",
-      "quartier": "Pont de Sèvres",
-      "city_name": "Boulogne-Billancourt",
-      "zip_code": "92100",
-      "date": "2025-12-12",
-      "date_display": "12 décembre 2025",
-      "type_logement": "Hôtel - 8 chambres contaminées",
-      "surface": "320m²",
-      "niveau_infestation": "Critique",
-      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
-      "duree_intervention": "14 heures",
-      "resultat": "8 chambres traitées - Reprise activité 24h après - 0 avis négatif depuis",
-      "temoignage": {
-        "texte": "Une crise majeure pour notre établissement. Expert Punaise 92 a compris l'urgence et la nécessité de discrétion absolue. Les chambres ont été traitées et remises en service en 24h. Vous avez sauvé notre réputation.",
-        "auteur": "Mme Sophie M., Directrice de l'hôtel",
-        "note": 5
-      },
-      "imageUrl": null,
-      "galleryUrls": [],
-      "tags": ["hôtel", "urgence professionnelle", "discrétion", "réputation préservée"],
-      "seo_title": "Intervention Urgente Hôtel Boulogne-Billancourt | Discrétion Totale",
-      "seo_description": "Traitement d'urgence d'un hôtel 3 étoiles à Boulogne-Billancourt."
-    }
-  ],
-  "articles_info": [
-    {
-      "article_slug": "prix-traitement-punaises-nanterre-2026",
-      "city_slug": "nanterre",
-      "titre_seo": "Prix Traitement Punaises de Lit à Nanterre en 2026 : Tarifs et Devis",
-      "titre_court": "Prix 2026 à Nanterre",
-      "categorie": "tarifs",
-      "categorie_label": "Guide Tarifs",
-      "temps_lecture": "8 min",
-      "date_publication": "2026-01-20",
-      "date_mise_a_jour": "2026-01-25",
-      "auteur": "Expert Punaise 92",
-      "imageUrl": null,
-      "corps_texte": {
-        "introduction": "Vous êtes confronté à une infestation de punaises de lit à Nanterre et vous vous interrogez sur le coût d'un traitement professionnel ?",
-        "sections": [
-          {
-            "titre": "Grille tarifaire 2026 à Nanterre",
-            "contenu": "Les prix varient selon la surface et le niveau d'infestation. Pour un studio (< 30m²), comptez entre 350€ et 500€. Un appartement T2-T3 (30-70m²) sera facturé entre 450€ et 750€."
-          },
-          {
-            "titre": "Facteurs influençant le prix",
-            "contenu": "Plusieurs éléments impactent le tarif final : la surface à traiter, le niveau d'infestation, l'accessibilité du logement."
-          }
-        ],
-        "conclusion": "Un traitement thermique professionnel à Nanterre représente un investissement de 450€ à 1200€ selon votre situation."
-      },
-      "lien_hub_national": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
-      "ancre_lien_hub": "Découvrir le procédé thermique Multi AIR-AIR°",
-      "tags": ["prix", "tarifs", "devis", "nanterre", "2026"],
-      "seo_description": "Guide complet des prix de traitement punaises de lit à Nanterre en 2026."
-    },
-    {
-      "article_slug": "loi-elan-obligations-bailleurs-92",
-      "city_slug": null,
-      "titre_seo": "Loi ELAN et Punaises de Lit : Obligations des Bailleurs dans le 92",
-      "titre_court": "Loi ELAN et bailleurs 92",
-      "categorie": "reglementation",
-      "categorie_label": "Réglementation",
-      "temps_lecture": "10 min",
-      "date_publication": "2026-01-18",
-      "date_mise_a_jour": "2026-01-25",
-      "auteur": "Expert Punaise 92",
-      "imageUrl": null,
-      "corps_texte": {
-        "introduction": "La loi ELAN du 23 novembre 2018 a renforcé les obligations des bailleurs en matière de décence des logements.",
-        "sections": [
-          {
-            "titre": "Ce que dit la loi ELAN",
-            "contenu": "L'article 142 de la loi ELAN modifie le décret du 30 janvier 2002 relatif aux caractéristiques du logement décent."
-          },
-          {
-            "titre": "Obligations du bailleur dans le 92",
-            "contenu": "Dans les Hauts-de-Seine, le bailleur doit : délivrer un logement exempt de nuisibles à l'entrée dans les lieux."
-          }
-        ],
-        "conclusion": "La loi ELAN protège efficacement les locataires des Hauts-de-Seine."
-      },
-      "lien_hub_national": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
-      "ancre_lien_hub": "Traitement conforme aux normes biocides",
-      "tags": ["loi ELAN", "droits locataires", "obligations bailleurs", "92"],
-      "seo_description": "Loi ELAN : droits et obligations en cas de punaises de lit dans le 92."
-    },
-    {
-      "article_slug": "pourquoi-thermique-boulogne-billancourt",
-      "city_slug": "boulogne-billancourt",
-      "titre_seo": "Pourquoi Choisir le Traitement Thermique à Boulogne-Billancourt ?",
-      "titre_court": "Pourquoi le thermique à Boulogne",
-      "categorie": "technique",
-      "categorie_label": "Guide Technique",
-      "temps_lecture": "7 min",
-      "date_publication": "2026-01-22",
-      "date_mise_a_jour": "2026-01-25",
-      "auteur": "Expert Punaise 92",
-      "imageUrl": null,
-      "corps_texte": {
-        "introduction": "Boulogne-Billancourt, avec sa densité de 19 847 hab/km², est particulièrement exposée aux infestations de punaises de lit.",
-        "sections": [
-          {
-            "titre": "La résistance aux insecticides",
-            "contenu": "Depuis 2010, les punaises de lit ont développé une résistance génétique aux pyréthrinoïdes."
-          },
-          {
-            "titre": "Comment fonctionne le HugeTri400",
-            "contenu": "Notre technologie HugeTri400 élève la température de l'ensemble du logement à 58°88C pendant plusieurs heures."
-          }
-        ],
-        "conclusion": "Le traitement thermique HugeTri400 est la réponse adaptée aux défis spécifiques de Boulogne-Billancourt."
-      },
-      "lien_hub_national": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
-      "ancre_lien_hub": "Découvrir la technologie Multi AIR-AIR° en détail",
-      "tags": ["thermique", "HugeTri400", "boulogne-billancourt", "efficacité"],
-      "seo_description": "Découvrez pourquoi le traitement thermique est la solution idéale à Boulogne-Billancourt."
-    }
-  ],
+  "interventions": [],
+  "articles_info": [],
   "cities": [
     {
-      "city_slug": "boulogne-billancourt",
-      "city_name": "Boulogne-Billancourt",
-      "zip_code": "92100",
-      "pop_count": 121334,
-      "pop_density": 19847,
-      "intervention_speed": "1h30",
-      "intervention_total": 423,
-      "infestation_index": "Très élevé",
-      "risk_level": 5,
-      "city_image": "https://images.unsplash.com/photo-1596615292983-0fd02422e8db?w=800&q=80",
-      "local_situation_text": "Boulogne-Billancourt, première commune de la petite couronne avec ses 121 000 habitants, fait face à une pression immobilière intense.",
-      "district_tags": ["Pont de Sèvres", "Marcel Sembat", "Billancourt", "République", "Silly", "Prince Marmottan"],
-      "surveillance_zones": ["Île Seguin", "Musée Albert-Kahn", "Parc de Boulogne"],
-      "seasonal_data": [35, 42, 48, 62, 78, 89, 95, 92, 76, 58, 45, 38],
-      "seo_title": "Traitement Punaises de Lit Boulogne-Billancourt | Expert Certifié 92100",
-      "seo_description": "Élimination garantie des punaises de lit à Boulogne-Billancourt (92100).",
-      "faq_list": [
-        {
-          "question": "Combien coûte un traitement punaises de lit à Boulogne-Billancourt ?",
-          "answer": "Pour un appartement moyen, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
-        }
-      ]
-    },
-    {
-      "city_slug": "nanterre",
-      "city_name": "Nanterre",
-      "zip_code": "92000",
-      "pop_count": 96673,
-      "pop_density": 8234,
-      "intervention_speed": "1h45",
-      "intervention_total": 312,
-      "infestation_index": "Élevé",
-      "risk_level": 4,
-      "city_image": "https://images.unsplash.com/photo-1661197381904-83bbc9a79f47?w=800&q=80",
-      "local_situation_text": "Préfecture des Hauts-de-Seine, Nanterre combine zones universitaires et quartiers d'affaires de La Défense.",
-      "district_tags": ["Préfecture", "Université", "Pablo Picasso", "Les Fontenelles", "Petit Nanterre"],
-      "surveillance_zones": ["La Défense", "Université Paris-Nanterre"],
-      "seasonal_data": [32, 38, 45, 58, 72, 85, 91, 88, 71, 54, 42, 35],
-      "seo_title": "Traitement Punaises de Lit Nanterre | Intervention Rapide 92000",
-      "seo_description": "Expert punaises de lit à Nanterre (92000).",
-      "faq_list": [
-        {
-          "question": "Combien coûte un traitement punaises de lit à Nanterre ?",
-          "answer": "Pour un appartement moyen, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
-        }
-      ]
-    },
-    {
-      "city_slug": "colombes",
-      "city_name": "Colombes",
-      "zip_code": "92700",
-      "pop_count": 85177,
-      "pop_density": 10847,
-      "intervention_speed": "1h40",
-      "intervention_total": 298,
-      "infestation_index": "Élevé",
-      "risk_level": 4,
-      "city_image": "https://images.unsplash.com/photo-1615117156039-6a27220d7382?w=800&q=80",
-      "local_situation_text": "Colombes, troisième ville du département, présente un tissu urbain varié.",
-      "district_tags": ["Centre-ville", "Fossés-Jean", "Petit Colombes", "Europe", "Stade"],
-      "surveillance_zones": ["Stade Yves-du-Manoir", "Coulée Verte"],
-      "seasonal_data": [30, 36, 43, 56, 70, 82, 88, 85, 69, 52, 40, 33],
-      "seo_title": "Traitement Punaises de Lit Colombes | Expert Certifié 92700",
-      "seo_description": "Intervention punaises de lit Colombes (92700).",
-      "faq_list": [
-        {
-          "question": "Combien coûte un traitement punaises de lit à Colombes ?",
-          "answer": "Pour un appartement moyen, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
-        }
-      ]
-    },
-    {
-      "city_slug": "courbevoie",
-      "city_name": "Courbevoie",
-      "zip_code": "92400",
-      "pop_count": 81719,
-      "pop_density": 20429,
-      "intervention_speed": "1h20",
-      "intervention_total": 356,
-      "infestation_index": "Très élevé",
-      "risk_level": 5,
-      "city_image": "https://images.unsplash.com/photo-1657398765524-88ebe296a808?w=800&q=80",
-      "local_situation_text": "Courbevoie, porte d'entrée de La Défense, affiche une densité record.",
-      "district_tags": ["Bécon", "Charras", "Gambetta", "La Défense"],
-      "surveillance_zones": ["La Défense", "Tour First", "Parc de Bécon"],
-      "seasonal_data": [36, 43, 51, 64, 80, 92, 97, 94, 77, 59, 46, 39],
-      "seo_title": "Punaises de Lit Courbevoie La Défense | Intervention Express 92400",
-      "seo_description": "Expert punaises de lit Courbevoie et La Défense (92400).",
-      "faq_list": [
-        {
-          "question": "Intervenez-vous à La Défense ?",
-          "answer": "Oui, nous intervenons dans tout le quartier de La Défense. Véhicules banalisés pour discrétion."
-        }
-      ]
-    },
-    {
-      "city_slug": "asnieres-sur-seine",
-      "city_name": "Asnières-sur-Seine",
-      "zip_code": "92600",
-      "pop_count": 86020,
-      "pop_density": 19268,
-      "intervention_speed": "1h30",
-      "intervention_total": 387,
-      "infestation_index": "Très élevé",
-      "risk_level": 5,
-      "city_image": "https://images.unsplash.com/photo-1619123595056-7ae87408738b?w=800&q=80",
-      "local_situation_text": "Asnières-sur-Seine, avec sa densité de 19 268 hab/km², figure parmi les plus denses du 92.",
-      "district_tags": ["Bécon-les-Bruyères", "Flachat", "Centre-ville", "Grésillons"],
-      "surveillance_zones": ["Cimetière des Chiens", "Parc Robinson"],
-      "seasonal_data": [38, 44, 52, 65, 82, 94, 98, 95, 79, 61, 48, 40],
-      "seo_title": "Punaises de Lit Asnières-sur-Seine | Expert Traitement Thermique 92600",
-      "seo_description": "Extermination punaises de lit Asnières-sur-Seine (92600).",
-      "faq_list": [
-        {
-          "question": "Combien coûte un traitement punaises de lit à Asnières ?",
-          "answer": "Pour un appartement moyen, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
-        }
-      ]
-    },
-    {
-      "city_slug": "rueil-malmaison",
-      "city_name": "Rueil-Malmaison",
-      "zip_code": "92500",
-      "pop_count": 78317,
-      "pop_density": 5126,
-      "intervention_speed": "2h00",
-      "intervention_total": 187,
-      "infestation_index": "Modéré",
+      "city_slug": "test",
+      "city_name": "Test",
+      "zip_code": "00000",
+      "pop_count": 0,
+      "pop_density": 0,
+      "intervention_speed": "1h",
+      "intervention_total": 0,
+      "infestation_index": "Test",
       "risk_level": 3,
-      "city_image": "https://images.unsplash.com/photo-1668506031516-9f47c9576ce4?w=800&q=80",
-      "local_situation_text": "Rueil-Malmaison, ville résidentielle prisée, bénéficie d'une densité plus faible.",
-      "district_tags": ["Centre-ville", "Buzenval", "Coteaux", "Bords de Seine"],
-      "surveillance_zones": ["Château de Malmaison", "Hippodrome de Saint-Cloud"],
-      "seasonal_data": [25, 30, 36, 47, 60, 72, 78, 75, 61, 46, 35, 28],
-      "seo_title": "Traitement Punaises de Lit Rueil-Malmaison | Expert 92500",
-      "seo_description": "Élimination punaises de lit Rueil-Malmaison (92500).",
-      "faq_list": [
-        {
-          "question": "Combien coûte un traitement punaises de lit à Rueil-Malmaison ?",
-          "answer": "Pour un appartement moyen, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
-        }
-      ]
-    },
-    {
-      "city_slug": "issy-les-moulineaux",
-      "city_name": "Issy-les-Moulineaux",
-      "zip_code": "92130",
-      "pop_count": 69307,
-      "pop_density": 16978,
-      "intervention_speed": "1h30",
-      "intervention_total": 334,
-      "infestation_index": "Très élevé",
-      "risk_level": 5,
-      "city_image": "https://images.unsplash.com/photo-1596908565694-b5f067da5a5b?w=800&q=80",
-      "local_situation_text": "Issy-les-Moulineaux, hub numérique avec Microsoft et Orange.",
-      "district_tags": ["Val de Seine", "Centre-ville", "Les Hauts d'Issy", "Corentin Celton"],
-      "surveillance_zones": ["Île Saint-Germain", "Fort d'Issy"],
-      "seasonal_data": [34, 41, 49, 63, 79, 91, 96, 93, 76, 58, 45, 37],
-      "seo_title": "Punaises de Lit Issy-les-Moulineaux | Traitement Professionnel 92130",
-      "seo_description": "Expert punaises de lit Issy-les-Moulineaux (92130).",
-      "faq_list": [
-        {
-          "question": "Combien coûte un traitement punaises de lit à Issy ?",
-          "answer": "Pour un appartement moyen, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
-        }
-      ]
-    },
-    {
-      "city_slug": "levallois-perret",
-      "city_name": "Levallois-Perret",
-      "zip_code": "92300",
-      "pop_count": 65264,
-      "pop_density": 26633,
-      "intervention_speed": "1h15",
-      "intervention_total": 412,
-      "infestation_index": "Critique",
-      "risk_level": 5,
-      "city_image": "https://images.unsplash.com/photo-1667428759756-8229eadf16a4?w=800&q=80",
-      "local_situation_text": "Levallois-Perret détient le record de densité d'Europe avec 26 633 hab/km² !",
-      "district_tags": ["Centre-ville", "Front de Seine", "Alsace", "Ile de la Jatte"],
-      "surveillance_zones": ["Île de la Jatte", "Parc de la Planchette"],
-      "seasonal_data": [40, 48, 56, 70, 88, 98, 100, 97, 82, 64, 50, 43],
-      "seo_title": "Punaises de Lit Levallois-Perret | Urgence 24h/7j 92300",
-      "seo_description": "Traitement d'urgence punaises de lit Levallois-Perret (92300).",
-      "faq_list": [
-        {
-          "question": "Pourquoi Levallois-Perret est-elle particulièrement touchée ?",
-          "answer": "Avec 26 633 hab/km², Levallois-Perret est la ville la plus dense d'Europe. Cette proximité facilite la propagation."
-        }
-      ]
+      "city_image": "",
+      "local_situation_text": "",
+      "district_tags": [],
+      "surveillance_zones": [],
+      "seasonal_data": [],
+      "seo_title": "",
+      "seo_description": "",
+      "faq_list": []
     }
   ]
 }
