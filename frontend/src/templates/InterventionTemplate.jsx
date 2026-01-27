@@ -130,7 +130,7 @@ const InterventionTemplate = () => {
             <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-8 aspect-video flex items-center justify-center">
               <div className="text-center">
                 <Building className="w-16 h-16 text-slate-500 mx-auto mb-4" />
-                <p className="text-slate-400">Photos de l'intervention</p>
+                <p className="text-slate-400">Photos de l&apos;intervention</p>
                 <p className="text-sm text-slate-500">{type_logement}</p>
               </div>
             </div>
