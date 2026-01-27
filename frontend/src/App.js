@@ -18,16 +18,29 @@ import CertificationsPage from "./pages/Certifications/CertificationsPage";
 import DevisPage from "./pages/Devis/DevisPage";
 import VillesPage from "./pages/Villes/VillesPage";
 
-// Template dynamique
+// Templates dynamiques
 import CityTemplate from "./templates/CityTemplate";
+import PillarTemplate from "./templates/PillarTemplate";
+import InterventionTemplate from "./templates/InterventionTemplate";
+import ArticleTemplate from "./templates/ArticleTemplate";
 
-// Layout wrapper
+// Layout wrapper avec Header/Footer classique
 const Layout = ({ children }) => {
   return (
     <>
       <Header />
       {children}
       <Footer />
+      <FloatingCTA />
+    </>
+  );
+};
+
+// Layout minimaliste pour les templates dark (sans Header/Footer classiques)
+const DarkLayout = ({ children }) => {
+  return (
+    <>
+      {children}
       <FloatingCTA />
     </>
   );
@@ -52,6 +65,15 @@ function App() {
           
           {/* Route dynamique SEO-friendly pour les villes */}
           <Route path="/traitement-punaises-de-lit/:slug" element={<Layout><CityTemplate /></Layout>} />
+          
+          {/* Template Pillar - Hub Local (Interventions & Infos) */}
+          <Route path="/interventions-punaises-:slug" element={<DarkLayout><PillarTemplate /></DarkLayout>} />
+          
+          {/* Template Intervention - Preuve Sociale */}
+          <Route path="/intervention/:slug" element={<DarkLayout><InterventionTemplate /></DarkLayout>} />
+          
+          {/* Template Article Info - Longue Traîne SEO */}
+          <Route path="/guide/:slug" element={<DarkLayout><ArticleTemplate /></DarkLayout>} />
           
           {/* Redirection ancienne route vers nouvelle route SEO */}
           <Route path="/ville/:slug" element={<Navigate to="/villes" replace />} />
