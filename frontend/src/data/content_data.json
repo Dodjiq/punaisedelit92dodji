@@ -138,10 +138,8 @@
         "auteur": "M. et Mme Durand",
         "note": 5
       },
-      "images": [
-        "/assets/placeholder-haussmannien-1.jpg",
-        "/assets/placeholder-haussmannien-2.jpg"
-      ],
+      "imageUrl": null,
+      "galleryUrls": [],
       "tags": ["haussmannien", "parquet ancien", "patrimoine préservé"],
       "seo_title": "Traitement Punaises Appartement Haussmannien Levallois | Patrimoine",
       "seo_description": "Traitement thermique réussi dans un appartement haussmannien à Levallois-Perret. Parquets anciens et moulures préservés, punaises éliminées."
@@ -166,10 +164,8 @@
         "auteur": "Mme Sophie M., Directrice de l'hôtel",
         "note": 5
       },
-      "images": [
-        "/assets/placeholder-hotel-1.jpg",
-        "/assets/placeholder-hotel-2.jpg"
-      ],
+      "imageUrl": null,
+      "galleryUrls": [],
       "tags": ["hôtel", "urgence professionnelle", "discrétion", "réputation préservée"],
       "seo_title": "Intervention Urgente Hôtel Boulogne-Billancourt | Discrétion Totale",
       "seo_description": "Traitement d'urgence d'un hôtel 3 étoiles à Boulogne-Billancourt. 8 chambres traitées en 14h, reprise activité immédiate. Discrétion garantie."
