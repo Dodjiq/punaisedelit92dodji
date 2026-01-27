@@ -1,7 +1,7 @@
 import React from "react";
 import "./App.css";
 import "./styles/design-system.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
 // Layout
 import Header from "./components/layout/Header";
@@ -17,7 +17,6 @@ import GarantiePage from "./pages/Garantie/GarantiePage";
 import CertificationsPage from "./pages/Certifications/CertificationsPage";
 import DevisPage from "./pages/Devis/DevisPage";
 import VillesPage from "./pages/Villes/VillesPage";
-import VilleDetailPage from "./pages/Villes/VilleDetailPage";
 
 // Template dynamique
 import CityTemplate from "./templates/CityTemplate";
