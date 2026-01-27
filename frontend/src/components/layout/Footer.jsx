@@ -74,14 +74,19 @@ export const Footer = () => {
                 Traitement thermique professionnel, sans produits chimiques, 
                 garanti 188 jours.
               </p>
-              <div className="flex items-center gap-4">
-                {CERTIFICATIONS.slice(0, 3).map(cert => (
+              <div className="flex items-center gap-3">
+                {CERTIFICATION_LOGOS.map(logo => (
                   <div 
-                    key={cert.id}
-                    className="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center"
-                    title={cert.name}
+                    key={logo.id}
+                    className="h-10 w-auto bg-white rounded-lg p-1.5 flex items-center justify-center"
+                    title={logo.name}
                   >
-                    <Award className="w-6 h-6 text-[#10B981]" />
+                    <img 
+                      src={logo.src} 
+                      alt={logo.alt}
+                      className="h-full w-auto object-contain"
+                      loading="lazy"
+                    />
                   </div>
                 ))}
               </div>
