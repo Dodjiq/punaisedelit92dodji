@@ -69,8 +69,12 @@ const InterventionTemplate = () => {
           <nav className="flex items-center gap-2 text-sm text-slate-400 mb-8 flex-wrap">
             <Link to="/" className="hover:text-white transition-colors">Accueil</Link>
             <ChevronRight className="w-4 h-4" />
+            <Link to="/villes" className="hover:text-white transition-colors">
+              Villes 92
+            </Link>
+            <ChevronRight className="w-4 h-4" />
             <Link to={`/interventions-punaises-${city_slug}`} className="hover:text-white transition-colors">
-              Interventions {city_name}
+              {city_name}
             </Link>
             <ChevronRight className="w-4 h-4" />
             <span className="text-[#E31E24] truncate">{titre}</span>
