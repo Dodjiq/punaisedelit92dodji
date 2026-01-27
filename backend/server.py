@@ -1,4 +1,4 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter, HTTPException
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
@@ -6,9 +6,10 @@ import os
 import logging
 from pathlib import Path
 from pydantic import BaseModel, Field, ConfigDict
-from typing import List
+from typing import List, Optional, Dict, Any
 import uuid
 from datetime import datetime, timezone
+import httpx
 
 
 ROOT_DIR = Path(__file__).parent
@@ -18,6 +19,9 @@ load_dotenv(ROOT_DIR / '.env')
 mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
+
+# n8n Webhook URL (configurable via .env)
+N8N_WEBHOOK_URL = os.environ.get('N8N_WEBHOOK_URL', '')
 
 # Create the main app without a prefix
 app = FastAPI()
@@ -36,6 +40,44 @@ class StatusCheck(BaseModel):
 
 class StatusCheckCreate(BaseModel):
     client_name: str
+
+
+# ============================================
+# QUOTE REQUEST MODELS (Formulaire Devis)
+# ============================================
+
+class QuoteRequestData(BaseModel):
+    propertyType: str
+    infestationLevel: str
+    city: str
+    phone: str
+    firstName: str
+
+class QuoteRequestMetadata(BaseModel):
+    page: str
+    userAgent: str
+
+class QuoteRequest(BaseModel):
+    timestamp: str
+    source: str
+    data: QuoteRequestData
+    metadata: QuoteRequestMetadata
+
+class QuoteRequestDB(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    source: str
+    property_type: str
+    infestation_level: str
+    city: str
+    phone: str
+    first_name: str
+    page: str
+    user_agent: str
+    webhook_sent: bool = False
+    webhook_response: Optional[str] = None
 
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
