@@ -53,8 +53,8 @@ function App() {
           {/* Route dynamique SEO-friendly pour les villes */}
           <Route path="/traitement-punaises-de-lit/:slug" element={<Layout><CityTemplate /></Layout>} />
           
-          {/* Ancienne route (redirection) */}
-          <Route path="/ville/:slug" element={<Layout><VilleDetailPage /></Layout>} />
+          {/* Redirection ancienne route vers nouvelle route SEO */}
+          <Route path="/ville/:slug" element={<Navigate to="/villes" replace />} />
           
           {/* Fallback */}
           <Route path="*" element={<Layout><HomePage /></Layout>} />
