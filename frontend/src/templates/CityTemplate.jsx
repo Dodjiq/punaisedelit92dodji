@@ -15,6 +15,12 @@ import {
 // Import du fichier de données centralisé
 import contentData from '../data/content_data.json';
 
+// Import du formulaire de devis rapide
+import QuickQuoteForm from '../components/forms/QuickQuoteForm';
+
+// Import de la barre de réassurance
+import TrustBar from '../components/shared/TrustBar';
+
 // ============================================
 // COMPOSANTS DU DESIGN SYSTEM (Verrouillés)
 // ============================================
