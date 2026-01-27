@@ -67,7 +67,7 @@ function App() {
           <Route path="/traitement-punaises-de-lit/:slug" element={<Layout><CityTemplate /></Layout>} />
           
           {/* Template Pillar - Hub Local (Interventions & Infos) */}
-          <Route path="/interventions-punaises-:slug" element={<DarkLayout><PillarTemplate /></DarkLayout>} />
+          <Route path="/interventions-punaises/:slug" element={<DarkLayout><PillarTemplate /></DarkLayout>} />
           
           {/* Template Intervention - Preuve Sociale */}
           <Route path="/intervention/:slug" element={<DarkLayout><InterventionTemplate /></DarkLayout>} />
