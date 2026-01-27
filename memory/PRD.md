@@ -138,6 +138,22 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 | Levallois-Perret | 92300 | levallois-perret | Critique |
 | Issy-les-Moulineaux | 92130 | issy-les-moulineaux | Très élevé |
 
+## Navigation et Liens
+
+### Depuis Page Ville (CityTemplate)
+- Section "Interventions & Guides" → liens vers interventions et articles
+- Bouton "Voir tout le hub {ville}" → PillarTemplate
+
+### Depuis Hub Pillar (PillarTemplate)
+- Bouton "Voir la page ville" → CityTemplate
+- Cartes interventions → InterventionTemplate
+- Cartes articles → ArticleTemplate
+- Liens Hub National → https://lecongelothermique.fr
+
+### Depuis Intervention/Article
+- Breadcrumb retour vers Hub Pillar
+- Lien sidebar "Hub National" vers Le Congélo Thermique
+
 ## Backlog
 
 ### P1 - Priorité Haute
