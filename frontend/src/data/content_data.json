@@ -86,10 +86,8 @@
         "auteur": "Mme Fatima B.",
         "note": 5
       },
-      "images": [
-        "/assets/placeholder-intervention-1.jpg",
-        "/assets/placeholder-intervention-2.jpg"
-      ],
+      "imageUrl": null,
+      "galleryUrls": [],
       "tags": ["logement social", "infestation critique", "succès après échec chimique"],
       "seo_title": "Intervention Punaises Résidence Pablo Picasso Nanterre | Cas Client",
       "seo_description": "Éradication réussie d'une infestation critique de punaises de lit à la Résidence Pablo Picasso, Nanterre. Traitement thermique HugeTri400 après 3 échecs chimiques."
@@ -114,10 +112,8 @@
         "auteur": "M. Jean-Pierre L., Directeur Administratif",
         "note": 5
       },
-      "images": [
-        "/assets/placeholder-bureau-1.jpg",
-        "/assets/placeholder-bureau-2.jpg"
-      ],
+      "imageUrl": null,
+      "galleryUrls": [],
       "tags": ["bureaux", "La Défense", "intervention nocturne", "discrétion professionnelle"],
       "seo_title": "Traitement Punaises Bureaux La Défense Courbevoie | Intervention Pro",
       "seo_description": "Intervention discrète de nuit dans des bureaux à La Défense. Traitement thermique sans perturbation de l'activité professionnelle. Zéro récidive."
