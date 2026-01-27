@@ -8,7 +8,7 @@
     "phone": 33785716207,
     "phone_raw": 33785716207,
     "email": "contact@expertpunaise92.fr",
-    "guarantee_days": 188,
+    "guarantee_days": 900,
     "temp_range": "58°C - 88°C",
     "colors": {
       "primary": "#E31E24",
@@ -96,7 +96,7 @@
         },
         {
           "label": "Garantie",
-          "value": "188 jours"
+          "value": "900 jours"
         }
       ]
     }
@@ -369,18 +369,18 @@
         "Parc de Boulogne"
       ],
       "seasonal_data": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        35,
+        42,
+        48,
+        62,
+        78,
+        89,
+        95,
+        92,
+        76,
+        58,
+        45,
+        38
       ],
       "seo_title": "Traitement Punaises de Lit Boulogne-Billancourt | Expert Certifié 92100",
       "seo_description": "Élimination garantie des punaises de lit à Boulogne-Billancourt (92100). Intervention en 1h30. Garantie 188 jours.",
