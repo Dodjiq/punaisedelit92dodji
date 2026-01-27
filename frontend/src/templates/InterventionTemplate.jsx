@@ -160,7 +160,7 @@ const InterventionTemplate = () => {
                   {[
                     { label: 'Type de logement', value: type_logement, icon: Home },
                     { label: 'Surface traitée', value: surface, icon: Building },
-                    { label: 'Niveau d&apos;infestation', value: niveau_infestation, icon: AlertTriangle },
+                    { label: "Niveau d'infestation", value: niveau_infestation, icon: AlertTriangle },
                     { label: 'Technique utilisée', value: technique_utilisee, icon: Thermometer },
                     { label: 'Durée intervention', value: duree_intervention, icon: Clock },
                     { label: 'Quartier', value: quartier, icon: MapPin }
