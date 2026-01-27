@@ -306,7 +306,7 @@ const PillarTemplate = () => {
               </div>
 
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-                Besoin d'une intervention à {city_name} ?
+                Besoin d&apos;une intervention à {city_name} ?
               </h2>
               <p className="text-white/90 mb-8 max-w-xl mx-auto">
                 Notre équipe intervient en moins de 2h avec la technologie HugeTri400™. 
