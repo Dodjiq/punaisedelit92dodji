@@ -494,6 +494,61 @@ const CityTemplate = () => {
         </div>
       </section>
 
+      {/* SECTION FORMULAIRE DEVIS EXPRESS */}
+      <section className="py-16 md:py-20 bg-gradient-to-br from-[#0066B3]/5 via-white to-[#10B981]/5">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            {/* Texte d'accroche */}
+            <div className="animate-fade-up">
+              <div className="inline-flex items-center gap-2 bg-[#E31E24]/10 text-[#E31E24] px-4 py-2 rounded-full text-sm font-bold mb-4">
+                <Clock className="w-4 h-4" />
+                Devis en 60 secondes
+              </div>
+              
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-4">
+                Devis gratuit pour <span className="text-[#0066B3]">{city_name}</span>
+              </h2>
+              
+              <p className="text-lg text-gray-600 mb-6">
+                Remplissez ce formulaire express et recevez un devis personnalisé en moins de 60 minutes. 
+                Nos experts connaissent parfaitement {city_name} et ses quartiers.
+              </p>
+              
+              <ul className="space-y-3 mb-6">
+                {[
+                  'Diagnostic gratuit sur place',
+                  `Intervention en ${intervention_speed}`,
+                  `Garantie ${contentData.site_config.guarantee_days} jours`,
+                  'Traitement thermique sans produit chimique'
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-gray-700">
+                    <CheckCircle className="w-5 h-5 text-[#10B981]" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              
+              {/* Badges de confiance */}
+              <div className="flex items-center gap-4 flex-wrap">
+                <div className="flex items-center gap-2 bg-white rounded-full px-4 py-2 shadow-sm border border-gray-100">
+                  <Shield className="w-4 h-4 text-[#10B981]" />
+                  <span className="text-sm font-medium text-gray-700">Certifié Certibiocide</span>
+                </div>
+                <div className="flex items-center gap-2 bg-white rounded-full px-4 py-2 shadow-sm border border-gray-100">
+                  <CheckCircle className="w-4 h-4 text-[#0066B3]" />
+                  <span className="text-sm font-medium text-gray-700">+{intervention_total} interventions</span>
+                </div>
+              </div>
+            </div>
+            
+            {/* Formulaire */}
+            <div className="animate-fade-up">
+              <QuickQuoteForm cityName={city_name} />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Final */}
       <section className="py-16 bg-[#1A1A2E]">
         <div className="container mx-auto px-4 text-center">
