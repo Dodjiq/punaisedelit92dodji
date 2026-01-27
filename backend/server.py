@@ -199,6 +199,92 @@ async def get_quote_requests():
     requests = await db.quote_requests.find({}, {"_id": 0}).to_list(1000)
     return requests
 
+
+# ============================================
+# CONTENT UPDATE ENDPOINT (n8n → Site)
+# ============================================
+
+class ContentUpdate(BaseModel):
+    """Modèle pour la mise à jour du contenu depuis n8n"""
+    site_config: Optional[Dict[str, Any]] = None
+    comparison_table: Optional[Dict[str, Any]] = None
+    interventions: Optional[List[Dict[str, Any]]] = None
+    articles_info: Optional[List[Dict[str, Any]]] = None
+    cities: Optional[List[Dict[str, Any]]] = None
+
+@api_router.post("/update-content")
+async def update_content(content: Dict[str, Any]):
+    """
+    Endpoint pour recevoir le JSON complet depuis n8n.
+    Met à jour le fichier content_data.json du frontend.
+    """
+    import json
+    
+    content_file = Path(__file__).parent.parent / "frontend" / "src" / "data" / "content_data.json"
+    
+    try:
+        # Validation basique : vérifier que les clés principales existent
+        required_keys = ["site_config", "cities"]
+        for key in required_keys:
+            if key not in content:
+                raise HTTPException(status_code=400, detail=f"Clé requise manquante: {key}")
+        
+        # Sauvegarder le nouveau contenu
+        with open(content_file, "w", encoding="utf-8") as f:
+            json.dump(content, f, ensure_ascii=False, indent=2)
+        
+        logger.info(f"Content updated successfully. Interventions: {len(content.get('interventions', []))}, Articles: {len(content.get('articles_info', []))}")
+        
+        # Log en base pour historique
+        await db.content_updates.insert_one({
+            "timestamp": datetime.now(timezone.utc).isoformat(),
+            "interventions_count": len(content.get('interventions', [])),
+            "articles_count": len(content.get('articles_info', [])),
+            "cities_count": len(content.get('cities', []))
+        })
+        
+        return {
+            "success": True,
+            "message": "Contenu mis à jour avec succès",
+            "stats": {
+                "interventions": len(content.get('interventions', [])),
+                "articles": len(content.get('articles_info', [])),
+                "cities": len(content.get('cities', []))
+            }
+        }
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Error updating content: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"Erreur lors de la mise à jour: {str(e)}")
+
+
+@api_router.get("/content")
+async def get_content():
+    """
+    Endpoint pour récupérer le contenu actuel (debug/vérification).
+    """
+    import json
+    
+    content_file = Path(__file__).parent.parent / "frontend" / "src" / "data" / "content_data.json"
+    
+    try:
+        with open(content_file, "r", encoding="utf-8") as f:
+            content = json.load(f)
+        
+        return {
+            "success": True,
+            "stats": {
+                "interventions": len(content.get('interventions', [])),
+                "articles": len(content.get('articles_info', [])),
+                "cities": len(content.get('cities', []))
+            },
+            "data": content
+        }
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Erreur lecture: {str(e)}")
+
+
 # Include the router in the main app
 app.include_router(api_router)
 
