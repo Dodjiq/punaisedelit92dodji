@@ -307,27 +307,36 @@ const CityTemplate = () => {
               </div>
             </div>
 
-            {/* Image Ville */}
-            {city_image && (
-              <div className="relative animate-fade-up">
-                <img 
-                  src={city_image} 
-                  alt={`${city_name} - Hauts-de-Seine ${zip_code}`}
-                  className="w-full h-72 md:h-96 object-cover rounded-2xl shadow-xl"
-                />
-                <div className="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur-sm rounded-xl p-4">
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <div className="font-bold text-[#1A1A2E]">{city_name}</div>
-                      <div className="text-sm text-gray-500">Hauts-de-Seine ({zip_code})</div>
-                    </div>
-                    <div className={`${riskStyle.bg} text-white px-3 py-1 rounded-full text-sm font-semibold`}>
-                      {infestation_index}
-                    </div>
+            {/* Image Ville avec lazy loading */}
+            <div className="relative animate-fade-up">
+              <img 
+                src={city_image} 
+                alt={`${city_name} - Hauts-de-Seine ${zip_code}`}
+                loading="lazy"
+                decoding="async"
+                className="w-full h-72 md:h-96 object-cover rounded-2xl shadow-lg border border-white/10"
+                onError={(e) => {
+                  e.target.style.display = 'none';
+                  e.target.nextElementSibling?.classList.remove('hidden');
+                }}
+              />
+              {/* Fallback placeholder si l'image ne charge pas */}
+              <div className="hidden absolute inset-0 bg-gradient-to-br from-[#0066B3]/30 via-slate-200 to-[#E31E24]/20 rounded-2xl flex items-center justify-center">
+                <span className="text-slate-500 font-medium">{city_name}</span>
+              </div>
+              {/* Info overlay */}
+              <div className="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur-sm rounded-xl p-4">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <div className="font-bold text-[#1A1A2E]">{city_name}</div>
+                    <div className="text-sm text-gray-500">Hauts-de-Seine ({zip_code})</div>
+                  </div>
+                  <div className={`${riskStyle.bg} text-white px-3 py-1 rounded-full text-sm font-semibold`}>
+                    {infestation_index}
                   </div>
                 </div>
               </div>
-            )}
+            </div>
           </div>
         </div>
         
