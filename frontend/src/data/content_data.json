@@ -1,0 +1,306 @@
+{
+  "site_config": {
+    "brand_name": "Expert Punaise 92",
+    "network": "Le Congélo Thermique",
+    "technology": "HugeTri400",
+    "phone": "07 85 71 62 07",
+    "phone_raw": "0785716207",
+    "email": "contact@expertpunaise92.fr",
+    "guarantee_days": 188,
+    "temp_range": "58°C - 88°C",
+    "colors": {
+      "primary": "#E31E24",
+      "secondary": "#0066B3",
+      "accent": "#10B981"
+    },
+    "images": {
+      "team_vehicle": "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/24wbvae1_Remove_the_street_202601262135.jpeg",
+      "team_portrait": "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/go65nmnt_Theres_a_bear_202601262131.jpeg",
+      "team_action": "https://customer-assets.emergentagent.com/job_punaisexpert92/artifacts/4u52oozv_Remove_the_bear_202601262156.jpeg"
+    }
+  },
+  "comparison_table": {
+    "chemical": {
+      "title": "Traitement Chimique Classique",
+      "recommended": false,
+      "points": [
+        { "label": "Passages nécessaires", "value": "3 à 5 passages" },
+        { "label": "Produits", "value": "Insecticides toxiques" },
+        { "label": "Durée totale", "value": "6 à 8 semaines" },
+        { "label": "Impact santé", "value": "Risques allergies, irritations" },
+        { "label": "Efficacité", "value": "70-80% (résistances)" },
+        { "label": "Garantie", "value": "Aucune ou 30 jours" }
+      ]
+    },
+    "thermal": {
+      "title": "HugeTri400 - Traitement Thermique",
+      "recommended": true,
+      "points": [
+        { "label": "Passages nécessaires", "value": "1 seul passage" },
+        { "label": "Produits", "value": "Aucun (chaleur pure)" },
+        { "label": "Durée totale", "value": "1 journée" },
+        { "label": "Impact santé", "value": "100% sain" },
+        { "label": "Efficacité", "value": "100% (œufs inclus)" },
+        { "label": "Garantie", "value": "188 jours" }
+      ]
+    }
+  },
+  "cities": [
+    {
+      "city_slug": "boulogne-billancourt",
+      "city_name": "Boulogne-Billancourt",
+      "zip_code": "92100",
+      "pop_count": 121334,
+      "pop_density": 19847,
+      "intervention_speed": "1h30",
+      "intervention_total": 423,
+      "infestation_index": "Très élevé",
+      "risk_level": 5,
+      "city_image": "https://images.unsplash.com/photo-1596615292983-0fd02422e8db?w=800&q=80",
+      "local_situation_text": "Boulogne-Billancourt, première commune de la petite couronne avec ses 121 000 habitants, fait face à une pression immobilière intense. La densité exceptionnelle de 19 847 hab/km² et le flux constant entre Paris et la banlieue créent un terrain propice à la prolifération des punaises de lit. Les quartiers résidentiels huppés comme Silly ou Prince Marmottan ne sont pas épargnés.",
+      "district_tags": ["Pont de Sèvres", "Marcel Sembat", "Billancourt", "République", "Silly", "Prince Marmottan", "Parchamp", "Reine"],
+      "surveillance_zones": ["Île Seguin", "Musée Albert-Kahn", "Parc de Boulogne", "Studios de Boulogne"],
+      "seasonal_data": [35, 42, 48, 62, 78, 89, 95, 92, 76, 58, 45, 38],
+      "seo_title": "Traitement Punaises de Lit Boulogne-Billancourt | Expert Certifié 92100",
+      "seo_description": "Élimination garantie des punaises de lit à Boulogne-Billancourt (92100). Intervention en 2h, traitement thermique HugeTri400 sans produits chimiques. Garantie 188 jours.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Boulogne-Billancourt ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen à Boulogne-Billancourt, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
+        },
+        {
+          "question": "Quel est le délai d'intervention à Boulogne-Billancourt ?",
+          "answer": "Nous intervenons en 1h30 maximum à Boulogne-Billancourt. En urgence, un technicien peut être sur place en moins de 2h."
+        },
+        {
+          "question": "Intervenez-vous dans tous les quartiers de Boulogne-Billancourt ?",
+          "answer": "Oui, nous couvrons l'intégralité de Boulogne-Billancourt : Pont de Sèvres, Marcel Sembat, Billancourt, République et tous les autres quartiers."
+        }
+      ]
+    },
+    {
+      "city_slug": "nanterre",
+      "city_name": "Nanterre",
+      "zip_code": "92000",
+      "pop_count": 96673,
+      "pop_density": 8234,
+      "intervention_speed": "1h45",
+      "intervention_total": 312,
+      "infestation_index": "Élevé",
+      "risk_level": 4,
+      "city_image": "https://images.unsplash.com/photo-1661197381904-83bbc9a79f47?w=800&q=80",
+      "local_situation_text": "Préfecture des Hauts-de-Seine, Nanterre combine zones universitaires, quartiers d'affaires de La Défense et habitat social. Cette mixité génère des mouvements de population importants, vecteurs de propagation des nuisibles. Le campus universitaire et ses 35 000 étudiants représentent une zone à surveiller particulièrement.",
+      "district_tags": ["Préfecture", "Université", "Pablo Picasso", "Les Fontenelles", "Petit Nanterre", "Chemin de l'Île", "Centre-ville", "Mont-Valérien"],
+      "surveillance_zones": ["La Défense", "Université Paris-Nanterre", "Préfecture des Hauts-de-Seine", "Parc André Malraux"],
+      "seasonal_data": [32, 38, 45, 58, 72, 85, 91, 88, 71, 54, 42, 35],
+      "seo_title": "Traitement Punaises de Lit Nanterre | Intervention Rapide 92000",
+      "seo_description": "Expert punaises de lit à Nanterre (92000). Traitement thermique professionnel HugeTri400, intervention en 2h. La Défense, Université, tous quartiers.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Nanterre ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen à Nanterre, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
+        },
+        {
+          "question": "Quel est le délai d'intervention à Nanterre ?",
+          "answer": "Nous intervenons en 1h45 maximum à Nanterre. En urgence, un technicien peut être sur place en moins de 2h."
+        },
+        {
+          "question": "Intervenez-vous dans tous les quartiers de Nanterre ?",
+          "answer": "Oui, nous couvrons l'intégralité de Nanterre : Préfecture, Université, Pablo Picasso, La Défense et tous les autres quartiers."
+        }
+      ]
+    },
+    {
+      "city_slug": "asnieres-sur-seine",
+      "city_name": "Asnières-sur-Seine",
+      "zip_code": "92600",
+      "pop_count": 86020,
+      "pop_density": 19268,
+      "intervention_speed": "1h30",
+      "intervention_total": 387,
+      "infestation_index": "Très élevé",
+      "risk_level": 5,
+      "city_image": "https://images.unsplash.com/photo-1619123595056-7ae87408738b?w=800&q=80",
+      "local_situation_text": "Asnières-sur-Seine, avec sa densité de 19 268 hab/km², figure parmi les villes les plus denses du 92. La proximité immédiate avec Paris (17ème et 18ème) et les échanges quotidiens via le métro ligne 13 favorisent la circulation des punaises de lit. Les immeubles haussmanniens du centre-ville sont particulièrement vulnérables.",
+      "district_tags": ["Bécon-les-Bruyères", "Bac-Bécon", "Flachat", "Centre-ville", "Quartier des Grésillons", "Bourguignons", "Voltaire"],
+      "surveillance_zones": ["Cimetière des Chiens", "Parc Robinson", "Théâtre Armande Béjart", "Île Robinson"],
+      "seasonal_data": [38, 44, 52, 65, 82, 94, 98, 95, 79, 61, 48, 40],
+      "seo_title": "Punaises de Lit Asnières-sur-Seine | Expert Traitement Thermique 92600",
+      "seo_description": "Extermination punaises de lit Asnières-sur-Seine (92600). Méthode thermique HugeTri400 100% écologique. Bécon, Flachat, Centre-ville. Garantie 188 jours.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Asnières-sur-Seine ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen à Asnières-sur-Seine, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
+        },
+        {
+          "question": "Quel est le délai d'intervention à Asnières-sur-Seine ?",
+          "answer": "Nous intervenons en 1h30 maximum à Asnières-sur-Seine. En urgence, un technicien peut être sur place en moins de 2h."
+        },
+        {
+          "question": "Intervenez-vous dans tous les quartiers d'Asnières-sur-Seine ?",
+          "answer": "Oui, nous couvrons l'intégralité d'Asnières-sur-Seine : Bécon-les-Bruyères, Flachat, Centre-ville et tous les autres quartiers."
+        }
+      ]
+    },
+    {
+      "city_slug": "colombes",
+      "city_name": "Colombes",
+      "zip_code": "92700",
+      "pop_count": 85177,
+      "pop_density": 10847,
+      "intervention_speed": "1h40",
+      "intervention_total": 298,
+      "infestation_index": "Élevé",
+      "risk_level": 4,
+      "city_image": "https://images.unsplash.com/photo-1615117156039-6a27220d7382?w=800&q=80",
+      "local_situation_text": "Colombes, troisième ville du département par sa population, présente un tissu urbain varié mêlant pavillonnaire et collectif. Les quartiers proches de la gare et les zones de renouvellement urbain comme les Fossés-Jean connaissent une recrudescence d'infestations. La ville accueille de nombreux événements sportifs au stade Yves-du-Manoir.",
+      "district_tags": ["Centre-ville", "Fossés-Jean", "Petit Colombes", "Europe", "Wiener", "Stade", "Agents", "Gare"],
+      "surveillance_zones": ["Stade Yves-du-Manoir", "Coulée Verte", "Église Saint-Pierre-Saint-Paul", "Île Marante"],
+      "seasonal_data": [30, 36, 43, 56, 70, 82, 88, 85, 69, 52, 40, 33],
+      "seo_title": "Traitement Punaises de Lit Colombes | Expert Certifié 92700",
+      "seo_description": "Intervention punaises de lit Colombes (92700). Traitement thermique sans chimie, résultat garanti 188 jours. Centre-ville, Petit Colombes, tous secteurs.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Colombes ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen à Colombes, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
+        },
+        {
+          "question": "Quel est le délai d'intervention à Colombes ?",
+          "answer": "Nous intervenons en 1h40 maximum à Colombes. En urgence, un technicien peut être sur place en moins de 2h."
+        },
+        {
+          "question": "Intervenez-vous dans tous les quartiers de Colombes ?",
+          "answer": "Oui, nous couvrons l'intégralité de Colombes : Centre-ville, Fossés-Jean, Petit Colombes et tous les autres quartiers."
+        }
+      ]
+    },
+    {
+      "city_slug": "courbevoie",
+      "city_name": "Courbevoie",
+      "zip_code": "92400",
+      "pop_count": 81719,
+      "pop_density": 20429,
+      "intervention_speed": "1h20",
+      "intervention_total": 356,
+      "infestation_index": "Très élevé",
+      "risk_level": 5,
+      "city_image": "https://images.unsplash.com/photo-1657398765524-88ebe296a808?w=800&q=80",
+      "local_situation_text": "Courbevoie, porte d'entrée de La Défense, affiche une densité record de 20 429 hab/km². Le quartier d'affaires génère un flux de plus de 180 000 personnes quotidiennement. Les résidences de standing comme les logements plus modestes sont touchés. La rotation locative élevée accentue les risques de propagation.",
+      "district_tags": ["Bécon", "Charras", "Gambetta", "Faubourg de l'Arche", "Centre-ville", "Marceau", "La Défense"],
+      "surveillance_zones": ["La Défense", "Tour First", "Pavillon des Indes", "Parc de Bécon"],
+      "seasonal_data": [36, 43, 51, 64, 80, 92, 97, 94, 77, 59, 46, 39],
+      "seo_title": "Punaises de Lit Courbevoie La Défense | Intervention Express 92400",
+      "seo_description": "Expert punaises de lit Courbevoie et La Défense (92400). Traitement discret pour particuliers et entreprises. Intervention < 2h, garantie 188 jours.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Courbevoie ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen à Courbevoie, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
+        },
+        {
+          "question": "Quel est le délai d'intervention à Courbevoie ?",
+          "answer": "Nous intervenons en 1h20 maximum à Courbevoie. En urgence, un technicien peut être sur place en moins de 2h."
+        },
+        {
+          "question": "Intervenez-vous à La Défense ?",
+          "answer": "Oui, nous intervenons dans tout le quartier de La Défense, y compris les bureaux et résidences. Véhicules banalisés pour discrétion."
+        }
+      ]
+    },
+    {
+      "city_slug": "rueil-malmaison",
+      "city_name": "Rueil-Malmaison",
+      "zip_code": "92500",
+      "pop_count": 78317,
+      "pop_density": 5126,
+      "intervention_speed": "2h00",
+      "intervention_total": 187,
+      "infestation_index": "Modéré",
+      "risk_level": 3,
+      "city_image": "https://images.unsplash.com/photo-1668506031516-9f47c9576ce4?w=800&q=80",
+      "local_situation_text": "Rueil-Malmaison, ville résidentielle prisée, bénéficie d'une densité plus faible que ses voisines. Cependant, les quartiers pavillonnaires ne sont pas à l'abri : les punaises de lit voyagent dans les bagages et meubles d'occasion. Les zones proches du RER A (Rueil-Malmaison et Nanterre-Préfecture) sont les plus exposées.",
+      "district_tags": ["Centre-ville", "Buzenval", "Coteaux", "Mazurières", "Plaine-Gare", "Bords de Seine", "Jonchère"],
+      "surveillance_zones": ["Château de Malmaison", "Hippodrome de Saint-Cloud", "Île de Chatou", "Forêt domaniale"],
+      "seasonal_data": [25, 30, 36, 47, 60, 72, 78, 75, 61, 46, 35, 28],
+      "seo_title": "Traitement Punaises de Lit Rueil-Malmaison | Expert 92500",
+      "seo_description": "Élimination punaises de lit Rueil-Malmaison (92500). Méthode thermique HugeTri400 respectueuse de l'environnement. Buzenval, Centre-ville. Garantie 188 jours.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Rueil-Malmaison ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen à Rueil-Malmaison, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
+        },
+        {
+          "question": "Quel est le délai d'intervention à Rueil-Malmaison ?",
+          "answer": "Nous intervenons en 2h00 maximum à Rueil-Malmaison. En urgence, un technicien peut être sur place rapidement."
+        },
+        {
+          "question": "Intervenez-vous dans tous les quartiers de Rueil-Malmaison ?",
+          "answer": "Oui, nous couvrons l'intégralité de Rueil-Malmaison : Centre-ville, Buzenval, Coteaux et tous les autres quartiers."
+        }
+      ]
+    },
+    {
+      "city_slug": "issy-les-moulineaux",
+      "city_name": "Issy-les-Moulineaux",
+      "zip_code": "92130",
+      "pop_count": 69307,
+      "pop_density": 16978,
+      "intervention_speed": "1h30",
+      "intervention_total": 334,
+      "infestation_index": "Très élevé",
+      "risk_level": 5,
+      "city_image": "https://images.unsplash.com/photo-1596908565694-b5f067da5a5b?w=800&q=80",
+      "local_situation_text": "Issy-les-Moulineaux, hub numérique avec les sièges de Microsoft et Orange, attire une population jeune et connectée. La densité de 16 978 hab/km² et les nombreux immeubles récents créent un terrain favorable aux infestations. Le quartier Val de Seine, avec ses tours de bureaux transformées en logements, nécessite une vigilance accrue.",
+      "district_tags": ["Val de Seine", "Centre-ville", "Les Hauts d'Issy", "Corentin Celton", "Mairie", "Île Saint-Germain"],
+      "surveillance_zones": ["Île Saint-Germain", "Parc départemental", "Fort d'Issy", "Aquaboulevard"],
+      "seasonal_data": [34, 41, 49, 63, 79, 91, 96, 93, 76, 58, 45, 37],
+      "seo_title": "Punaises de Lit Issy-les-Moulineaux | Traitement Professionnel 92130",
+      "seo_description": "Expert punaises de lit Issy-les-Moulineaux (92130). Intervention rapide Val de Seine, Centre-ville. Traitement thermique HugeTri400. Garantie 188 jours.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Issy-les-Moulineaux ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen à Issy-les-Moulineaux, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
+        },
+        {
+          "question": "Quel est le délai d'intervention à Issy-les-Moulineaux ?",
+          "answer": "Nous intervenons en 1h30 maximum à Issy-les-Moulineaux. En urgence, un technicien peut être sur place en moins de 2h."
+        },
+        {
+          "question": "Intervenez-vous dans tous les quartiers d'Issy-les-Moulineaux ?",
+          "answer": "Oui, nous couvrons l'intégralité d'Issy-les-Moulineaux : Val de Seine, Centre-ville, Les Hauts d'Issy et tous les autres quartiers."
+        }
+      ]
+    },
+    {
+      "city_slug": "levallois-perret",
+      "city_name": "Levallois-Perret",
+      "zip_code": "92300",
+      "pop_count": 65264,
+      "pop_density": 26633,
+      "intervention_speed": "1h15",
+      "intervention_total": 412,
+      "infestation_index": "Critique",
+      "risk_level": 5,
+      "city_image": "https://images.unsplash.com/photo-1667428759756-8229eadf16a4?w=800&q=80",
+      "local_situation_text": "Levallois-Perret détient le record de densité d'Europe avec 26 633 hab/km² ! Cette concentration extrême, combinée à la proximité immédiate de Paris (17ème), en fait un épicentre des infestations du 92. Chaque immeuble touché peut rapidement contaminer tout un pâté de maisons. L'intervention rapide est absolument critique.",
+      "district_tags": ["Centre-ville", "Front de Seine", "Alsace", "Ile de la Jatte", "Neuilly-Bineau", "Chaptal"],
+      "surveillance_zones": ["Île de la Jatte", "Parc de la Planchette", "Hôtel de Ville", "Temple protestant"],
+      "seasonal_data": [40, 48, 56, 70, 88, 98, 100, 97, 82, 64, 50, 43],
+      "seo_title": "Punaises de Lit Levallois-Perret | Urgence 24h/7j 92300",
+      "seo_description": "Traitement d'urgence punaises de lit Levallois-Perret (92300). Ville la plus dense d'Europe - intervention prioritaire < 2h. Garantie 188 jours.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Levallois-Perret ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen à Levallois-Perret, comptez entre 450€ et 900€. Devis gratuit après diagnostic."
+        },
+        {
+          "question": "Quel est le délai d'intervention à Levallois-Perret ?",
+          "answer": "Nous intervenons en 1h15 maximum à Levallois-Perret. Étant la ville la plus dense d'Europe, nous priorisons les interventions."
+        },
+        {
+          "question": "Pourquoi Levallois-Perret est-elle particulièrement touchée ?",
+          "answer": "Avec 26 633 hab/km², Levallois-Perret est la ville la plus dense d'Europe. Cette proximité facilite la propagation entre immeubles."
+        }
+      ]
+    }
+  ]
+}
