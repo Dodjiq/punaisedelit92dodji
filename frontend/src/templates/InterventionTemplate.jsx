@@ -160,7 +160,7 @@ const InterventionTemplate = () => {
                   {[
                     { label: 'Type de logement', value: type_logement, icon: Home },
                     { label: 'Surface traitée', value: surface, icon: Building },
-                    { label: 'Niveau d\'infestation', value: niveau_infestation, icon: AlertTriangle },
+                    { label: 'Niveau d&apos;infestation', value: niveau_infestation, icon: AlertTriangle },
                     { label: 'Technique utilisée', value: technique_utilisee, icon: Thermometer },
                     { label: 'Durée intervention', value: duree_intervention, icon: Clock },
                     { label: 'Quartier', value: quartier, icon: MapPin }
@@ -197,7 +197,7 @@ const InterventionTemplate = () => {
                 </h2>
 
                 <blockquote className="relative">
-                  <div className="absolute -top-2 -left-2 text-6xl text-[#E31E24]/20 font-serif">"</div>
+                  <div className="absolute -top-2 -left-2 text-6xl text-[#E31E24]/20 font-serif">&ldquo;</div>
                   <p className="text-lg text-slate-300 italic pl-8 mb-6 leading-relaxed">
                     {temoignage.texte}
                   </p>

@@ -207,7 +207,7 @@ const PillarTemplate = () => {
                   {/* Témoignage Preview */}
                   <div className="bg-white/5 rounded-xl p-4 border-l-2 border-[#E31E24]">
                     <p className="text-sm text-slate-300 italic line-clamp-2">
-                      "{intervention.temoignage.texte}"
+                      &ldquo;{intervention.temoignage.texte}&rdquo;
                     </p>
                     <div className="flex items-center gap-2 mt-2">
                       <div className="flex">
