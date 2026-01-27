@@ -108,6 +108,97 @@ async def get_status_checks():
     
     return status_checks
 
+
+# ============================================
+# QUOTE REQUEST ENDPOINT (n8n Ready)
+# ============================================
+
+@api_router.post("/quote-request")
+async def create_quote_request(request: QuoteRequest):
+    """
+    Endpoint pour recevoir les demandes de devis.
+    Sauvegarde en base + envoi vers webhook n8n.
+    """
+    logger.info(f"Received quote request from {request.data.firstName} - {request.data.city}")
+    
+    # Créer l'objet pour la base de données
+    quote_db = QuoteRequestDB(
+        source=request.source,
+        property_type=request.data.propertyType,
+        infestation_level=request.data.infestationLevel,
+        city=request.data.city,
+        phone=request.data.phone,
+        first_name=request.data.firstName,
+        page=request.metadata.page,
+        user_agent=request.metadata.userAgent
+    )
+    
+    # Sauvegarder en base MongoDB
+    doc = quote_db.model_dump()
+    doc['timestamp'] = doc['timestamp'].isoformat()
+    
+    await db.quote_requests.insert_one(doc)
+    logger.info(f"Quote request saved to database: {quote_db.id}")
+    
+    # Envoyer vers n8n webhook si configuré
+    webhook_response = None
+    webhook_sent = False
+    
+    if N8N_WEBHOOK_URL:
+        try:
+            async with httpx.AsyncClient() as http_client:
+                webhook_payload = {
+                    "id": quote_db.id,
+                    "timestamp": doc['timestamp'],
+                    "source": request.source,
+                    "data": {
+                        "propertyType": request.data.propertyType,
+                        "infestationLevel": request.data.infestationLevel,
+                        "city": request.data.city,
+                        "phone": request.data.phone,
+                        "firstName": request.data.firstName
+                    },
+                    "metadata": {
+                        "page": request.metadata.page
+                    }
+                }
+                
+                response = await http_client.post(
+                    N8N_WEBHOOK_URL,
+                    json=webhook_payload,
+                    timeout=10.0
+                )
+                
+                webhook_sent = response.status_code == 200
+                webhook_response = f"Status: {response.status_code}"
+                logger.info(f"Webhook sent to n8n: {webhook_sent}")
+                
+        except Exception as e:
+            logger.error(f"Failed to send webhook: {str(e)}")
+            webhook_response = f"Error: {str(e)}"
+    
+    # Mettre à jour le statut webhook
+    await db.quote_requests.update_one(
+        {"id": quote_db.id},
+        {"$set": {"webhook_sent": webhook_sent, "webhook_response": webhook_response}}
+    )
+    
+    return {
+        "success": True,
+        "message": "Quote request received",
+        "id": quote_db.id,
+        "webhook_sent": webhook_sent
+    }
+
+
+@api_router.get("/quote-requests")
+async def get_quote_requests():
+    """
+    Récupère toutes les demandes de devis (pour admin).
+    """
+    requests = await db.quote_requests.find({}, {"_id": 0}).to_list(1000)
+    return requests
+
 # Include the router in the main app
 app.include_router(api_router)
 
