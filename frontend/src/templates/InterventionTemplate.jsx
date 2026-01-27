@@ -265,7 +265,7 @@ const InterventionTemplate = () => {
 
               {/* Retour Page Ville */}
               <Link 
-                to={`/interventions-punaises-${city_slug}`}
+                to={`/interventions-punaises/${city_slug}`}
                 className="flex items-center gap-3 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 hover:border-[#0066B3]/50 transition-all group"
               >
                 <ArrowLeft className="w-5 h-5 text-[#0066B3] group-hover:-translate-x-1 transition-transform" />
