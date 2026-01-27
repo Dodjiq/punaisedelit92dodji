@@ -19,6 +19,9 @@ import DevisPage from "./pages/Devis/DevisPage";
 import VillesPage from "./pages/Villes/VillesPage";
 import VilleDetailPage from "./pages/Villes/VilleDetailPage";
 
+// Template dynamique
+import CityTemplate from "./templates/CityTemplate";
+
 // Layout wrapper
 const Layout = ({ children }) => {
   return (
@@ -47,6 +50,11 @@ function App() {
           
           {/* Cities Hub */}
           <Route path="/villes" element={<Layout><VillesPage /></Layout>} />
+          
+          {/* Route dynamique SEO-friendly pour les villes */}
+          <Route path="/traitement-punaises-de-lit-:slug" element={<Layout><CityTemplate /></Layout>} />
+          
+          {/* Ancienne route (redirection) */}
           <Route path="/ville/:slug" element={<Layout><VilleDetailPage /></Layout>} />
           
           {/* Fallback */}
