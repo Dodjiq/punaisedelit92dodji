@@ -553,7 +553,7 @@ const CityTemplate = () => {
       <section className="py-16 bg-[#1A1A2E]">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold text-white mb-4 animate-fade-up">
-            Punaises de lit à {city_name} ? On s'en occupe.
+            Punaises de lit à {city_name} ? On s&apos;en occupe.
           </h2>
           <p className="text-gray-300 mb-6 max-w-xl mx-auto animate-fade-up">
             Traitement thermique professionnel garanti {contentData.site_config.guarantee_days} jours. 
