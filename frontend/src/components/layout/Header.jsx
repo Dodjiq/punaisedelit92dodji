@@ -72,7 +72,7 @@ export const Header = () => {
                     {CITIES.slice(0, 6).map(city => (
                       <Link 
                         key={city.id}
-                        to={`/ville/${city.slug}`}
+                        to={`/traitement-punaises-de-lit-${city.slug}`}
                         className="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-[#E31E24]"
                       >
                         {city.name}
