@@ -466,7 +466,7 @@ const CityTemplate = () => {
                   {contentData.cities.filter(c => c.city_slug !== slug).slice(0, 4).map(otherCity => (
                     <Link 
                       key={otherCity.city_slug}
-                      to={`/traitement-punaises-de-lit-${otherCity.city_slug}`}
+                      to={`/traitement-punaises-de-lit/${otherCity.city_slug}`}
                       className="flex items-center justify-between p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
                     >
                       <span className="text-sm font-medium text-gray-700">{otherCity.city_name}</span>
