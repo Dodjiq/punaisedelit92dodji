@@ -2,7 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { 
   Phone, MapPin, Users, Clock, CheckCircle, AlertTriangle,
-  ArrowRight, Shield, ChevronRight, X, Check
+  ArrowRight, Shield, ChevronRight, X, Check, Calendar, Star,
+  FileText, Building, Briefcase
 } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { 
