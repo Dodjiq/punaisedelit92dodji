@@ -247,7 +247,7 @@ const CityTemplate = () => {
               {/* Badge Risque */}
               <div className={`inline-flex items-center gap-2 ${riskStyle.bg} text-white px-4 py-2 rounded-full text-sm font-bold mb-4 animate-fade-up`}>
                 <AlertTriangle className="w-4 h-4" />
-                Risque d'infestation {infestation_index.toLowerCase()}
+                Risque d&apos;infestation {infestation_index.toLowerCase()}
               </div>
               
               {/* Badge Garantie */}
