@@ -329,6 +329,11 @@ const CityTemplate = () => {
             )}
           </div>
         </div>
+        
+        {/* Barre de réassurance / Certifications */}
+        <div className="container mx-auto px-4 -mt-2 pb-6">
+          <TrustBar variant="light" />
+        </div>
       </section>
 
       {/* SECTION 2: Contexte Local & SEO */}
