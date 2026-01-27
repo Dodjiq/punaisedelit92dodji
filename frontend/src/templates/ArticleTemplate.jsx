@@ -167,7 +167,7 @@ const ArticleTemplate = () => {
                       </h3>
                       <p className="text-slate-400 mb-4">
                         Découvrez le procédé thermique Multi AIR-AIR° développé par Le Congélo Thermique, 
-                        notre réseau national d'experts certifiés.
+                        notre réseau national d&apos;experts certifiés.
                       </p>
                       <a 
                         href={lien_hub_national}
