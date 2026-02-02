@@ -154,15 +154,28 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 - Breadcrumb retour vers Hub Pillar
 - Lien sidebar "Hub National" vers Le Congélo Thermique
 
+## Bug Fixes (03/06/2026)
+
+### ✅ Images villes dynamiques corrigées
+- **Problème**: Toutes les pages villes affichaient la même image
+- **Cause**: Le fichier `content_data.json` contenait la même URL pour toutes les villes
+- **Solution**: Attribution d'images uniques à chaque ville:
+  - Boulogne-Billancourt: Vue Tour Eiffel depuis pont Billancourt
+  - Nanterre: Rue parisienne avec bâtiments colorés
+  - Courbevoie: Skyline La Défense
+  - Levallois-Perret: Immeuble Haussmannien
+
 ## Backlog
 
 ### P1 - Priorité Haute
-- [ ] Connecter webhook n8n (URL à fournir)
+- [ ] Connecter webhook n8n (URL à fournir par l'utilisateur)
 - [ ] SEO : meta tags dynamiques, schema.org
 - [ ] Ajouter plus d'interventions réelles
 
 ### P2 - Améliorations
 - [ ] Photos réelles interventions (remplacer placeholders)
+- [ ] Nettoyage backend: supprimer endpoints API orphelins
+- [ ] Supprimer fichier obsolète `/app/frontend/src/pages/Villes/VilleDetailPage.jsx`
 - [ ] Page mentions légales
 - [ ] Analytics / conversion tracking
 
