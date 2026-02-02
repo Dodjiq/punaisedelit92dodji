@@ -1,29 +1,29 @@
 {
   "site_config": {
-    "brand_name": "Plombier Lyon Express",
-    "network": "Réseau Plomberie France",
-    "network_url": "https://plomberie-france.fr",
-    "technology": "HydroForce Pro",
-    "technology_temp": "95°C",
-    "phone": 33472000000,
-    "phone_raw": 33472000000,
-    "email": "contact@plombier-lyon.express",
-    "guarantee_days": 365,
-    "temp_range": "80°C - 110°C",
+    "brand_name": "Expert Punaise 952",
+    "network": "Le Congélo Thermique",
+    "network_url": "https://lecongelothermique.fr",
+    "technology": "HugeTri400",
+    "technology_temp": "58°88",
+    "phone": 33785716207,
+    "phone_raw": 33785716207,
+    "email": "contact@expertpunaise92.fr",
+    "guarantee_days": 900,
+    "temp_range": "58°C - 88°C",
     "colors": {
-      "primary": "#FF5733",
-      "secondary": "#2C2C2C",
-      "accent": "#FFD700",
-      "dark": "#1a1a1a"
+      "primary": "#E31E24",
+      "secondary": "#0066B3",
+      "accent": "#10B981",
+      "dark": "#0f172a"
     },
     "images": {
-      "team_vehicle": "https://res.cloudinary.com/yyy/image/upload/v1/plombier/van.webp",
-      "team_portrait": "https://res.cloudinary.com/yyy/image/upload/v1/plombier/team.webp",
-      "team_action": "https://res.cloudinary.com/yyy/image/upload/v1/plombier/work.webp"
+      "team_vehicle": "https://res.cloudinary.com/xxx/image/upload/v1/team/vehicle.webp",
+      "team_portrait": "https://res.cloudinary.com/xxx/image/upload/v1/team/portrait.webp",
+      "team_action": "https://res.cloudinary.com/xxx/image/upload/v1/team/action.webp"
     },
     "hub_national_links": {
       "processus": {
-        "url": "https://plombier-lyon.express/processus",
+        "url": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
         "label": "Découvrir la science du thermique",
         "anchor": "En savoir plus sur le procédé Multi AIR-AIR°"
       },
@@ -65,12 +65,12 @@
         }
       },
       "interventions": {
-        "url": "https://plombier-lyon.express/interventions",
+        "url": "https://lecongelothermique.fr/nos-interventions/",
         "label": "Voir toutes nos interventions France",
         "anchor": "Découvrir nos interventions nationales"
       },
       "devis": {
-        "url": "https://plombier-lyon.express/devis",
+        "url": "https://lecongelothermique.fr/devis-rapide/",
         "label": "Devis national",
         "anchor": "Demander un devis"
       }
@@ -108,7 +108,7 @@
       ]
     },
     "thermal": {
-      "title": "HydroForce Pro - Traitement Thermique",
+      "title": "HugeTri400 - Traitement Thermique",
       "recommended": true,
       "points": [
         {
@@ -133,224 +133,332 @@
         },
         {
           "label": "Garantie",
-          "value": "365 jours"
+          "value": "900 jours"
         }
       ]
     }
   },
   "interventions": [
     {
-      "intervention_slug": "débouchage-wc-rue-victor-hugo",
-      "city_slug": "villeurbanne",
-      "titre": "Débouchage WC Rue Victor Hugo",
-      "quartier": "Gratte-Ciel",
-      "city_name": "Villeurbanne",
-      "zip_code": "69100",
-      "date": "2026-01-10",
-      "date_display": "10 janvier 2026",
-      "type_logement": "Appartement T3",
-      "surface": "70m²",
-      "niveau_infestation": "N/A",
-      "technique_utilisee": "HydroForce Pro",
-      "duree_intervention": "1 heure",
-      "resultat": "WC totalement débouché - Aucune récidive",
+      "intervention_slug": "studio-étudiant-boulogne",
+      "city_slug": "boulogne-billancourt",
+      "titre": "Studio Étudiant Boulogne",
+      "quartier": "Marcel Sembat",
+      "city_name": "Boulogne-Billancourt",
+      "zip_code": "92100",
+      "date": "2026-01-12",
+      "date_display": "12 janvier 2026",
+      "type_logement": "Studio étudiant",
+      "surface": "22m²",
+      "niveau_infestation": "Modéré",
+      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
+      "duree_intervention": "3 heures",
+      "resultat": "Traitement express - Retour immédiat possible",
       "temoignage": {
-        "texte": "WC totalement bouché suite à accumulation de calcaire. Intervention en moins d'une heure. Le plombier a été très professionnel et a donné des conseils pour éviter que ça se reproduise.",
-        "auteur": "M. Pierre D.",
+        "texte": "J'ai découvert des punaises dans mon studio étudiant. Panique totale avant mes examens ! L'équipe est intervenue le jour même. Traitement rapide, efficace, et tarif adapté aux étudiants. Parfait !",
+        "auteur": "Thomas M. - Étudiant",
         "note": 5
       },
       "imageUrl": null,
       "galleryUrls": [],
       "tags": [
-        "débouchage",
-        "WC",
-        "intervention rapide",
-        "Lyon"
+        "studio",
+        "étudiant",
+        "intervention express",
+        "tarif réduit"
       ],
-      "seo_title": "Débouchage WC Villeurbanne Rue Victor Hugo | Intervention Express",
-      "seo_description": "Débouchage WC professionnel à Villeurbanne. Intervention rapide sous 1h."
+      "seo_title": "Traitement Punaises Studio Boulogne-Billancourt | Tarif Étudiant",
+      "seo_description": "Traitement rapide punaises de lit pour studio étudiant à Boulogne. Tarifs adaptés."
     },
     {
-      "intervention_slug": "fuite-chaudière-part-dieu",
-      "city_slug": "lyon",
-      "titre": "Fuite Chaudière Part-Dieu",
-      "quartier": "Part-Dieu",
-      "city_name": "Lyon",
-      "zip_code": "69000",
-      "date": "2026-01-18",
-      "date_display": "18 janvier 2026",
-      "type_logement": "Appartement T4",
-      "surface": "95m²",
-      "niveau_infestation": "N/A",
-      "technique_utilisee": "HydroForce Pro",
-      "duree_intervention": "2 heures",
-      "resultat": "Fuite réparée - Chaudière testée et sécurisée",
+      "intervention_slug": "bureaux-tour-la-défense",
+      "city_slug": "courbevoie",
+      "titre": "Bureaux Tour La Défense",
+      "quartier": "La Défense",
+      "city_name": "Courbevoie",
+      "zip_code": "92400",
+      "date": "2026-01-08",
+      "date_display": "8 janvier 2026",
+      "type_logement": "Bureaux professionnels - 3 étages",
+      "surface": "450m²",
+      "niveau_infestation": "Modéré",
+      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
+      "duree_intervention": "12 heures (intervention nocturne)",
+      "resultat": "Traitement complet sans perturbation de l'activité - Aucune récidive",
       "temoignage": {
-        "texte": "Fuite importante sur ma chaudière un dimanche matin. Intervention en urgence dans l'heure. Réparation impeccable, prix correct. Je recommande vivement !",
-        "auteur": "Mme Claire L.",
+        "texte": "Nous avions des punaises dans notre open space, situation catastrophique pour notre image. L'intervention nocturne nous a permis de continuer notre activité normalement. Discrétion et efficacité remarquables.",
+        "auteur": "M. Jean-Pierre L. - Directeur Administratif",
         "note": 5
       },
       "imageUrl": null,
       "galleryUrls": [],
       "tags": [
-        "chaudière",
-        "fuite",
-        "urgence dimanche",
-        "Lyon"
+        "bureaux",
+        "La Défense",
+        "intervention nocturne",
+        "discrétion professionnelle"
       ],
-      "seo_title": "Réparation Fuite Chaudière Lyon Part-Dieu | Plombier Urgence",
-      "seo_description": "Réparation fuite chaudière à Lyon Part-Dieu. Intervention urgence 7j/7."
+      "seo_title": "Traitement Punaises Bureaux La Défense Courbevoie | Intervention Pro",
+      "seo_description": "Intervention discrète de nuit dans des bureaux à La Défense. Zéro perturbation activité."
+    },
+    {
+      "intervention_slug": "résidence-pablo-picasso",
+      "city_slug": "nanterre",
+      "titre": "Résidence Pablo Picasso",
+      "quartier": "Pablo Picasso",
+      "city_name": "Nanterre",
+      "zip_code": "92000",
+      "date": "2026-01-15",
+      "date_display": "15 janvier 2026",
+      "type_logement": "Appartement T4 - Logement social",
+      "surface": "85m²",
+      "niveau_infestation": "Critique",
+      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
+      "duree_intervention": "6 heures",
+      "resultat": "Éradication totale confirmée - 0 trace post-intervention",
+      "temoignage": {
+        "texte": "Après 3 échecs avec des traitements chimiques, j'étais désespérée. L'équipe Expert Punaise 92 est intervenue rapidement. En une journée, plus aucune punaise. Je n'y croyais plus, merci infiniment !",
+        "auteur": "Mme Fatima B.",
+        "note": 5
+      },
+      "imageUrl": "https://v5.airtableusercontent.com/v3/u/49/49/1769551200000/XEb5bGsjr2CP8gSyJSstDw/ZjQH9pA9AWBsYgRQB_2rmA8OlkCXLDM53jiYm84Ig632C_t0Hs3t8lsG0IdEwlcJgBnem_Gam9v9NVHatsCxkkvXs9g2yaSMdp49EZN-4wfeDfVGRwgQ1rSD1qpheGodQ7ufu3jjALKWm6bL70KZGpqatxt7UJzL2pOF__dXGMMr8bZzZ4RDcG67tIXHUbK4/Y-rGYVNZG_ckVIzFsjZ3WNqd6gKif8W6Tqq5Q1LzqlQ",
+      "galleryUrls": [
+        "https://v5.airtableusercontent.com/v3/u/49/49/1769551200000/XEb5bGsjr2CP8gSyJSstDw/ZjQH9pA9AWBsYgRQB_2rmA8OlkCXLDM53jiYm84Ig632C_t0Hs3t8lsG0IdEwlcJgBnem_Gam9v9NVHatsCxkkvXs9g2yaSMdp49EZN-4wfeDfVGRwgQ1rSD1qpheGodQ7ufu3jjALKWm6bL70KZGpqatxt7UJzL2pOF__dXGMMr8bZzZ4RDcG67tIXHUbK4/Y-rGYVNZG_ckVIzFsjZ3WNqd6gKif8W6Tqq5Q1LzqlQ",
+        "https://v5.airtableusercontent.com/v3/u/49/49/1769551200000/_pHahWV9pjVucJ0-vDPqkA/Qr_yzaQ5-kcNHY9LeNZ-VP-X170FQhjq-3ZNdRayrjvCq9pULxzcQgc1ns92UNdQdZeBTKRc1B_BAj1IA-uT1GPzRrtgqyN3ZfWLUjCwoCJg9FhS0Fu6Xcx2P9LJF9OU8uTDPMTHe6BWSGwqf6cfAP06BG83gOlsMMO2-DsyZrx7ffHTmo46i9SRiR4KKEo7B-YDLGpZmc4O7erJgxfSrQ/N5zkJgg2m4ka_cQrVKReW09neQ2jChR-u2EhM0ma_3E"
+      ],
+      "tags": [
+        "logement social",
+        "infestation critique",
+        "succès après échec chimique"
+      ],
+      "seo_title": "Intervention Punaises Résidence Pablo Picasso Nanterre | Cas Client",
+      "seo_description": "Éradication réussie d'une infestation critique de punaises de lit à la Résidence Pablo Picasso à Nanterre."
+    },
+    {
+      "intervention_slug": "immeuble-haussmannien-levallois",
+      "city_slug": "levallois-perret",
+      "titre": "Immeuble Haussmannien Levallois",
+      "quartier": "Centre-ville",
+      "city_name": "Levallois-Perret",
+      "zip_code": "92300",
+      "date": "2026-01-20",
+      "date_display": "20 janvier 2026",
+      "type_logement": "Immeuble 6 étages - 12 appartements",
+      "surface": "650m²",
+      "niveau_infestation": "Très élevé",
+      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
+      "duree_intervention": "2 jours (traitement étage par étage)",
+      "resultat": "Éradication complète - Suivi 6 mois inclus",
+      "temoignage": {
+        "texte": "Infestation généralisée dans notre copropriété. Expert Punaise 92 a coordonné l'intervention avec tous les locataires. Résultat parfait, aucune récidive depuis 4 mois.",
+        "auteur": "Mme Sophie D. - Syndic",
+        "note": 5
+      },
+      "imageUrl": null,
+      "galleryUrls": [],
+      "tags": [
+        "copropriété",
+        "immeuble complet",
+        "Levallois",
+        "infestation généralisée"
+      ],
+      "seo_title": "Traitement Punaises Copropriété Levallois-Perret | Intervention Immobilière",
+      "seo_description": "Traitement complet d'un immeuble à Levallois-Perret. Solution définitive pour copropriétés."
     }
   ],
   "articles_info": [
     {
-      "article_slug": "chaudière-qui-fuit-:-que-faire-à-lyon-?-guide-urgence",
+      "article_slug": "reconnaître-les-signes-d'une-infestation-de-punaises-à-levallois",
       "city_slug": null,
-      "titre_seo": "Chaudière qui Fuit : Que Faire à Lyon ? Guide Urgence",
-      "titre_court": "Fuite chaudière Lyon",
+      "titre_seo": "Reconnaître les Signes d'une Infestation de Punaises à Levallois",
+      "titre_court": "Signes infestation Levallois",
       "categorie": "guide",
-      "categorie_label": "Guide Urgence",
-      "temps_lecture": 5,
+      "categorie_label": "Guide Pratique",
+      "temps_lecture": 6,
       "date_publication": "2026-01-27",
       "date_mise_a_jour": "2026-01-27",
-      "auteur": "Plombier Lyon Express",
+      "auteur": "Expert Punaise 92",
       "imageUrl": null,
       "corps_texte": {
-        "introduction": "Une chaudière qui fuit à Lyon est une urgence. Voici les bons réflexes à adopter et comment nous intervenons rapidement.",
+        "introduction": "À Levallois-Perret, la forte densité urbaine favorise la propagation rapide des punaises de lit. Identifier les signes précoces permet d'éviter une infestation massive.",
         "sections": [
           {
-            "titre": "Réflexes immédiats",
-            "contenu": "Couper l'eau, couper l'électricité, sécuriser la zone et appeler un professionnel."
+            "titre": "Signes visuels",
+            "contenu": "Taches noires sur le matelas, traces de sang sur les draps, insectes bruns dans les coutures ou plinthes."
           },
           {
-            "titre": "Causes fréquentes",
-            "contenu": "Surpression, vase d'expansion défectueux, soupape ou joints usés."
+            "titre": "Signes physiques",
+            "contenu": "Piqûres groupées, démangeaisons nocturnes, présence de mues près du lit."
           }
         ],
-        "conclusion": "Une fuite de chaudière nécessite une intervention rapide. Nous intervenons 24h/24 sur Lyon."
+        "conclusion": "À Levallois, dès les premiers signes, un diagnostic rapide permet d'éviter une infestation lourde."
       },
-      "lien_hub_national": "https://plombier-lyon.express/interventions",
-      "ancre_lien_hub": "Interventions chaudières",
+      "lien_hub_national": "https://lecongelothermique.fr/nos-interventions/",
+      "ancre_lien_hub": "Voir nos interventions à Levallois",
       "tags": [
-        "fuite",
-        "chaudière",
-        "urgence",
-        "Lyon"
+        "signes",
+        "symptômes",
+        "détection",
+        "Levallois",
+        "prévention"
       ],
-      "seo_description": "Chaudière qui fuit à Lyon : guide urgence et dépannage 24h/24."
+      "seo_description": "Comment détecter une infestation de punaises de lit à Levallois-Perret. Guide visuel 2026."
     },
     {
-      "article_slug": "prix-d'un-débouchage-wc-à-lyon-en-2026-:-guide-complet",
+      "article_slug": "prix-traitement-punaises-de-lit-à-nanterre-en-2026-:-tarifs-et-devis",
       "city_slug": null,
-      "titre_seo": "Prix d'un Débouchage WC à Lyon en 2026 : Guide Complet",
-      "titre_court": "Prix WC Lyon 2026",
+      "titre_seo": "Prix Traitement Punaises de Lit à Nanterre en 2026 : Tarifs et Devis",
+      "titre_court": "Prix 2026 à Nanterre",
       "categorie": "tarifs",
       "categorie_label": "Guide Tarifs",
-      "temps_lecture": 7,
+      "temps_lecture": 8,
       "date_publication": "2026-01-27",
       "date_mise_a_jour": "2026-01-27",
-      "auteur": "Plombier Lyon Express",
+      "auteur": "Expert Punaise 92",
       "imageUrl": null,
       "corps_texte": {
-        "introduction": "Vous avez un WC bouché à Lyon et vous souhaitez connaître le coût d'une intervention ? Ce guide tarifaire 2026 détaille tous les prix.",
+        "introduction": "Vous êtes confronté à une infestation de punaises de lit à Nanterre et vous vous interrogez sur le coût d'un traitement professionnel ? Ce guide complet vous présente les tarifs 2026, les facteurs de prix et comment obtenir le meilleur rapport qualité-prix.",
         "sections": [
           {
-            "titre": "Tarifs moyens à Lyon",
-            "contenu": "Débouchage simple : 90€ à 150€. Bouchon complexe : 150€ à 250€. Urgence nuit/week-end : 180€ à 350€."
+            "titre": "Grille tarifaire 2026 à Nanterre",
+            "contenu": "Les prix varient selon la surface et le niveau d'infestation. Studio (<30m²) : 350€ à 500€. T2-T3 (30-60m²) : 500€ à 800€. Grand appartement (60-100m²) : 800€ à 1200€."
           },
           {
-            "titre": "Facteurs de variation",
-            "contenu": "Type de bouchon, horaire, technique utilisée et arrondissement."
+            "titre": "Facteurs influençant le prix",
+            "contenu": "Surface, niveau d'infestation, accessibilité du logement et type de traitement (thermique ou chimique)."
           }
         ],
-        "conclusion": "Un débouchage WC à Lyon coûte en moyenne entre 90€ et 250€. Devis gratuit avant intervention."
+        "conclusion": "Un traitement thermique professionnel à Nanterre représente un investissement de 450€ à 1200€. Notre garantie de 188 jours vous assure une tranquillité totale."
       },
-      "lien_hub_national": "https://plombier-lyon.express/processus",
-      "ancre_lien_hub": "Nos techniques de débouchage",
+      "lien_hub_national": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
+      "ancre_lien_hub": "Découvrir le procédé thermique Multi AIR-AIR°",
       "tags": [
         "prix",
-        "débouchage",
-        "WC",
-        "Lyon",
+        "tarifs",
+        "devis",
+        "nanterre",
         "2026"
       ],
-      "seo_description": "Prix débouchage WC à Lyon en 2026 : tarifs clairs et devis gratuit."
+      "seo_description": "Guide complet des prix de traitement punaises de lit à Nanterre en 2026. Tarifs transparents et devis gratuit."
+    },
+    {
+      "article_slug": "loi-elan-et-punaises-de-lit-:-obligations-des-bailleurs-dans-le-92",
+      "city_slug": null,
+      "titre_seo": "Loi ELAN et Punaises de Lit : Obligations des Bailleurs dans le 92",
+      "titre_court": "Loi ELAN bailleurs 92",
+      "categorie": "reglementation",
+      "categorie_label": "Réglementation",
+      "temps_lecture": 10,
+      "date_publication": "2026-01-27",
+      "date_mise_a_jour": "2026-01-27",
+      "auteur": "Expert Punaise 92",
+      "imageUrl": null,
+      "corps_texte": {
+        "introduction": "La loi ELAN du 23 novembre 2018 a renforcé les obligations des bailleurs en matière de décence des logements, notamment concernant les infestations de nuisibles.",
+        "sections": [
+          {
+            "titre": "Ce que dit la loi ELAN",
+            "contenu": "Les bailleurs doivent garantir un logement exempt de toute infestation de nuisibles et parasites (décret logement décent modifié)."
+          },
+          {
+            "titre": "Obligations du bailleur dans le 92",
+            "contenu": "Dans les Hauts-de-Seine, le bailleur doit prendre en charge le traitement si l'infestation n'est pas imputable au locataire et agir rapidement."
+          }
+        ],
+        "conclusion": "La loi ELAN protège efficacement les locataires. En cas de litige, l'ADIL 92 peut accompagner gratuitement."
+      },
+      "lien_hub_national": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
+      "ancre_lien_hub": "Traitement conforme aux normes biocides",
+      "tags": [
+        "loi ELAN",
+        "droits locataires",
+        "obligations bailleurs",
+        "92",
+        "Hauts-de-Seine"
+      ],
+      "seo_description": "Loi ELAN : droits et obligations en cas de punaises de lit dans le 92. Guide juridique 2026."
     }
   ],
   "cities": [
     {
-      "city_slug": "villeurbanne",
-      "city_name": "Villeurbanne",
-      "zip_code": "69100",
-      "pop_count": 150000,
-      "pop_density": 9615,
-      "intervention_speed": "1h15",
+      "city_slug": "boulogne-billancourt",
+      "city_name": "Boulogne-Billancourt",
+      "zip_code": "92100",
+      "pop_count": 121334,
+      "pop_density": 19847,
+      "intervention_speed": "1h30",
       "intervention_total": 423,
-      "infestation_index": "Élevé",
-      "risk_level": 4,
+      "infestation_index": "Très élevé",
+      "risk_level": 5,
       "city_image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80",
-      "local_situation_text": "Villeurbanne, ville universitaire limitrophe de Lyon, connaît une forte densité de population étudiante.",
+      "local_situation_text": "Boulogne-Billancourt, première commune de la petite couronne avec ses 121 000 habitants, fait face à une pression immobilière intense.",
       "district_tags": [
-        "Gratte-Ciel",
-        "Charpennes",
-        "Cusset",
-        "Tonkin"
+        "Pont de Sèvres",
+        "Marcel Sembat",
+        "Billancourt",
+        "République",
+        "Silly",
+        "Prince Marmottan"
       ],
       "surveillance_zones": [
-        "Campus Doua",
-        "TNP",
-        "Parc de la Tête d'Or"
+        "Île Seguin",
+        "Musée Albert-Kahn",
+        "Parc de Boulogne"
       ],
       "seasonal_data": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        35,
+        42,
+        48,
+        62,
+        78,
+        89,
+        95,
+        92,
+        76,
+        58,
+        45,
+        38
       ],
-      "seo_title": "Plombier Villeurbanne 69100 | Dépannage WC Fuite Chaudière",
-      "seo_description": "Dépannage plomberie Villeurbanne (69100). Intervention rapide. Tarifs transparents.",
+      "seo_title": "Traitement Punaises de Lit Boulogne-Billancourt | Expert Certifié 92100",
+      "seo_description": "Élimination garantie des punaises de lit à Boulogne-Billancourt (92100). Intervention en 1h30. Garantie 188 jours.",
       "faq_list": [
         {
-          "question": "Quel est le délai d'intervention pour un débouchage à Villeurbanne ?",
-          "answer": "Nous intervenons en 1h15 maximum à Villeurbanne. Pour le quartier Gratte-Ciel et Charpennes, nous pouvons être chez vous en moins d'une heure aux heures de pointe."
+          "question": "Quel est le délai d'intervention à Boulogne-Billancourt ?",
+          "answer": "Nous intervenons en 1h30 maximum à Boulogne-Billancourt. Pour les urgences, nous proposons des créneaux le jour même, y compris le week-end."
         },
         {
-          "question": "Proposez-vous des tarifs étudiants à Villeurbanne ?",
-          "answer": "Oui, nous proposons une remise de 15% pour les étudiants de Villeurbanne (sur présentation de la carte étudiante). Nos interventions pour débouchage WC démarrent alors à 76,50€ au lieu de 90€."
+          "question": "Le traitement thermique est-il sans danger pour mes animaux ?",
+          "answer": "Oui, le traitement thermique HugeTri400 est 100% naturel et sans produit chimique. Vos animaux peuvent réintégrer le logement immédiatement après le traitement."
+        },
+        {
+          "question": "Combien coûte un traitement punaises de lit à Boulogne-Billancourt ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen (50-70m²), comptez entre 450€ et 900€. Ce prix inclut le traitement thermique HugeTri400, la garantie de 188 jours et le suivi post-intervention. Devis gratuit sur demande."
         }
       ]
     },
     {
-      "city_slug": "lyon",
-      "city_name": "Lyon",
-      "zip_code": "69000",
-      "pop_count": 522000,
-      "pop_density": 10400,
-      "intervention_speed": "1h00",
-      "intervention_total": 578,
-      "infestation_index": "Très élevé",
-      "risk_level": 5,
+      "city_slug": "nanterre",
+      "city_name": "Nanterre",
+      "zip_code": "92000",
+      "pop_count": 96673,
+      "pop_density": 8234,
+      "intervention_speed": "1h45",
+      "intervention_total": 312,
+      "infestation_index": "Élevé",
+      "risk_level": 4,
       "city_image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80",
-      "local_situation_text": "Lyon, capitale gastronomique et deuxième ville de France, fait face à une recrudescence des punaises de lit dans tous ses arrondissements.",
+      "local_situation_text": "Préfecture des Hauts-de-Seine, Nanterre combine zones universitaires, quartiers d'affaires de La Défense et habitat social.",
       "district_tags": [
-        "Part-Dieu",
-        "Presqu'île",
-        "Guillotière",
-        "Croix-Rousse",
-        "Vieux Lyon"
+        "Préfecture",
+        "Université",
+        "Pablo Picasso",
+        "Les Fontenelles",
+        "Petit Nanterre"
       ],
       "surveillance_zones": [
-        "Gare Part-Dieu",
-        "Hôtel de Ville",
-        "Bellecour"
+        "La Défense",
+        "Université Paris-Nanterre",
+        "Préfecture des Hauts-de-Seine"
       ],
       "seasonal_data": [
         0,
@@ -366,9 +474,114 @@
         0,
         0
       ],
-      "seo_title": "Plombier Lyon | Dépannage Urgence 24h/7j | Intervention Rapide",
-      "seo_description": "Plombier professionnel à Lyon. Intervention rapide sur tous arrondissements. Devis gratuit.",
-      "faq_list": []
+      "seo_title": "Traitement Punaises de Lit Nanterre | Intervention Rapide 92000",
+      "seo_description": "Expert punaises de lit à Nanterre (92000). Traitement thermique professionnel garantie 188 jours.",
+      "faq_list": [
+        {
+          "question": "Quel est le délai d'intervention à Nanterre ?",
+          "answer": "Nous intervenons en 1h45 maximum à Nanterre. Pour les quartiers Pablo Picasso et Université, nous proposons des interventions express en moins d'1h30."
+        },
+        {
+          "question": "Combien coûte un traitement punaises de lit à Nanterre ?",
+          "answer": "Le tarif dépend de la surface à traiter. Pour un appartement moyen (50-70m²), comptez entre 450€ et 900€. Nanterre bénéficie des mêmes tarifs que le reste du 92. Devis gratuit sous 2h."
+        }
+      ]
+    },
+    {
+      "city_slug": "courbevoie",
+      "city_name": "Courbevoie",
+      "zip_code": "92400",
+      "pop_count": 81719,
+      "pop_density": 20429,
+      "intervention_speed": "1h20",
+      "intervention_total": 356,
+      "infestation_index": "Très élevé",
+      "risk_level": 5,
+      "city_image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80",
+      "local_situation_text": "Courbevoie, porte d'entrée de La Défense, affiche une densité record de 20 429 hab/km².",
+      "district_tags": [
+        "Bécon",
+        "Charras",
+        "Gambetta",
+        "Faubourg de l'Arche",
+        "La Défense"
+      ],
+      "surveillance_zones": [
+        "La Défense",
+        "Tour First",
+        "Parc de Bécon"
+      ],
+      "seasonal_data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seo_title": "Punaises de Lit Courbevoie La Défense | Intervention Express 92400",
+      "seo_description": "Expert punaises de lit Courbevoie et La Défense (92400). Discrétion professionnelle garantie.",
+      "faq_list": [
+        {
+          "question": "Intervenez-vous à La Défense ?",
+          "answer": "Oui, nous intervenons dans tout le quartier de La Défense (bureaux, hôtels, commerces). Nous utilisons des véhicules banalisés et proposons des interventions nocturnes pour une discrétion totale."
+        }
+      ]
+    },
+    {
+      "city_slug": "levallois-perret",
+      "city_name": "Levallois-Perret",
+      "zip_code": "92300",
+      "pop_count": 65264,
+      "pop_density": 26633,
+      "intervention_speed": "1h15",
+      "intervention_total": 412,
+      "infestation_index": "Critique",
+      "risk_level": 5,
+      "city_image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80",
+      "local_situation_text": "Levallois-Perret détient le record de densité d'Europe avec 26 633 hab/km² ! Cette proximité extrême facilite la propagation des punaises.",
+      "district_tags": [
+        "Centre-ville",
+        "Front de Seine",
+        "Alsace",
+        "Ile de la Jatte"
+      ],
+      "surveillance_zones": [
+        "Île de la Jatte",
+        "Parc de la Planchette"
+      ],
+      "seasonal_data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seo_title": "Punaises de Lit Levallois-Perret | Urgence 24h/7j 92300",
+      "seo_description": "Traitement d'urgence punaises de lit Levallois-Perret (92300). Ville la plus dense d'Europe.",
+      "faq_list": [
+        {
+          "question": "Combien coûte un traitement punaises de lit à Levallois-Perret ?",
+          "answer": "Pour un appartement moyen à Levallois, comptez entre 450€ et 900€. Vu la densité exceptionnelle de la ville, nous recommandons souvent un traitement préventif des logements adjacents (tarif dégressif pour copropriétés)."
+        },
+        {
+          "question": "Pourquoi Levallois-Perret est-elle particulièrement touchée ?",
+          "answer": "Avec 26 633 hab/km², Levallois-Perret est la ville la plus dense d'Europe. Cette proximité extrême entre les logements facilite grandement la propagation des punaises de lit d'un appartement à l'autre."
+        }
+      ]
     }
   ]
 }
