@@ -58,7 +58,7 @@ const ProfessionnelsPage = () => {
 
             <p className="text-xl text-gray-300 mb-8">
               Hôtels, Airbnb, syndics, gestionnaires : bénéficiez d'un service adapté à vos contraintes 
-              d'exploitation avec des véhicules banalisés et des interventions planifiées.
+              d'exploitation avec des interventions planifiées et une discrétion totale.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -106,7 +106,7 @@ const ProfessionnelsPage = () => {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: Car, title: 'Véhicules banalisés', desc: 'Aucun logo visible, discrétion totale pour préserver votre image', color: 'text-[#0066B3]', bg: 'bg-[#0066B3]/10' },
+              { icon: Car, title: 'Discrétion totale', desc: 'Véhicules banalisés sur demande, intervention discrète pour préserver votre image', color: 'text-[#0066B3]', bg: 'bg-[#0066B3]/10' },
               { icon: Clock, title: '1 seul passage', desc: 'Continuité d\'exploitation maximale, chambre ou logement disponible dès le lendemain', color: 'text-[#10B981]', bg: 'bg-[#10B981]/10' },
               { icon: Eye, title: 'Confidentialité', desc: 'Intervention discrète, documentation confidentielle', color: 'text-[#E31E24]', bg: 'bg-[#E31E24]/10' },
               { icon: Shield, title: 'Garantie 188 jours', desc: 'Contrat de résultat avec retraitement gratuit si nécessaire', color: 'text-orange-500', bg: 'bg-orange-100' }
