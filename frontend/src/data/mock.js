@@ -335,7 +335,7 @@ export const TESTIMONIALS = [
     name: "Hôtel Le Parisien",
     city: "Courbevoie",
     rating: 5,
-    text: "Partenaire depuis 2 ans pour nos 45 chambres. Interventions discrètes, véhicules banalisés, aucune perturbation pour nos clients. Excellent service B2B.",
+    text: "Partenaire depuis 2 ans pour nos 45 chambres. Interventions discrètes et planifiées, aucune perturbation pour nos clients. Excellent service B2B.",
     date: "2025-02-08"
   },
   {
