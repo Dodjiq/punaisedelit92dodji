@@ -216,31 +216,6 @@ const ProfessionnelsPage = () => {
           </div>
         </div>
       </section>
-
-      {/* CTA B2B */}
-      <section className="py-16 md:py-24 bg-[#0066B3]">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Protégez votre activité et votre réputation
-          </h2>
-          <p className="text-white/90 mb-8 max-w-2xl mx-auto">
-            Obtenez un devis personnalisé adapté à votre secteur et à vos contraintes d'exploitation.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/devis">
-              <Button className="bg-white text-[#0066B3] hover:bg-gray-100 h-14 px-8 text-lg font-bold">
-                Demander un devis B2B
-              </Button>
-            </Link>
-            <a href={`tel:${CONTACT.phoneRaw}`}>
-              <Button variant="outline" className="h-14 px-8 text-lg border-white text-white hover:bg-white hover:text-[#0066B3]">
-                <Phone className="w-5 h-5 mr-2" />
-                {CONTACT.phone}
-              </Button>
-            </a>
-          </div>
-        </div>
-      </section>
     </main>
   );
 };
