@@ -228,7 +228,7 @@ export const SERVICES = [
     title: "Solutions Professionnels",
     description: "Offres dédiées hôtels, Airbnb, syndics et gestionnaires",
     icon: "Building",
-    features: ["Véhicules banalisés", "Interventions discrètes", "Continuité d'exploitation"]
+    features: ["Discrétion sur demande", "Interventions planifiées", "Continuité d'exploitation"]
   }
 ];
 
