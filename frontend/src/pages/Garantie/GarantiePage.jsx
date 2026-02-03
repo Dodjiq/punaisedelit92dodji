@@ -178,31 +178,6 @@ const GarantiePage = () => {
           </div>
         </div>
       </section>
-
-      {/* CTA */}
-      <section className="py-16 bg-[#10B981]">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Choisissez la tranquillité d'esprit
-          </h2>
-          <p className="text-white/90 mb-8 max-w-xl mx-auto">
-            188 jours de garantie, traitement 100% écologique, diagnostic gratuit.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href={`tel:${CONTACT.phoneRaw}`}>
-              <Button className="bg-white text-[#10B981] hover:bg-gray-100 h-14 px-8 text-lg font-bold">
-                <Phone className="w-5 h-5 mr-2" />
-                {CONTACT.phone}
-              </Button>
-            </a>
-            <Link to="/devis">
-              <Button variant="outline" className="h-14 px-8 text-lg border-white text-white hover:bg-white hover:text-[#10B981]">
-                Demander un devis
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
     </main>
   );
 };

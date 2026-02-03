@@ -157,32 +157,6 @@ const CertificationsPage = () => {
           </div>
         </div>
       </section>
-
-      {/* CTA */}
-      <section className="py-16 bg-[#0066B3]">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Faites confiance à un expert certifié
-          </h2>
-          <p className="text-white/90 mb-8 max-w-xl mx-auto">
-            Diagnostic gratuit par un technicien certifié. Devis détaillé et transparent.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href={`tel:${CONTACT.phoneRaw}`}>
-              <Button className="bg-white text-[#0066B3] hover:bg-gray-100 h-14 px-8 text-lg font-bold">
-                <Phone className="w-5 h-5 mr-2" />
-                {CONTACT.phone}
-              </Button>
-            </a>
-            <Link to="/devis">
-              <Button variant="outline" className="h-14 px-8 text-lg border-white text-white hover:bg-white hover:text-[#0066B3]">
-                Demander un devis
-                <ArrowRight className="w-5 h-5 ml-2" />
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
     </main>
   );
 };
