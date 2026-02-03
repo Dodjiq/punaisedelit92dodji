@@ -165,6 +165,14 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
   - Courbevoie: Skyline La Défense
   - Levallois-Perret: Immeuble Haussmannien
 
+### ✅ Intégration photos professionnelles (03/06/2026)
+5 photos client intégrées de manière harmonieuse :
+- **Homepage Hero**: Portrait expert Le Congélo Thermique
+- **Homepage "Notre équipe"**: Équipe avec véhicule banalisé
+- **Homepage "Nos valeurs"**: Équipe avec clients satisfaits
+- **Page Technologie**: Équipement HugeTri400 en action
+- **Page Professionnels**: Poignée de main partenariat hôtelier
+
 ## Backlog
 
 ### P1 - Priorité Haute
