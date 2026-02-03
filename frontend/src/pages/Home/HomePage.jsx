@@ -104,13 +104,19 @@ const HomePage = () => {
 
           {/* Hero Image - Expert Portrait */}
           <div className="relative hidden lg:block">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+            {/* Background decorative shape */}
+            <div className="absolute inset-0 bg-gradient-to-br from-[#E31E24]/10 via-transparent to-[#0066B3]/10 rounded-3xl transform rotate-3"></div>
+            
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img 
                 src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/c39taedb_I_want_you_202602031112.jpeg"
                 alt="Expert Le Congélo Thermique - Traitement punaises de lit"
-                className="w-full h-[500px] object-cover object-top"
+                className="w-full h-[500px] object-cover object-top rounded-2xl"
                 loading="eager"
               />
+              {/* Subtle gradient overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1A1A2E]/60 via-transparent to-transparent rounded-2xl"></div>
+              
               {/* Overlay badge */}
               <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-xl p-4 shadow-lg">
                 <div className="flex items-center gap-3">
@@ -124,6 +130,7 @@ const HomePage = () => {
                 </div>
               </div>
             </div>
+            
             {/* Floating stat badge */}
             <div className="absolute -right-4 top-10 bg-[#10B981] text-white px-4 py-2 rounded-full shadow-lg font-bold text-sm">
               +{STATS.interventions} interventions
