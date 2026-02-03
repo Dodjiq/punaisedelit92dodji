@@ -61,6 +61,32 @@ const TechnologiePage = () => {
             </p>
           </div>
 
+          {/* Image équipement HugeTri400 */}
+          <div className="mb-16">
+            <div className="relative max-w-5xl mx-auto">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/8jetc4pk_Untitled%20design%2816%29.png"
+                alt="Équipement HugeTri400 - Traitement thermique professionnel"
+                className="w-full h-[400px] md:h-[500px] object-cover rounded-2xl shadow-2xl"
+                loading="lazy"
+              />
+              {/* Overlay gradient */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1A1A2E]/80 via-transparent to-transparent rounded-2xl" />
+              {/* Content overlay */}
+              <div className="absolute bottom-0 left-0 right-0 p-8 text-white">
+                <div className="flex flex-wrap items-center gap-4 mb-4">
+                  <span className="bg-[#E31E24] px-4 py-2 rounded-full text-sm font-bold">HugeTri400™</span>
+                  <span className="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm">Process Multi AIR-AIR°</span>
+                </div>
+                <h3 className="text-2xl md:text-3xl font-bold mb-2">Notre équipement en action</h3>
+                <p className="text-white/80 max-w-2xl">
+                  Nos techniciens experts utilisent la technologie brevetée HugeTri400 pour éliminer 100% des punaises, 
+                  larves et œufs en un seul passage.
+                </p>
+              </div>
+            </div>
+          </div>
+
           <div className="grid lg:grid-cols-3 gap-8 mb-12">
             {[
               {
