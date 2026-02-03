@@ -30,7 +30,9 @@ const HomePage = () => {
         </div>
 
         <div className="container mx-auto px-4 relative">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+          {/* Content */}
+          <div className="text-center lg:text-left">
             {/* Badge */}
             <div className="inline-flex items-center gap-2 bg-[#10B981]/10 text-[#10B981] px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <BadgeCheck className="w-4 h-4" />
