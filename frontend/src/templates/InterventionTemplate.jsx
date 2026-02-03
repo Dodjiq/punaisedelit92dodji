@@ -150,12 +150,21 @@ const InterventionTemplate = () => {
                   fallbackText={type_logement}
                 />
               ) : (
-                <DynamicImage 
-                  src={null}
-                  alt={`Intervention ${titre}`}
-                  aspectRatio="video"
-                  fallbackText={type_logement}
-                />
+                /* Image par défaut : équipement HugeTri400 en action */
+                <div className="relative rounded-2xl overflow-hidden shadow-lg border border-white/10">
+                  <img 
+                    src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/8jetc4pk_Untitled%20design%2816%29.png"
+                    alt={`Traitement thermique HugeTri400 - ${type_logement}`}
+                    className="w-full h-64 md:h-80 object-cover"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+                  <div className="absolute bottom-4 left-4 right-4">
+                    <span className="bg-[#E31E24] text-white text-sm font-bold px-3 py-1 rounded-full">
+                      {technique_utilisee}
+                    </span>
+                  </div>
+                </div>
               )}
             </div>
           </div>
