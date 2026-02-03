@@ -165,6 +165,59 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* ===== TEAM & VEHICLE SECTION ===== */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            {/* Image */}
+            <div className="relative">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/5yftz1cn_Remove_the_street_202601262135.jpeg"
+                alt="Équipe Le Congélo Thermique avec véhicule d'intervention"
+                className="w-full h-[400px] object-cover rounded-2xl shadow-xl"
+                loading="lazy"
+              />
+              {/* Badge overlay */}
+              <div className="absolute -bottom-4 -right-4 bg-[#E31E24] text-white px-6 py-3 rounded-xl shadow-lg">
+                <div className="font-bold">Véhicules banalisés</div>
+                <div className="text-sm text-white/80">Discrétion garantie</div>
+              </div>
+            </div>
+            
+            {/* Content */}
+            <div>
+              <span className="text-[#0066B3] font-semibold text-sm uppercase tracking-wider">Notre équipe</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                Des experts à votre service dans tout le 92
+              </h2>
+              <p className="text-gray-600 mb-6">
+                Notre équipe de techniciens certifiés intervient rapidement et en toute discrétion. 
+                Équipés de la technologie HugeTri400, nous garantissons l'élimination totale des punaises de lit.
+              </p>
+              <ul className="space-y-3 mb-8">
+                {[
+                  'Équipe formée et certifiée',
+                  'Véhicules banalisés pour votre discrétion',
+                  'Intervention en moins de 2h',
+                  'Suivi personnalisé post-intervention'
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-[#10B981] flex-shrink-0" />
+                    <span className="text-gray-700">{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <Link to="/devis">
+                <Button className="bg-[#E31E24] hover:bg-[#B91C20] text-white h-12 px-6">
+                  Demander une intervention
+                  <ArrowRight className="w-5 h-5 ml-2" />
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ===== SERVICES SECTION ===== */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
