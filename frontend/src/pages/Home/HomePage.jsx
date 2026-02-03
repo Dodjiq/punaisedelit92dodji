@@ -71,7 +71,7 @@ const HomePage = () => {
             </div>
 
             {/* Trust Badges */}
-            <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10">
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-6 md:gap-10">
               <div className="flex items-center gap-2">
                 <div className="w-10 h-10 bg-[#E31E24]/10 rounded-full flex items-center justify-center">
                   <Clock className="w-5 h-5 text-[#E31E24]" />
@@ -100,6 +100,35 @@ const HomePage = () => {
                 </div>
               </div>
             </div>
+          </div>
+
+          {/* Hero Image - Expert Portrait */}
+          <div className="relative hidden lg:block">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/voxiooab_This_person_is_202602031130.jpeg"
+                alt="Expert Le Congélo Thermique - Traitement punaises de lit"
+                className="w-full h-[500px] object-cover object-top"
+                loading="eager"
+              />
+              {/* Overlay badge */}
+              <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-xl p-4 shadow-lg">
+                <div className="flex items-center gap-3">
+                  <div className="w-12 h-12 bg-[#E31E24]/10 rounded-full flex items-center justify-center">
+                    <BadgeCheck className="w-6 h-6 text-[#E31E24]" />
+                  </div>
+                  <div>
+                    <div className="font-bold text-[#1A1A2E]">Expert Certifié</div>
+                    <div className="text-sm text-gray-500">Réseau Le Congélo Thermique</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            {/* Floating stat badge */}
+            <div className="absolute -right-4 top-10 bg-[#10B981] text-white px-4 py-2 rounded-full shadow-lg font-bold text-sm">
+              +{STATS.interventions} interventions
+            </div>
+          </div>
           </div>
         </div>
       </section>
