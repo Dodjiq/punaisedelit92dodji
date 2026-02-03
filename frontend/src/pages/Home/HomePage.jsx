@@ -414,25 +414,6 @@ const HomePage = () => {
           </div>
         </div>
       </section>
-
-      {/* ===== CTA FINAL ===== */}
-      <section className="py-16 md:py-24 bg-gradient-to-r from-[#1A1A2E] to-[#2D2D44]">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Besoin d&apos;une intervention urgente ?
-          </h2>
-          <p className="text-gray-300 mb-8 max-w-xl mx-auto">
-            Notre équipe est disponible 24h/7j pour intervenir rapidement dans tout le 92.
-          </p>
-          <a 
-            href={`tel:${CONTACT.phoneRaw}`}
-            className="inline-flex items-center gap-3 bg-[#E31E24] hover:bg-[#B91C20] text-white px-10 py-5 rounded-full font-bold text-xl transition-all pulse-glow shadow-lg shadow-[#E31E24]/30"
-          >
-            <Phone className="w-7 h-7" />
-            {CONTACT.phone}
-          </a>
-        </div>
-      </section>
     </main>
   );
 };
