@@ -1,12 +1,12 @@
 {
   "site_config": {
-    "brand_name": "Expert Punaise 952",
+    "brand_name": "Expert Punaise 92",
     "network": "Le Congélo Thermique",
     "network_url": "https://lecongelothermique.fr",
     "technology": "HugeTri400",
-    "technology_temp": "58°88",
-    "phone": 33785716207,
-    "phone_raw": 33785716207,
+    "technology_temp": "58°C - 88°C",
+    "phone": "07 85 71 62 07",
+    "phone_raw": "0785716207",
     "email": "contact@expertpunaise92.fr",
     "guarantee_days": 188,
     "temp_range": "58°C - 88°C",
