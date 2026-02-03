@@ -239,25 +239,6 @@ const UrgencePage = () => {
           </div>
         </div>
       </section>
-
-      {/* CTA Final Urgence */}
-      <section className="py-16 bg-[#E31E24]">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            N'attendez plus, appelez maintenant
-          </h2>
-          <p className="text-white/90 mb-8 max-w-xl mx-auto">
-            Chaque heure compte. Nos techniciens sont prêts à intervenir immédiatement.
-          </p>
-          <a 
-            href={`tel:${CONTACT.phoneRaw}`}
-            className="inline-flex items-center gap-4 bg-white text-[#E31E24] px-10 py-5 rounded-full font-bold text-2xl hover:bg-gray-100 transition-all shadow-2xl pulse-glow"
-          >
-            <Phone className="w-8 h-8" />
-            <span>{CONTACT.phone}</span>
-          </a>
-        </div>
-      </section>
     </main>
   );
 };
