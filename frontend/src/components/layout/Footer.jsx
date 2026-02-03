@@ -1,131 +1,122 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, Clock, Shield, CheckCircle } from 'lucide-react';
-import { CONTACT, BRAND, FOOTER_LINKS } from '../../data/mock';
-
-// Logos de certification
-const CERTIFICATION_LOGOS = [
-  {
-    id: 'certibiocide',
-    name: 'Certibiocide',
-    src: '/assets/logos/certibiocide.png',
-    alt: 'Certification Certibiocide'
-  },
-  {
-    id: 'google',
-    name: 'Google Avis',
-    src: '/assets/logos/google.webp',
-    alt: 'Avis Google'
-  },
-  {
-    id: 'certiphyto',
-    name: 'Certiphyto',
-    src: '/assets/logos/certiphyto.jpg',
-    alt: 'Certification Certiphyto'
-  }
-];
+import { Phone, Mail, MapPin, ExternalLink } from 'lucide-react';
+import { CONTACT, BRAND } from '../../data/mock';
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#1A1A2E] text-white">
+    <footer className="bg-[#0f172a] text-white">
       {/* Main Footer */}
-      <div className="py-16">
+      <div className="py-12 border-b border-white/10">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-            {/* Company Info */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            {/* Contact - Première colonne */}
             <div>
-              <img 
-                src={BRAND.logoAlt} 
-                alt={BRAND.name}
-                className="h-16 w-auto mb-6 brightness-0 invert"
-              />
-              <p className="text-gray-400 mb-6 text-sm leading-relaxed">
-                Expert en élimination de punaises de lit dans les Hauts-de-Seine (92). 
-                Traitement thermique professionnel, sans produits chimiques, 
-                garanti 188 jours.
-              </p>
-              <div className="flex items-center gap-3">
-                {CERTIFICATION_LOGOS.map(logo => (
-                  <div 
-                    key={logo.id}
-                    className="h-10 w-auto bg-white rounded-lg p-1.5 flex items-center justify-center"
-                    title={logo.name}
-                  >
-                    <img 
-                      src={logo.src} 
-                      alt={logo.alt}
-                      className="h-full w-auto object-contain"
-                      loading="lazy"
-                    />
+              <h4 className="font-bold text-lg mb-4 text-white">Contact</h4>
+              <div className="space-y-3">
+                <a 
+                  href={`tel:${CONTACT.phoneRaw}`}
+                  className="flex items-center gap-3 text-gray-300 hover:text-[#E31E24] transition-colors group"
+                >
+                  <div className="w-9 h-9 bg-[#E31E24]/10 group-hover:bg-[#E31E24] rounded-lg flex items-center justify-center transition-colors">
+                    <Phone className="w-4 h-4 text-[#E31E24] group-hover:text-white transition-colors" />
                   </div>
-                ))}
+                  <div>
+                    <div className="font-semibold text-white">{CONTACT.phone}</div>
+                    <div className="text-xs text-gray-500">7j/7 - 24h/24</div>
+                  </div>
+                </a>
+                <a 
+                  href={`mailto:${CONTACT.email}`}
+                  className="flex items-center gap-3 text-gray-300 hover:text-[#0066B3] transition-colors group"
+                >
+                  <div className="w-9 h-9 bg-[#0066B3]/10 group-hover:bg-[#0066B3] rounded-lg flex items-center justify-center transition-colors">
+                    <Mail className="w-4 h-4 text-[#0066B3] group-hover:text-white transition-colors" />
+                  </div>
+                  <div>
+                    <div className="text-sm">{CONTACT.email}</div>
+                    <div className="text-xs text-gray-500">Réponse sous 2h</div>
+                  </div>
+                </a>
+                <div className="flex items-center gap-3 text-gray-300">
+                  <div className="w-9 h-9 bg-[#10B981]/10 rounded-lg flex items-center justify-center">
+                    <MapPin className="w-4 h-4 text-[#10B981]" />
+                  </div>
+                  <div>
+                    <div className="text-sm">Hauts-de-Seine (92)</div>
+                    <div className="text-xs text-gray-500">Intervention &lt;2h</div>
+                  </div>
+                </div>
               </div>
             </div>
 
-            {/* Links Sections */}
-            {FOOTER_LINKS.map((section) => (
-              <div key={section.title}>
-                <h4 className="font-bold text-lg mb-5 text-white">{section.title}</h4>
-                <ul className="space-y-3">
-                  {section.links.map((link) => (
-                    <li key={link.label}>
-                      <Link 
-                        to={link.path}
-                        className="text-gray-400 hover:text-white transition-colors text-sm flex items-center gap-2"
-                      >
-                        <CheckCircle className="w-3 h-3 text-[#10B981]" />
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-
-            {/* Contact Info */}
+            {/* Services */}
             <div>
-              <h4 className="font-bold text-lg mb-5 text-white">Contact</h4>
-              <ul className="space-y-4">
-                <li>
-                  <a 
-                    href={`tel:${CONTACT.phoneRaw}`}
-                    className="flex items-start gap-3 text-gray-400 hover:text-white transition-colors"
-                  >
-                    <Phone className="w-5 h-5 text-[#E31E24] mt-0.5" />
-                    <div>
-                      <div className="font-semibold text-white">{CONTACT.phone}</div>
-                      <div className="text-xs">7j/7 - 24h/24</div>
-                    </div>
-                  </a>
-                </li>
-                <li>
-                  <a 
-                    href={`mailto:${CONTACT.email}`}
-                    className="flex items-start gap-3 text-gray-400 hover:text-white transition-colors"
-                  >
-                    <Mail className="w-5 h-5 text-[#0066B3] mt-0.5" />
-                    <div>
-                      <div className="text-sm">{CONTACT.email}</div>
-                      <div className="text-xs">Réponse sous 2h</div>
-                    </div>
-                  </a>
-                </li>
-                <li className="flex items-start gap-3 text-gray-400">
-                  <MapPin className="w-5 h-5 text-[#10B981] mt-0.5" />
-                  <div>
-                    <div className="text-sm">Zone d'intervention</div>
-                    <div className="text-xs">Tout le département 92</div>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3 text-gray-400">
-                  <Clock className="w-5 h-5 text-yellow-500 mt-0.5" />
-                  <div>
-                    <div className="text-sm">Intervention express</div>
-                    <div className="text-xs">Moins de 2h</div>
-                  </div>
-                </li>
+              <h4 className="font-bold text-lg mb-4 text-white">Services</h4>
+              <ul className="space-y-2">
+                {[
+                  { label: 'Urgence 24h/7j', path: '/urgence' },
+                  { label: 'Traitement Thermique', path: '/technologie' },
+                  { label: 'Professionnels B2B', path: '/professionnels' },
+                  { label: 'Devis Gratuit', path: '/devis' }
+                ].map((link) => (
+                  <li key={link.label}>
+                    <Link 
+                      to={link.path}
+                      className="text-gray-400 hover:text-white transition-colors text-sm"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Informations */}
+            <div>
+              <h4 className="font-bold text-lg mb-4 text-white">Informations</h4>
+              <ul className="space-y-2">
+                {[
+                  { label: 'Notre Garantie', path: '/garantie' },
+                  { label: 'Certifications', path: '/certifications' },
+                  { label: 'FAQ', path: '/#faq' },
+                  { label: 'Mentions légales', path: '/mentions-legales' }
+                ].map((link) => (
+                  <li key={link.label}>
+                    <Link 
+                      to={link.path}
+                      className="text-gray-400 hover:text-white transition-colors text-sm"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Zones d'intervention */}
+            <div>
+              <h4 className="font-bold text-lg mb-4 text-white">Zones d'intervention</h4>
+              <ul className="space-y-2">
+                {[
+                  { label: 'Boulogne-Billancourt', path: '/traitement-punaises-de-lit/boulogne-billancourt' },
+                  { label: 'Nanterre', path: '/traitement-punaises-de-lit/nanterre' },
+                  { label: 'Courbevoie', path: '/traitement-punaises-de-lit/courbevoie' },
+                  { label: 'Levallois-Perret', path: '/traitement-punaises-de-lit/levallois-perret' },
+                  { label: 'Toutes les villes →', path: '/villes' }
+                ].map((link) => (
+                  <li key={link.label}>
+                    <Link 
+                      to={link.path}
+                      className="text-gray-400 hover:text-white transition-colors text-sm"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
@@ -133,16 +124,27 @@ export const Footer = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-white/10 py-6">
+      <div className="py-6">
         <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
-            <div>
-              © {currentYear} {BRAND.name} - Réseau {BRAND.network}. Tous droits réservés.
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+            {/* Logo + Brand */}
+            <div className="flex items-center gap-4">
+              <span className="text-lg font-bold text-white">{BRAND.name}</span>
+              <span className="text-gray-500">|</span>
+              <a 
+                href="https://lecongelothermique.fr" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex items-center gap-1 text-sm text-gray-400 hover:text-[#E31E24] transition-colors"
+              >
+                Réseau {BRAND.network}
+                <ExternalLink className="w-3 h-3" />
+              </a>
             </div>
-            <div className="flex items-center gap-6">
-              <Link to="/mentions-legales" className="hover:text-white transition-colors">Mentions légales</Link>
-              <Link to="/confidentialite" className="hover:text-white transition-colors">Confidentialité</Link>
-              <Link to="/cgv" className="hover:text-white transition-colors">CGV</Link>
+            
+            {/* Copyright */}
+            <div className="text-sm text-gray-500">
+              © {currentYear} {BRAND.name}. Tous droits réservés.
             </div>
           </div>
         </div>
