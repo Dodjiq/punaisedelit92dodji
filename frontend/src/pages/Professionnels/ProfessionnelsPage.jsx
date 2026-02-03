@@ -80,9 +80,9 @@ const ProfessionnelsPage = () => {
             {/* Image professionnelle - poignée de main */}
             <div className="hidden lg:block relative">
               <img 
-                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/c39taedb_I_want_you_202602031112.jpeg"
+                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/voxiooab_This_person_is_202602031130.jpeg"
                 alt="Partenariat professionnel Le Congélo Thermique"
-                className="w-full h-[450px] object-cover rounded-2xl shadow-2xl border-2 border-white/10"
+                className="w-full h-[450px] object-cover object-top rounded-2xl shadow-2xl border-2 border-white/10"
                 loading="eager"
               />
               {/* Badge overlay */}

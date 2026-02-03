@@ -106,7 +106,7 @@ const HomePage = () => {
           <div className="relative hidden lg:block">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
               <img 
-                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/voxiooab_This_person_is_202602031130.jpeg"
+                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/c39taedb_I_want_you_202602031112.jpeg"
                 alt="Expert Le Congélo Thermique - Traitement punaises de lit"
                 className="w-full h-[500px] object-cover object-top"
                 loading="eager"
