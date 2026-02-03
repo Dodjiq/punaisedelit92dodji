@@ -340,24 +340,51 @@ const InterventionTemplate = () => {
                 <Link 
                   key={otherIntervention.intervention_slug}
                   to={`/intervention/${otherIntervention.intervention_slug}`}
-                  className="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-[#E31E24]/50 transition-all"
+                  className="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl overflow-hidden hover:border-[#E31E24]/50 transition-all"
                 >
-                  <div className="flex items-start justify-between mb-4">
-                    <div>
-                      <h3 className="text-lg font-bold text-white group-hover:text-[#E31E24] transition-colors">
-                        {otherIntervention.titre}
-                      </h3>
-                      <p className="text-sm text-slate-400">
-                        {otherIntervention.city_name} • {otherIntervention.date_display}
-                      </p>
+                  {/* Image */}
+                  <div className="h-40 bg-gradient-to-br from-slate-700 to-slate-800 relative overflow-hidden">
+                    {otherIntervention.imageUrl ? (
+                      <img 
+                        src={otherIntervention.imageUrl}
+                        alt={otherIntervention.titre}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                        loading="lazy"
+                      />
+                    ) : (
+                      <div className="absolute inset-0 flex items-center justify-center">
+                        <Building className="w-10 h-10 text-slate-500" />
+                      </div>
+                    )}
+                    {/* Overlay gradient */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+                    {/* Badge Ville */}
+                    <div className="absolute bottom-3 left-3">
+                      <span className="bg-black/50 backdrop-blur-sm text-white text-xs px-2 py-1 rounded-full flex items-center gap-1">
+                        <MapPin className="w-3 h-3" />
+                        {otherIntervention.city_name}
+                      </span>
                     </div>
-                    <span className="bg-[#10B981]/20 text-[#10B981] text-xs font-bold px-3 py-1 rounded-full">
-                      100%
-                    </span>
+                    {/* Badge Succès */}
+                    <div className="absolute top-3 right-3">
+                      <span className="bg-[#10B981] text-white text-xs font-bold px-2 py-1 rounded-full">
+                        100%
+                      </span>
+                    </div>
                   </div>
-                  <p className="text-sm text-slate-400">
-                    {otherIntervention.type_logement}
-                  </p>
+                  
+                  {/* Content */}
+                  <div className="p-4">
+                    <h3 className="text-lg font-bold text-white group-hover:text-[#E31E24] transition-colors mb-1">
+                      {otherIntervention.titre}
+                    </h3>
+                    <p className="text-sm text-slate-400 mb-2">
+                      {otherIntervention.date_display}
+                    </p>
+                    <p className="text-sm text-slate-500">
+                      {otherIntervention.type_logement}
+                    </p>
+                  </div>
                 </Link>
               ))}
             </div>
