@@ -470,7 +470,7 @@ const CityTemplate = () => {
                     'Devis immédiat détaillé',
                     `Traitement thermique ${contentData.site_config.technology}`,
                     `Garantie ${contentData.site_config.guarantee_days} jours`,
-                    'Véhicule banalisé'
+                    'Intervention discrète'
                   ].map((item, i) => (
                     <li key={i} className="flex items-center gap-2 text-sm stagger-children">
                       <CheckCircle className="w-4 h-4 text-[#10B981]" />
