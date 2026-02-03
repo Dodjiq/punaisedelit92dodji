@@ -154,14 +154,25 @@ const PillarTemplate = () => {
                 to={`/intervention/${intervention.intervention_slug}`}
                 className="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl overflow-hidden hover:border-[#E31E24]/50 transition-all duration-300"
               >
-                {/* Image Placeholder */}
+                {/* Image */}
                 <div className="h-48 bg-gradient-to-br from-slate-700 to-slate-800 relative overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="text-center">
-                      <Building className="w-12 h-12 text-slate-500 mx-auto mb-2" />
-                      <span className="text-sm text-slate-500">Photo intervention</span>
+                  {intervention.imageUrl ? (
+                    <img 
+                      src={intervention.imageUrl}
+                      alt={intervention.titre}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy"
+                    />
+                  ) : (
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className="text-center">
+                        <Building className="w-12 h-12 text-slate-500 mx-auto mb-2" />
+                        <span className="text-sm text-slate-500">Photo intervention</span>
+                      </div>
                     </div>
-                  </div>
+                  )}
+                  {/* Overlay gradient */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
                   {/* Badge Résultat */}
                   <div className="absolute top-4 right-4">
                     <span className="bg-[#10B981] text-white text-xs font-bold px-3 py-1 rounded-full">
