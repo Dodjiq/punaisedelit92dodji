@@ -1,71 +1,73 @@
 import React from 'react';
+import { Shield, Star, Award, Leaf } from 'lucide-react';
 
 // ============================================
 // BARRE DE RÉASSURANCE - CERTIFICATIONS
-// Ordre: Certibiocide | Google | Certiphyto
+// Design 2026 High-Tech - Badges élégants
 // ============================================
 
 const TrustBar = ({ className = '', variant = 'light' }) => {
-  const logos = [
+  const certifications = [
     {
       id: 'certibiocide',
       name: 'Certibiocide',
-      src: '/assets/logos/certibiocide.png',
-      alt: 'Certification Certibiocide - Professionnel agréé'
+      icon: Shield,
+      color: 'text-[#E31E24]',
+      bgColor: 'bg-[#E31E24]/10',
     },
     {
       id: 'google',
-      name: 'Google Avis',
-      src: '/assets/logos/google.webp',
-      alt: 'Avis Google - Entreprise vérifiée'
+      name: '5.0 Google',
+      icon: Star,
+      color: 'text-yellow-500',
+      bgColor: 'bg-yellow-500/10',
     },
     {
       id: 'certiphyto',
       name: 'Certiphyto',
-      src: '/assets/logos/certiphyto.jpg',
-      alt: 'Certification Certiphyto - Produits phytosanitaires'
+      icon: Leaf,
+      color: 'text-[#10B981]',
+      bgColor: 'bg-[#10B981]/10',
+    },
+    {
+      id: 'garantie',
+      name: '188 jours',
+      icon: Award,
+      color: 'text-[#0066B3]',
+      bgColor: 'bg-[#0066B3]/10',
     }
   ];
 
-  const bgClass = variant === 'dark' 
-    ? 'bg-white/10 backdrop-blur-sm border-white/20' 
-    : 'bg-white/80 backdrop-blur-sm border-gray-200 shadow-sm';
-
-  const textClass = variant === 'dark' ? 'text-white/80' : 'text-gray-600';
+  const isDark = variant === 'dark';
 
   return (
     <div className={`py-4 px-4 ${className}`}>
-      <div className={`rounded-2xl border ${bgClass} py-4 px-6`}>
-        <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-          {/* Label */}
-          <span className={`text-sm font-medium ${textClass} whitespace-nowrap`}>
-            Certifications & Avis
-          </span>
-          
-          {/* Separator */}
-          <div className={`hidden md:block w-px h-8 ${variant === 'dark' ? 'bg-white/20' : 'bg-gray-300'}`} />
-          
-          {/* Logos */}
-          <div className="flex items-center justify-center gap-6 md:gap-10">
-            {logos.map((logo) => (
+      <div className={`rounded-2xl border py-5 px-6 ${
+        isDark 
+          ? 'bg-white/5 backdrop-blur-md border-white/10' 
+          : 'bg-white/90 backdrop-blur-sm border-gray-200 shadow-sm'
+      }`}>
+        <div className="flex flex-wrap items-center justify-center gap-3 md:gap-6">
+          {certifications.map((cert) => {
+            const Icon = cert.icon;
+            return (
               <div 
-                key={logo.id}
-                className="flex items-center justify-center group"
-                title={logo.name}
+                key={cert.id}
+                className={`flex items-center gap-2 px-4 py-2 rounded-full transition-all duration-300 hover:scale-105 ${
+                  isDark 
+                    ? `${cert.bgColor} border border-white/10` 
+                    : `${cert.bgColor} border border-transparent`
+                }`}
               >
-                <img
-                  src={logo.src}
-                  alt={logo.alt}
-                  className={`h-10 md:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-110 ${
-                    logo.id === 'certibiocide' && variant === 'light' ? 'brightness-100' : ''
-                  } ${
-                    logo.id === 'certibiocide' && variant === 'dark' ? 'brightness-0 invert' : ''
-                  }`}
-                  loading="lazy"
-                />
+                <Icon className={`w-4 h-4 ${cert.color}`} />
+                <span className={`text-sm font-semibold whitespace-nowrap ${
+                  isDark ? 'text-white' : 'text-gray-800'
+                }`}>
+                  {cert.name}
+                </span>
               </div>
-            ))}
-          </div>
+            );
+          })}
         </div>
       </div>
     </div>
