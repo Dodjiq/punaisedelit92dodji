@@ -45,7 +45,8 @@ const ProfessionnelsPage = () => {
         </div>
 
         <div className="container mx-auto px-4 relative">
-          <div className="max-w-3xl">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            <div>
             <div className="inline-flex items-center gap-2 bg-[#0066B3]/20 text-[#0066B3] px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Building className="w-4 h-4" />
               Solutions Professionnels
@@ -73,6 +74,22 @@ const ProfessionnelsPage = () => {
                   {CONTACT.phone}
                 </Button>
               </a>
+            </div>
+            </div>
+
+            {/* Image professionnelle - poignée de main */}
+            <div className="hidden lg:block relative">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/c39taedb_I_want_you_202602031112.jpeg"
+                alt="Partenariat professionnel Le Congélo Thermique"
+                className="w-full h-[450px] object-cover rounded-2xl shadow-2xl border-2 border-white/10"
+                loading="eager"
+              />
+              {/* Badge overlay */}
+              <div className="absolute -bottom-4 -left-4 bg-[#0066B3] text-white px-5 py-3 rounded-xl shadow-lg">
+                <div className="font-bold">+500 partenaires</div>
+                <div className="text-sm text-white/80">Hôtels, syndics, gestionnaires</div>
+              </div>
             </div>
           </div>
         </div>
