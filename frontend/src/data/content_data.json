@@ -8,7 +8,7 @@
     "phone": 33785716207,
     "phone_raw": 33785716207,
     "email": "contact@expertpunaise92.fr",
-    "guarantee_days": 900,
+    "guarantee_days": 188,
     "temp_range": "58°C - 88°C",
     "colors": {
       "primary": "#E31E24",
@@ -133,7 +133,7 @@
         },
         {
           "label": "Garantie",
-          "value": "900 jours"
+          "value": "188 jours"
         }
       ]
     }
