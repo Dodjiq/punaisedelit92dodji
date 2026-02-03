@@ -304,6 +304,60 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* ===== TRUST SECTION WITH TEAM ===== */}
+      <section className="py-16 md:py-24 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            {/* Content */}
+            <div>
+              <span className="text-[#10B981] font-semibold text-sm uppercase tracking-wider">Nos valeurs</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                La confiance au cœur de notre métier
+              </h2>
+              <p className="text-gray-600 mb-6">
+                Chez Le Congélo Thermique, nous traitons chaque intervention avec le plus grand professionnalisme. 
+                Notre objectif : vous débarrasser des punaises de lit rapidement et définitivement.
+              </p>
+              <div className="grid grid-cols-2 gap-4">
+                {[
+                  { value: '100%', label: 'Satisfaction client' },
+                  { value: '188j', label: 'De garantie' },
+                  { value: '<2h', label: 'Temps intervention' },
+                  { value: '1', label: 'Seul passage' }
+                ].map((stat, i) => (
+                  <div key={i} className="bg-white rounded-xl p-4 border border-gray-100">
+                    <div className="text-2xl font-bold text-[#E31E24]">{stat.value}</div>
+                    <div className="text-sm text-gray-500">{stat.label}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+            
+            {/* Image */}
+            <div className="relative">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/7lqr83o8_These_three_people_202602031128.jpeg"
+                alt="Équipe Le Congélo Thermique avec clients satisfaits"
+                className="w-full h-[400px] object-cover rounded-2xl shadow-xl"
+                loading="lazy"
+              />
+              {/* Trust badge */}
+              <div className="absolute -bottom-4 -left-4 bg-white px-5 py-3 rounded-xl shadow-lg border border-gray-100">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 bg-[#10B981]/10 rounded-full flex items-center justify-center">
+                    <Shield className="w-5 h-5 text-[#10B981]" />
+                  </div>
+                  <div>
+                    <div className="font-bold text-[#1A1A2E]">+{STATS.interventions}</div>
+                    <div className="text-xs text-gray-500">Clients satisfaits</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ===== TESTIMONIALS ===== */}
       <section className="py-16 md:py-24 bg-gray-50">
         <div className="container mx-auto px-4">
