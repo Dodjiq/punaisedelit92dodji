@@ -186,8 +186,8 @@ const HomePage = () => {
               />
               {/* Badge overlay */}
               <div className="absolute -bottom-4 -right-4 bg-[#E31E24] text-white px-6 py-3 rounded-xl shadow-lg">
-                <div className="font-bold">Véhicules banalisés</div>
-                <div className="text-sm text-white/80">Discrétion garantie</div>
+                <div className="font-bold">Équipe certifiée</div>
+                <div className="text-sm text-white/80">Réseau Le Congélo Thermique</div>
               </div>
             </div>
             
@@ -204,7 +204,7 @@ const HomePage = () => {
               <ul className="space-y-3 mb-8">
                 {[
                   'Équipe formée et certifiée',
-                  'Véhicules banalisés pour votre discrétion',
+                  'Techniciens expérimentés et équipés',
                   'Intervention en moins de 2h',
                   'Suivi personnalisé post-intervention'
                 ].map((item, i) => (
