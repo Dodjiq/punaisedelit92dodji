@@ -261,6 +261,37 @@
       ],
       "seo_title": "Traitement Punaises Copropriété Levallois-Perret | Intervention Immobilière",
       "seo_description": "Traitement complet d'un immeuble à Levallois-Perret. Solution définitive pour copropriétés."
+    },
+    {
+      "intervention_slug": "hotel-nanterre-centre",
+      "city_slug": "nanterre",
+      "titre": "Hôtel Nanterre Centre",
+      "quartier": "Centre-ville",
+      "city_name": "Nanterre",
+      "zip_code": "92000",
+      "date": "2026-01-25",
+      "date_display": "25 janvier 2026",
+      "type_logement": "Hôtel 3 étoiles - 45 chambres",
+      "surface": "1200m²",
+      "niveau_infestation": "Modéré",
+      "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
+      "duree_intervention": "2 nuits (intervention nocturne)",
+      "resultat": "Traitement complet sans fermeture - Aucune récidive",
+      "temoignage": {
+        "texte": "Situation de crise gérée avec un professionnalisme remarquable. Intervention nocturne, aucun client n'a été dérangé. Notre réputation est préservée.",
+        "auteur": "M. Philippe R. - Directeur d'hôtel",
+        "note": 5
+      },
+      "imageUrl": "https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/4k8sslyv_hf_20260203_174105_d6c5aa73-9c0d-4d22-ac82-348acf8ad116.png",
+      "galleryUrls": [],
+      "tags": [
+        "hôtel",
+        "intervention nocturne",
+        "discrétion professionnelle",
+        "B2B"
+      ],
+      "seo_title": "Traitement Punaises Hôtel Nanterre | Intervention Discrète Pro",
+      "seo_description": "Intervention discrète de nuit dans un hôtel à Nanterre. Zéro perturbation pour les clients."
     }
   ],
   "articles_info": [
