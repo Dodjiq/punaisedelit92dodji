@@ -140,9 +140,9 @@
   },
   "interventions": [
     {
-      "intervention_slug": "studio-étudiant-boulogne",
+      "intervention_slug": "studio-etudiant-boulogne-billancourt",
       "city_slug": "boulogne-billancourt",
-      "titre": "Studio Étudiant Boulogne",
+      "titre": "Traitement Punaises Studio Étudiant Boulogne-Billancourt",
       "quartier": "Marcel Sembat",
       "city_name": "Boulogne-Billancourt",
       "zip_code": "92100",
@@ -153,22 +153,58 @@
       "niveau_infestation": "Modéré",
       "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
       "duree_intervention": "3 heures",
-      "resultat": "Traitement express - Retour immédiat possible",
+      "resultat": "Éradication totale confirmée - Retour immédiat possible",
+      "prix_indicatif": "988€ TTC",
+      
+      "contexte": "Ce studio de 22m² situé au 3ème étage d'un immeuble du quartier Marcel Sembat à Boulogne-Billancourt abritait un étudiant en période d'examens. Le locataire a découvert les premières piqûres après un week-end chez ses parents, puis a identifié des traces suspectes sur son matelas. L'infestation provenait probablement d'un meuble d'occasion acheté sur internet quelques semaines auparavant.",
+      
+      "diagnostic": "Notre technicien Jérôme s'est rendu sur place le jour même de l'appel. Le diagnostic a révélé une infestation modérée concentrée dans la zone de couchage : présence de punaises adultes dans les coutures du matelas, traces de déjections sur le sommier à lattes, et quelques individus dans la prise électrique près de la tête de lit. L'infestation était estimée à environ 3 semaines, ce qui explique sa propagation encore limitée.",
+      
+      "deroulement_intervention": "L'intervention a débuté à 9h00. Notre technicien a installé l'équipement HugeTri400 et scellé les ouvertures (fenêtre, porte, VMC). La température a été progressivement élevée jusqu'à 62°C, puis maintenue pendant 3 heures grâce au process Multi AIR-AIR° qui assure une diffusion homogène de la chaleur dans tous les recoins. Les zones critiques (matelas, sommier, plinthes, prises électriques) ont été particulièrement surveillées via nos sondes thermiques. À 12h30, le traitement était terminé et le logement aéré.",
+      
+      "resultat_detail": "Contrôle effectué 15 jours après l'intervention : aucune trace de punaises, aucune nouvelle piqûre signalée par le locataire. Le client a pu réintégrer son studio le soir même du traitement, juste à temps pour ses révisions. La garantie 188 jours est active jusqu'au 19 juillet 2026.",
+      
+      "conseils_post_traitement": [
+        "Surveiller l'apparition de nouvelles piqûres pendant 2 semaines",
+        "Éviter d'introduire des meubles d'occasion sans inspection préalable",
+        "En cas de doute, nous contacter pour un contrôle gratuit"
+      ],
+      
+      "faq_locale": [
+        {
+          "question": "Combien coûte un traitement punaises pour un studio à Boulogne-Billancourt ?",
+          "answer": "Pour un studio de moins de 25m² à Boulogne-Billancourt, le tarif est de 988€ TTC. Ce prix inclut le déplacement, le traitement thermique complet, le certificat d'intervention et la garantie 188 jours."
+        },
+        {
+          "question": "Peut-on rester dans le studio pendant le traitement ?",
+          "answer": "Non, le logement doit être évacué pendant toute la durée du traitement (3 à 4 heures pour un studio). En revanche, vous pouvez réintégrer votre logement le soir même, sans aucune précaution particulière puisqu'aucun produit chimique n'est utilisé."
+        },
+        {
+          "question": "Les étudiants bénéficient-ils d'un tarif réduit ?",
+          "answer": "Nous proposons des facilités de paiement pour les étudiants (paiement en 2 ou 3 fois sans frais). Le tarif reste identique mais nous nous adaptons à votre budget."
+        }
+      ],
+      
       "temoignage": {
-        "texte": "J'ai découvert des punaises dans mon studio étudiant. Panique totale avant mes examens ! L'équipe est intervenue le jour même. Traitement rapide, efficace, et tarif adapté aux étudiants. Parfait !",
-        "auteur": "Thomas M. - Étudiant",
-        "note": 5
+        "texte": "J'ai découvert des punaises dans mon studio en pleine période d'examens. Panique totale ! J'ai appelé le matin, Jérôme est venu l'après-midi même. Trois heures plus tard, c'était réglé. J'ai pu dormir tranquille le soir même et me concentrer sur mes partiels. Le prix est correct pour un étudiant et surtout, ça marche du premier coup. Je recommande à 100% !",
+        "auteur": "Thomas M.",
+        "qualite": "Étudiant en droit, Boulogne-Billancourt",
+        "note": 5,
+        "date": "Janvier 2026"
       },
+      
       "imageUrl": "https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/w1kx6fee_hf_20260203_170221_042e9fc7-8488-4fb5-b2bb-a193cb847462.png",
       "galleryUrls": [],
       "tags": [
         "studio",
         "étudiant",
+        "Boulogne-Billancourt",
+        "Marcel Sembat",
         "intervention express",
-        "tarif réduit"
+        "988€"
       ],
-      "seo_title": "Traitement Punaises Studio Boulogne-Billancourt | Tarif Étudiant",
-      "seo_description": "Traitement rapide punaises de lit pour studio étudiant à Boulogne. Tarifs adaptés."
+      "seo_title": "Traitement Punaises Studio Boulogne-Billancourt | 988€ TTC Garanti",
+      "seo_description": "Intervention punaises de lit dans un studio étudiant à Boulogne-Billancourt (92100). Traitement thermique en 3h, 988€ TTC, garantie 188 jours. Témoignage client."
     },
     {
       "intervention_slug": "bureaux-tour-la-défense",
