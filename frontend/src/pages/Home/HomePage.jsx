@@ -184,6 +184,11 @@ const HomePage = () => {
         </div>
         
         <div className="container mx-auto px-4 relative">
+          {/* Last Intervention Banner */}
+          <div className="mb-8">
+            <LastIntervention variant="compact" className="justify-center text-white" />
+          </div>
+          
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <AnimateOnScroll animation="slide-up" delay={1}>
               <div className="text-center">
