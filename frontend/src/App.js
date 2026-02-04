@@ -1,6 +1,7 @@
 import React from "react";
 import "./App.css";
 import "./styles/design-system.css";
+import "./styles/animations.css";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 
