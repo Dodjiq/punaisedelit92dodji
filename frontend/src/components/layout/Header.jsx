@@ -13,7 +13,8 @@ export const Header = () => {
   const NAV_ITEMS = [
     { label: 'Accueil', path: '/' },
     { label: 'Technologie', path: '/technologie' },
-    { label: 'Garantie', path: '/garantie' },
+    { label: 'Notre Équipe', path: '/equipe' },
+    { label: 'À Propos', path: '/a-propos' },
     { label: 'Professionnels', path: '/professionnels' },
     { label: 'Villes 92', path: '/villes', submenu: true },
   ];
