@@ -62,9 +62,42 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 - Design High-Tech Glassmorphism
 - Liens Hub National Le Congélo Thermique
 
+### ✅ Phase 5 - Templates de Contenu Enrichi (04/02/2026)
+- **InterventionTemplate enrichi** : Support du contenu long-form (300-500 mots)
+  - Nouvelles sections : Contexte, Diagnostic, Déroulement, Résultat détaillé
+  - FAQ locale spécifique à chaque intervention
+  - Conseils post-traitement
+  - Prix indicatif affiché
+- **ArticleTemplate enrichi** : Guide complet SEO/LLM-friendly
+  - Grille tarifaire visuelle (4 catégories)
+  - FAQ article avec accordion
+  - Support Schema.org pour articles
+  - 6+ sections de contenu détaillé
+- **Données enrichies** :
+  - Intervention "Studio Étudiant Boulogne" : ~500 mots de contenu
+  - Guide "Prix Nanterre 2026" : ~1200 mots de contenu
+
 ## Structure des Données JSON
 
-### Interventions (4 exemples)
+### Interventions Enrichies (Nouveau format)
+```json
+{
+  "intervention_slug": "studio-etudiant-boulogne-billancourt",
+  "titre": "Traitement Punaises Studio Étudiant Boulogne-Billancourt",
+  // ... champs existants ...
+  "contexte": "Description détaillée du contexte (~100 mots)",
+  "diagnostic": "Description du diagnostic sur place (~100 mots)",
+  "deroulement_intervention": "Étapes détaillées du traitement (~150 mots)",
+  "resultat_detail": "Suivi et confirmation du succès (~80 mots)",
+  "conseils_post_traitement": ["Conseil 1", "Conseil 2", "Conseil 3"],
+  "faq_locale": [
+    { "question": "Question locale?", "answer": "Réponse détaillée" }
+  ],
+  "prix_indicatif": "988€ TTC"
+}
+```
+
+### Articles Info Enrichis (Nouveau format)
 ```json
 {
   "intervention_slug": "residence-pablo-picasso-nanterre",
