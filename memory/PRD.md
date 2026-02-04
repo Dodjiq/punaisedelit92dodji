@@ -227,21 +227,23 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 ## Backlog
 
 ### P1 - Priorité Haute
-- [ ] Connecter webhook n8n (URL à fournir par l'utilisateur)
-- [ ] SEO : meta tags dynamiques, schema.org
-- [ ] Ajouter plus d'interventions réelles
+- [ ] Connecter webhook n8n pour `/api/quote-request` et `/api/callback-request` (URL à fournir)
+- [ ] Créer fiche Google Business Profile (action utilisateur)
+- [ ] Obtenir premiers avis Google (action utilisateur)
+- [ ] Page "État des lieux punaises 92" (contenu pilier hyper-local)
 
 ### P2 - Améliorations
-- [ ] Photos réelles interventions (remplacer placeholders)
-- [ ] Nettoyage backend: supprimer endpoints API orphelins
+- [ ] Photos réelles interventions (remplacer placeholders IA)
+- [ ] Nettoyage backend: supprimer endpoints API orphelins dans server.py
 - [ ] Supprimer fichier obsolète `/app/frontend/src/pages/Villes/VilleDetailPage.jsx`
-- [ ] Page mentions légales
-- [ ] Analytics / conversion tracking
+- [ ] Enrichir les autres interventions avec le nouveau format (Courbevoie, Nanterre, Levallois)
+- [ ] Enrichir les autres articles avec grille tarifaire et FAQ
 
 ### P3 - Nice to Have
+- [ ] Intégration avis Google Business Profile dans GoogleReviews.jsx
+- [ ] Page mentions légales
+- [ ] Analytics / conversion tracking
 - [ ] Intégration WhatsApp
-- [ ] Témoignages clients dynamiques via Airtable
-- [ ] Sitemap XML automatique
 
 ## Contact
 - **Téléphone**: 07 85 71 62 07
