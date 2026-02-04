@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { 
   Phone, Shield, Flame, Clock, Award, CheckCircle, 
   ArrowRight, MapPin, Star, Building, Users, Zap,
-  Thermometer, Leaf, BadgeCheck
+  Thermometer, Leaf, BadgeCheck, ChevronDown
 } from 'lucide-react';
 import { Button } from '../../components/ui/button';
 import { 
@@ -18,6 +18,7 @@ import StarRating from '../../components/shared/StarRating';
 import CityCard from '../../components/shared/CityCard';
 import SEO from '../../components/shared/SEO';
 import VideoTestimonial from '../../components/shared/VideoTestimonial';
+import { AnimateOnScroll, AnimatedNumber } from '../../hooks/useAnimations';
 import { CONTACT, BRAND, STATS, CITIES, SERVICES, FAQ, TESTIMONIALS } from '../../data/mock';
 
 const HomePage = () => {
