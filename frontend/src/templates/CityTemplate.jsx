@@ -577,11 +577,20 @@ const CityTemplate = () => {
                 to={`/intervention/${intervention.intervention_slug}`}
                 className="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl overflow-hidden hover:border-[#E31E24]/50 transition-all"
               >
-                {/* Image Placeholder */}
-                <div className="h-40 bg-gradient-to-br from-slate-700 to-slate-800 relative">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <Building className="w-10 h-10 text-slate-500" />
-                  </div>
+                {/* Image de l'intervention */}
+                <div className="h-40 bg-gradient-to-br from-slate-700 to-slate-800 relative overflow-hidden">
+                  {intervention.imageUrl ? (
+                    <img 
+                      src={intervention.imageUrl}
+                      alt={intervention.titre}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy"
+                    />
+                  ) : (
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <Building className="w-10 h-10 text-slate-500" />
+                    </div>
+                  )}
                   <div className="absolute top-3 right-3">
                     <span className="bg-[#10B981] text-white text-xs font-bold px-2 py-1 rounded-full">
                       100%
