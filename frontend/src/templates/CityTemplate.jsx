@@ -702,6 +702,236 @@ const CityTemplate = () => {
           </div>
         </div>
       </section>
+
+      {/* ============================================ */}
+      {/* SECTION SEO ENRICHIE - TARIFS LOCAUX */}
+      {/* ============================================ */}
+      {citySEOData && (
+        <section className="py-16 md:py-20 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              {/* Header */}
+              <div className="text-center mb-12">
+                <div className="inline-flex items-center gap-2 bg-[#10B981]/10 text-[#10B981] px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                  <Euro className="w-4 h-4" />
+                  Tarifs transparents
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-4">
+                  Prix traitement punaises à {city_name}
+                </h2>
+                <p className="text-gray-600 max-w-2xl mx-auto">
+                  Tarifs indicatifs pour le traitement thermique à {city_name} ({zip_code}). 
+                  Devis gratuit après diagnostic sur place.
+                </p>
+              </div>
+
+              {/* Grille tarifaire locale */}
+              <div className="grid md:grid-cols-3 gap-6 mb-10">
+                <div className="bg-gray-50 rounded-2xl p-6 border border-gray-200 text-center hover:border-[#10B981] transition-colors">
+                  <div className="text-sm text-gray-500 mb-2">Studio (1-15m²)</div>
+                  <div className="text-3xl font-bold text-[#10B981] mb-2">{citySEOData.local_stats.avg_price_studio}</div>
+                  <div className="text-xs text-gray-400">TTC - Garantie 188j incluse</div>
+                </div>
+                <div className="bg-[#0066B3]/5 rounded-2xl p-6 border-2 border-[#0066B3] text-center relative">
+                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#0066B3] text-white text-xs font-bold px-3 py-1 rounded-full">
+                    Le plus demandé
+                  </div>
+                  <div className="text-sm text-gray-500 mb-2">T2 (16-35m²)</div>
+                  <div className="text-3xl font-bold text-[#0066B3] mb-2">{citySEOData.local_stats.avg_price_t2}</div>
+                  <div className="text-xs text-gray-400">TTC - Garantie 188j incluse</div>
+                </div>
+                <div className="bg-gray-50 rounded-2xl p-6 border border-gray-200 text-center hover:border-[#E31E24] transition-colors">
+                  <div className="text-sm text-gray-500 mb-2">T3+ (36m²+)</div>
+                  <div className="text-3xl font-bold text-[#E31E24] mb-2">{citySEOData.local_stats.avg_price_t3}</div>
+                  <div className="text-xs text-gray-400">TTC - Garantie 188j incluse</div>
+                </div>
+              </div>
+
+              {/* Stats locales */}
+              <div className="bg-[#1A1A2E] rounded-2xl p-8 text-white">
+                <h3 className="text-xl font-bold mb-6 text-center">
+                  Nos chiffres à {city_name}
+                </h3>
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+                  <div className="text-center">
+                    <div className="text-3xl font-bold text-[#E31E24] mb-1">
+                      {citySEOData.local_stats.interventions_2024}
+                    </div>
+                    <div className="text-sm text-gray-400">Interventions en 2024</div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-3xl font-bold text-[#10B981] mb-1">
+                      {citySEOData.local_stats.satisfaction_rate}
+                    </div>
+                    <div className="text-sm text-gray-400">Clients satisfaits</div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-3xl font-bold text-[#0066B3] mb-1">
+                      {citySEOData.local_stats.response_time}
+                    </div>
+                    <div className="text-sm text-gray-400">Délai intervention</div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-3xl font-bold text-orange-500 mb-1">
+                      {citySEOData.local_stats.infestation_rate}
+                    </div>
+                    <div className="text-sm text-gray-400">Taux infestation</div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Lien vers page tarifs */}
+              <div className="text-center mt-8">
+                <Link to="/tarifs">
+                  <Button variant="outline" className="border-[#0066B3] text-[#0066B3] hover:bg-[#0066B3] hover:text-white">
+                    Voir tous nos tarifs détaillés
+                    <ArrowRight className="w-4 h-4 ml-2" />
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ============================================ */}
+      {/* SECTION SEO ENRICHIE - QUARTIERS À RISQUE */}
+      {/* ============================================ */}
+      {citySEOData && citySEOData.high_risk_zones && (
+        <section className="py-16 md:py-20 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className="text-center mb-12">
+                <div className="inline-flex items-center gap-2 bg-[#E31E24]/10 text-[#E31E24] px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                  <MapPin className="w-4 h-4" />
+                  Zones surveillées
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-4">
+                  Quartiers à risque à {city_name}
+                </h2>
+                <p className="text-gray-600 max-w-2xl mx-auto">
+                  Certains quartiers de {city_name} présentent un risque d'infestation plus élevé. 
+                  Notre équipe connaît parfaitement ces zones.
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-6">
+                {citySEOData.high_risk_zones.map((zone, index) => {
+                  const riskColors = {
+                    'Critique': { bg: 'bg-red-500', light: 'bg-red-50', border: 'border-red-200' },
+                    'Élevé': { bg: 'bg-orange-500', light: 'bg-orange-50', border: 'border-orange-200' },
+                    'Modéré': { bg: 'bg-yellow-500', light: 'bg-yellow-50', border: 'border-yellow-200' },
+                    'Faible': { bg: 'bg-green-500', light: 'bg-green-50', border: 'border-green-200' }
+                  };
+                  const style = riskColors[zone.risk] || riskColors['Modéré'];
+                  
+                  return (
+                    <div key={index} className={`${style.light} rounded-xl p-6 border ${style.border}`}>
+                      <div className="flex items-start justify-between mb-3">
+                        <h3 className="font-bold text-[#1A1A2E] text-lg">{zone.name}</h3>
+                        <span className={`${style.bg} text-white text-xs font-bold px-3 py-1 rounded-full`}>
+                          {zone.risk}
+                        </span>
+                      </div>
+                      <p className="text-gray-600 text-sm">{zone.reason}</p>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* Contexte local */}
+              {citySEOData.local_context && (
+                <div className="mt-10 bg-white rounded-2xl p-8 border border-gray-200">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 bg-[#0066B3]/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <TrendingUp className="w-6 h-6 text-[#0066B3]" />
+                    </div>
+                    <div>
+                      <h3 className="font-bold text-[#1A1A2E] mb-2">Situation à {city_name}</h3>
+                      <p className="text-gray-600">{citySEOData.local_context}</p>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ============================================ */}
+      {/* SECTION SEO ENRICHIE - FAQ LOCALE */}
+      {/* ============================================ */}
+      {citySEOData && citySEOData.local_faq && citySEOData.local_faq.length > 0 && (
+        <section className="py-16 md:py-20 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto">
+              <div className="text-center mb-12">
+                <div className="inline-flex items-center gap-2 bg-[#0066B3]/10 text-[#0066B3] px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                  <HelpCircle className="w-4 h-4" />
+                  Questions fréquentes
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-4">
+                  FAQ punaises de lit à {city_name}
+                </h2>
+              </div>
+
+              <Accordion type="single" collapsible className="space-y-4">
+                {citySEOData.local_faq.map((faq, index) => (
+                  <AccordionItem 
+                    key={index} 
+                    value={`local-faq-${index}`} 
+                    className="bg-gray-50 rounded-xl border-none"
+                  >
+                    <AccordionTrigger className="px-6 py-4 hover:no-underline text-left font-semibold text-[#1A1A2E]">
+                      {faq.question}
+                    </AccordionTrigger>
+                    <AccordionContent className="px-6 pb-4 text-gray-600">
+                      {faq.answer}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+
+              {/* Lien vers FAQ complète */}
+              <div className="text-center mt-8">
+                <Link to="/faq">
+                  <Button variant="outline" className="border-[#0066B3] text-[#0066B3] hover:bg-[#0066B3] hover:text-white">
+                    Voir toutes les questions
+                    <ArrowRight className="w-4 h-4 ml-2" />
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* SECTION CTA FINALE - RAPPEL */}
+      <section className="py-12 md:py-16 bg-[#1A1A2E]">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-10 items-center max-w-5xl mx-auto">
+            <div className="text-white">
+              <h2 className="text-2xl md:text-3xl font-bold mb-4">
+                Besoin d'une intervention à {city_name} ?
+              </h2>
+              <p className="text-gray-400 mb-6">
+                Nos techniciens certifiés interviennent en {citySEOData?.local_stats?.response_time || intervention_speed} à {city_name}. 
+                Diagnostic gratuit, devis immédiat.
+              </p>
+              <a
+                href={`tel:${contentData.site_config.phone_raw}`}
+                className="inline-flex items-center gap-2 bg-[#E31E24] hover:bg-[#B91C20] text-white px-6 py-3 rounded-xl font-bold transition-colors"
+              >
+                <Phone className="w-5 h-5" />
+                {contentData.site_config.phone}
+              </a>
+            </div>
+            <div>
+              <CallbackForm variant="compact" />
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 };
