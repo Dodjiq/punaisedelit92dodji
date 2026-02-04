@@ -477,6 +477,49 @@ const HomePage = () => {
       {/* ===== VIDEO TESTIMONIAL ===== */}
       <VideoTestimonial />
 
+      {/* ===== CALLBACK CTA SECTION ===== */}
+      <section className="py-16 md:py-20 bg-gradient-to-br from-gray-50 to-white">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-10 items-center max-w-6xl mx-auto">
+            {/* Left - Content */}
+            <AnimateOnScroll animation="slide-in-left">
+              <div>
+                <span className="text-[#E31E24] font-semibold text-sm uppercase tracking-wider">Besoin d&apos;aide ?</span>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                  On vous rappelle en 5 minutes
+                </h2>
+                <p className="text-gray-600 mb-6">
+                  Vous avez des doutes sur la présence de punaises ? Un de nos experts vous contacte 
+                  immédiatement pour évaluer votre situation et vous conseiller gratuitement.
+                </p>
+                
+                {/* Benefits */}
+                <div className="space-y-3 mb-6">
+                  {[
+                    'Diagnostic téléphonique gratuit',
+                    'Conseils personnalisés sans engagement',
+                    'Disponible 24h/24, 7j/7'
+                  ].map((item, i) => (
+                    <div key={i} className="flex items-center gap-3">
+                      <CheckCircle className="w-5 h-5 text-[#10B981] flex-shrink-0" />
+                      <span className="text-gray-700">{item}</span>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Availability */}
+                <AvailabilityBadge variant="default" />
+              </div>
+            </AnimateOnScroll>
+
+            {/* Right - Form */}
+            <AnimateOnScroll animation="slide-in-right">
+              <CallbackForm variant="default" />
+            </AnimateOnScroll>
+          </div>
+        </div>
+      </section>
+
       {/* ===== FAQ ===== */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
