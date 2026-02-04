@@ -20,7 +20,7 @@ const TEAM_DATA = {
   founder: {
     name: "François Pulicari",
     role: "Fondateur & Directeur Technique",
-    photo: "https://customer-assets.emergentagent.com/job_a7b11fa4-4eb8-4a14-93c3-ec65e6bb34ba/artifacts/hu967r5p_Put_the_bear_202602041521.jpeg",
+    photo: "https://customer-assets.emergentagent.com/job_punaise92-web/artifacts/otx7l588_hf_20260204_163701_98c45474-f136-4ff1-9eda-1dfc8f11a4c4.png",
     bio: "Fort de 12 années d'expérience dans la lutte antiparasitaire, François a fondé Expert Punaise 92 avec une vision claire : offrir une solution définitive et écologique aux problèmes de punaises de lit. Passionné par les nouvelles technologies, il a été parmi les premiers en France à adopter le traitement thermique professionnel.",
     experience: "12 ans d'expérience",
     certifications: ["Certibiocide", "Certiphyto", "Formation HugeTri400"],
