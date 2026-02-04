@@ -74,7 +74,7 @@ const HomePage = () => {
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-12">
               <a 
                 href={`tel:${CONTACT.phoneRaw}`}
-                className="flex items-center justify-center gap-3 bg-[#E31E24] hover:bg-[#B91C20] text-white px-8 py-4 rounded-full font-bold text-lg transition-all pulse-glow shadow-lg shadow-[#E31E24]/30 whitespace-nowrap"
+                className="flex items-center justify-center gap-3 bg-[#E31E24] hover:bg-[#B91C20] text-white px-8 py-4 rounded-full font-bold text-lg transition-all pulse-glow shadow-lg shadow-[#E31E24]/30 whitespace-nowrap btn-hover-lift"
               >
                 <Phone className="w-6 h-6 flex-shrink-0" />
                 <span>Appeler : {CONTACT.phone}</span>
