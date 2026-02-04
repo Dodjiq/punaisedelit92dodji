@@ -563,6 +563,7 @@ async def get_sitemap():
             {"loc": "/certifications", "priority": "0.7", "changefreq": "monthly"},
             {"loc": "/devis", "priority": "0.9", "changefreq": "weekly"},
             {"loc": "/villes", "priority": "0.8", "changefreq": "weekly"},
+            {"loc": "/etat-des-lieux-92", "priority": "0.9", "changefreq": "monthly"},
         ]
         
         for page in static_pages:
