@@ -278,7 +278,7 @@
     {
       "intervention_slug": "résidence-pablo-picasso",
       "city_slug": "nanterre",
-      "titre": "Résidence Pablo Picasso",
+      "titre": "Traitement Punaises Résidence Pablo Picasso Nanterre",
       "quartier": "Pablo Picasso",
       "city_name": "Nanterre",
       "zip_code": "92000",
@@ -290,20 +290,59 @@
       "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
       "duree_intervention": "6 heures",
       "resultat": "Éradication totale confirmée - 0 trace post-intervention",
+      "prix_indicatif": "1 180€ TTC (pris en charge par le bailleur)",
+      
+      "contexte": "Mme Fatima B. vit avec ses 3 enfants dans un T4 de 85m² au sein de la résidence Pablo Picasso, un grand ensemble HLM de Nanterre. L'infestation durait depuis plus de 8 mois. La locataire avait déjà fait appel à deux entreprises de désinsectisation mandatées par le bailleur social, sans succès. Les traitements chimiques successifs n'avaient fait que disperser les punaises dans tout l'appartement. La situation était devenue critique : les enfants ne dormaient plus, présentaient des réactions allergiques sévères aux piqûres, et la famille envisageait de quitter le logement.",
+      
+      "diagnostic": "Notre diagnostic a révélé une infestation massive, la plus importante que nous ayons traitée dans le 92. Présence confirmée dans les 4 chambres, le salon, et même la cuisine. Les punaises avaient colonisé les matelas, les sommiers, les canapés, les rideaux, les plinthes, les prises électriques et les cadres des portes. Nous avons estimé la population à plusieurs milliers d'individus. L'infestation initiale datait probablement de plus d'un an, les traitements chimiques n'ayant fait que masquer temporairement le problème sans l'éradiquer.",
+      
+      "deroulement_intervention": "Compte tenu de la gravité, nous avons déployé 3 unités HugeTri400 pour traiter simultanément toutes les pièces. L'intervention a débuté à 8h00 après l'évacuation de la famille chez une voisine. La température a été maintenue à 68°C pendant 5 heures dans les chambres (zones les plus infestées) et 62°C dans les autres pièces. Nous avons porté une attention particulière aux recoins difficiles d'accès : dessous de baignoire, arrière des placards encastrés, coffrages de volets roulants. À 14h30, le traitement était terminé. Nous avons fourni à la famille des housses anti-punaises neuves pour tous les matelas.",
+      
+      "resultat_detail": "Premier contrôle à J+7 : aucune trace de punaises vivantes, seulement des cadavres desséchés aspirés lors du nettoyage. Deuxième contrôle à J+30 : situation stable, aucune nouvelle piqûre signalée. Les enfants dorment à nouveau normalement, les réactions allergiques ont disparu. Le bailleur social a pris en charge l'intégralité du traitement conformément à la loi ELAN. Mme B. a depuis recommandé nos services à trois voisins confrontés au même problème.",
+      
+      "conseils_post_traitement": [
+        "Utiliser les housses anti-punaises fournies sur tous les matelas",
+        "Signaler immédiatement toute nouvelle piqûre pour contrôle gratuit",
+        "Sensibiliser les voisins : une infestation non traitée peut se propager",
+        "Inspecter régulièrement les coutures des matelas et les plinthes"
+      ],
+      
+      "faq_locale": [
+        {
+          "question": "Le bailleur HLM doit-il payer le traitement punaises ?",
+          "answer": "Oui, selon la loi ELAN (2018), le bailleur doit fournir un logement exempt de nuisibles. Dans le cas de Mme B., après deux échecs de traitements chimiques, le bailleur a accepté de financer notre traitement thermique. Si votre bailleur refuse, l'ADIL 92 (gratuit) peut vous accompagner dans vos démarches."
+        },
+        {
+          "question": "Pourquoi les traitements chimiques avaient-ils échoué ?",
+          "answer": "Les punaises de lit ont développé des résistances aux insecticides classiques. De plus, le traitement chimique ne tue pas les œufs : il faut donc 3 à 5 passages espacés de 15 jours. Si un seul passage est raté, l'infestation repart. Le traitement thermique, lui, tue 100% des punaises ET des œufs en un seul passage."
+        },
+        {
+          "question": "Combien coûte un traitement pour un T4 à Nanterre ?",
+          "answer": "Pour un T4 de 85m² avec infestation critique, le tarif est de 1 180€ TTC. Ce prix inclut le déploiement de 3 unités HugeTri400, les housses anti-punaises neuves, le certificat d'intervention et la garantie 188 jours. En logement social, ce coût est généralement pris en charge par le bailleur."
+        }
+      ],
+      
       "temoignage": {
-        "texte": "Après 3 échecs avec des traitements chimiques, j'étais désespérée. L'équipe Expert Punaise 92 est intervenue rapidement. En une journée, plus aucune punaise. Je n'y croyais plus, merci infiniment !",
+        "texte": "Après 3 échecs avec des traitements chimiques, j'étais désespérée. Mes enfants ne dormaient plus, ils avaient des boutons partout. L'équipe Expert Punaise 92 est intervenue rapidement. En une journée, plus aucune punaise. Je n'y croyais plus. Aujourd'hui, 2 mois après, toujours rien. Merci infiniment, vous avez sauvé ma famille !",
         "auteur": "Mme Fatima B.",
-        "note": 5
+        "qualite": "Mère de famille, Résidence Pablo Picasso",
+        "note": 5,
+        "date": "Janvier 2026"
       },
+      
       "imageUrl": "https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/0w4t8i28_hf_20260203_173150_8ac9600b-d72e-4ed2-a466-f4fa9e031c0e.png",
       "galleryUrls": [],
       "tags": [
         "logement social",
         "infestation critique",
-        "succès après échec chimique"
+        "succès après échec chimique",
+        "Nanterre",
+        "HLM",
+        "loi ELAN",
+        "T4"
       ],
-      "seo_title": "Intervention Punaises Résidence Pablo Picasso Nanterre | Cas Client",
-      "seo_description": "Éradication réussie d'une infestation critique de punaises de lit à la Résidence Pablo Picasso à Nanterre."
+      "seo_title": "Traitement Punaises Résidence Pablo Picasso Nanterre | Cas Critique Résolu",
+      "seo_description": "Éradication réussie d'une infestation critique de punaises à Nanterre après 3 échecs chimiques. Témoignage famille, prise en charge bailleur HLM."
     },
     {
       "intervention_slug": "immeuble-haussmannien-levallois",
