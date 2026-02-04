@@ -202,6 +202,7 @@ const CityTemplate = () => {
   // Variables injectables
   const {
     city_name,
+    city_slug,
     zip_code,
     pop_count,
     pop_density,
