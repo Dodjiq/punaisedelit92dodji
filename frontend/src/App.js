@@ -63,6 +63,8 @@ function App() {
             <Route path="/garantie" element={<Layout><GarantiePage /></Layout>} />
             <Route path="/certifications" element={<Layout><CertificationsPage /></Layout>} />
             <Route path="/devis" element={<Layout><DevisPage /></Layout>} />
+            <Route path="/equipe" element={<Layout><EquipePage /></Layout>} />
+            <Route path="/a-propos" element={<Layout><AProposPage /></Layout>} />
             
             {/* Cities Hub */}
             <Route path="/villes" element={<Layout><VillesPage /></Layout>} />
