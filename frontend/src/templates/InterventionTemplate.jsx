@@ -65,6 +65,23 @@ const InterventionTemplate = () => {
 
   return (
     <main className="bg-slate-900 min-h-screen">
+      <SEO 
+        title={`${titre} - Intervention Punaises ${city_name}`}
+        description={`Intervention réussie : ${type_logement} à ${city_name}. ${resultat}. Traitement ${technique_utilisee}. Témoignage client inclus.`}
+        canonical={`/intervention/${slug}`}
+        cityName={city_name}
+        review={{
+          rating: temoignage.note,
+          author: temoignage.auteur,
+          text: temoignage.texte
+        }}
+        breadcrumbs={[
+          { name: "Accueil", url: "/" },
+          { name: `Interventions ${city_name}`, url: `/interventions-punaises/${city_slug}` },
+          { name: titre }
+        ]}
+      />
+      
       {/* Hero Section */}
       <section className="relative py-12 md:py-20 overflow-hidden">
         {/* Background */}
