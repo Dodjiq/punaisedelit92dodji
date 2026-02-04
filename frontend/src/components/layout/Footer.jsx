@@ -82,6 +82,7 @@ export const Footer = () => {
                 {[
                   { label: 'Nos Tarifs', path: '/tarifs' },
                   { label: 'Notre Garantie', path: '/garantie' },
+                  { label: 'État des lieux 92', path: '/etat-des-lieux-92' },
                   { label: 'FAQ', path: '/faq' },
                   { label: 'Glossaire', path: '/glossaire' },
                   { label: 'Certifications', path: '/certifications' }
