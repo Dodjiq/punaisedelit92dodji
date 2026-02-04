@@ -33,7 +33,7 @@ const TEAM_DATA = {
     {
       name: "Jérôme",
       role: "Technicien Senior",
-      photo: null, // Photo à fournir
+      photo: "https://customer-assets.emergentagent.com/job_a7b11fa4-4eb8-4a14-93c3-ec65e6bb34ba/artifacts/olguq2xe_This_man_is_202602041637.jpeg",
       experience: "8 ans",
       certifications: ["Certibiocide", "HugeTri400"],
       specialties: ["Interventions résidentielles", "Diagnostics"],
@@ -41,7 +41,7 @@ const TEAM_DATA = {
     {
       name: "Cynthia",
       role: "Technicienne",
-      photo: null, // Photo à fournir
+      photo: "https://customer-assets.emergentagent.com/job_a7b11fa4-4eb8-4a14-93c3-ec65e6bb34ba/artifacts/9rhmofvw_Closeup_shot_she_202602041630.jpeg",
       experience: "5 ans",
       certifications: ["Certibiocide", "HugeTri400"],
       specialties: ["Interventions professionnelles", "Hôtellerie"],
@@ -49,7 +49,7 @@ const TEAM_DATA = {
     {
       name: "Patrick",
       role: "Technicien",
-      photo: null, // Photo à fournir
+      photo: "https://customer-assets.emergentagent.com/job_a7b11fa4-4eb8-4a14-93c3-ec65e6bb34ba/artifacts/pza3isj5_Please_make_me_202602041647.jpeg",
       experience: "6 ans",
       certifications: ["Certibiocide"],
       specialties: ["Copropriétés", "Logements sociaux"],
