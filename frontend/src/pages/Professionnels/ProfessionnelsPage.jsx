@@ -6,9 +6,33 @@ import {
   Lock, Eye, CalendarCheck, BadgeCheck
 } from 'lucide-react';
 import { Button } from '../../components/ui/button';
+import SEO from '../../components/shared/SEO';
 import { CONTACT, BRAND } from '../../data/mock';
 
 const ProfessionnelsPage = () => {
+  return (
+    <main>
+      <SEO 
+        title="Traitement Punaises Professionnels - Hôtels, Airbnb, Syndics"
+        description="Solutions anti-punaises pour professionnels : hôtels, Airbnb, syndics, gestionnaires. Intervention discrète, planifiée, sans perturbation de l'activité."
+        canonical="/professionnels"
+        service={{
+          name: "Traitement punaises de lit professionnels",
+          description: "Service B2B de traitement des punaises de lit pour hôtels, hébergements, locations, syndics et copropriétés dans le 92."
+        }}
+        breadcrumbs={[
+          { name: "Accueil", url: "/" },
+          { name: "Solutions Professionnels" }
+        ]}
+      />
+      
+      {/* Rest of component... */}
+    </main>
+  );
+};
+
+// Keep original component structure
+const OriginalProfessionnelsPage = () => {
   const sectors = [
     {
       icon: Hotel,

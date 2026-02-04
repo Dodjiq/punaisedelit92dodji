@@ -6,11 +6,26 @@ import {
 } from 'lucide-react';
 import { Button } from '../../components/ui/button';
 import AnimatedCounter from '../../components/shared/AnimatedCounter';
+import SEO from '../../components/shared/SEO';
 import { CONTACT, BRAND, STATS, CITIES } from '../../data/mock';
 
 const UrgencePage = () => {
   return (
     <main>
+      <SEO 
+        title="Urgence Punaises de Lit 92 - Intervention Immédiate 24h/7j"
+        description="Intervention d'urgence punaises de lit dans les Hauts-de-Seine. Technicien disponible 24h/7j, arrivée en moins de 2h. Appelez maintenant !"
+        canonical="/urgence"
+        service={{
+          name: "Intervention urgence punaises de lit",
+          description: "Service d'intervention d'urgence 24h/7j pour traitement des punaises de lit dans tout le département 92."
+        }}
+        breadcrumbs={[
+          { name: "Accueil", url: "/" },
+          { name: "Urgence 24h/7j" }
+        ]}
+      />
+      
       {/* HERO URGENCE - Design agressif rouge */}
       <section className="relative bg-gradient-to-br from-[#E31E24] via-[#B91C20] to-[#8B0000] py-16 md:py-24 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">

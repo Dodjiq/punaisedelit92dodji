@@ -7,11 +7,26 @@ import {
 } from 'lucide-react';
 import { Button } from '../../components/ui/button';
 import ComparisonTable from '../../components/shared/ComparisonTable';
+import SEO from '../../components/shared/SEO';
 import { CONTACT, BRAND } from '../../data/mock';
 
 const TechnologiePage = () => {
   return (
     <main>
+      <SEO 
+        title="Traitement Thermique HugeTri400 - Technologie Anti-Punaises"
+        description="Découvrez le HugeTri400, technologie de traitement thermique brevetée. Élimination 100% des punaises de lit sans produits chimiques. Garanti 188 jours."
+        canonical="/technologie"
+        service={{
+          name: "Traitement thermique HugeTri400",
+          description: "Technologie brevetée de traitement thermique pour l'élimination totale des punaises de lit. Procédé Multi AIR-AIR° à 58-88°C."
+        }}
+        breadcrumbs={[
+          { name: "Accueil", url: "/" },
+          { name: "Technologie HugeTri400" }
+        ]}
+      />
+      
       {/* Hero */}
       <section className="relative bg-gradient-to-br from-orange-50 via-white to-red-50 py-16 md:py-24 overflow-hidden">
         <div className="container mx-auto px-4">
