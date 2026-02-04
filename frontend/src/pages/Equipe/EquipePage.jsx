@@ -11,46 +11,46 @@ import { CONTACT, BRAND } from '../../data/mock';
 
 // ============================================
 // PAGE NOTRE ÉQUIPE - Template E-E-A-T
-// À remplir par l'équipe contenu
+// Données réelles de l'équipe
 // ============================================
 
-// DONNÉES ÉQUIPE - À REMPLACER PAR LES VRAIES DONNÉES
+// DONNÉES ÉQUIPE
 const TEAM_DATA = {
   // Fondateur / Dirigeant
   founder: {
-    name: "[Nom du Fondateur]",
+    name: "François Pulicari",
     role: "Fondateur & Directeur Technique",
-    photo: "https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/c39taedb_I_want_you_202602031112.jpeg",
-    bio: "Fort de [X] années d'expérience dans la lutte antiparasitaire, [Prénom] a fondé Expert Punaise 92 avec une vision claire : offrir une solution définitive et écologique aux problèmes de punaises de lit.",
-    experience: "[X] ans d'expérience",
+    photo: "https://customer-assets.emergentagent.com/job_a7b11fa4-4eb8-4a14-93c3-ec65e6bb34ba/artifacts/hu967r5p_Put_the_bear_202602041521.jpeg",
+    bio: "Fort de 12 années d'expérience dans la lutte antiparasitaire, François a fondé Expert Punaise 92 avec une vision claire : offrir une solution définitive et écologique aux problèmes de punaises de lit. Passionné par les nouvelles technologies, il a été parmi les premiers en France à adopter le traitement thermique professionnel.",
+    experience: "12 ans d'expérience",
     certifications: ["Certibiocide", "Certiphyto", "Formation HugeTri400"],
     specialties: ["Traitement thermique", "Gestion de crise", "Formation équipe"],
     linkedin: "", // URL LinkedIn (optionnel)
   },
   
-  // Membres de l'équipe - À COMPLÉTER
+  // Membres de l'équipe
   members: [
     {
-      name: "[Nom Technicien 1]",
+      name: "Jérôme",
       role: "Technicien Senior",
-      photo: "https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/voxiooab_This_person_is_202602031130.jpeg",
-      experience: "[X] ans",
+      photo: null, // Photo à fournir
+      experience: "8 ans",
       certifications: ["Certibiocide", "HugeTri400"],
       specialties: ["Interventions résidentielles", "Diagnostics"],
     },
     {
-      name: "[Nom Technicien 2]",
-      role: "Technicien",
-      photo: null, // Placeholder si pas de photo
-      experience: "[X] ans",
-      certifications: ["Certibiocide"],
+      name: "Cynthia",
+      role: "Technicienne",
+      photo: null, // Photo à fournir
+      experience: "5 ans",
+      certifications: ["Certibiocide", "HugeTri400"],
       specialties: ["Interventions professionnelles", "Hôtellerie"],
     },
     {
-      name: "[Nom Technicien 3]",
+      name: "Patrick",
       role: "Technicien",
-      photo: null,
-      experience: "[X] ans",
+      photo: null, // Photo à fournir
+      experience: "6 ans",
       certifications: ["Certibiocide"],
       specialties: ["Copropriétés", "Logements sociaux"],
     },
@@ -58,9 +58,9 @@ const TEAM_DATA = {
   
   // Statistiques équipe
   stats: {
-    totalExperience: "[XX]", // Total années d'expérience cumulées
+    totalExperience: "12", // Années d'expérience du fondateur
     interventions: "2847",
-    certifications: "[X]",
+    certifications: "3",
     satisfaction: "100%",
   }
 };
