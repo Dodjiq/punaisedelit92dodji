@@ -261,10 +261,11 @@ const HomePage = () => {
                 <Link to="/devis">
                   <Button className="bg-[#E31E24] hover:bg-[#B91C20] text-white h-12 px-6 btn-hover-lift">
                     Demander une intervention
-                  <ArrowRight className="w-5 h-5 ml-2" />
-                </Button>
-              </Link>
-            </div>
+                    <ArrowRight className="w-5 h-5 ml-2" />
+                  </Button>
+                </Link>
+              </div>
+            </AnimateOnScroll>
           </div>
         </div>
       </section>

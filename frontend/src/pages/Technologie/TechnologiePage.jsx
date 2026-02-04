@@ -191,7 +191,7 @@ const TechnologiePage = () => {
               { icon: Leaf, title: 'Zéro produit chimique', desc: 'Aucun risque pour votre santé, vos enfants, vos animaux' },
               { icon: Zap, title: '1 seul passage', desc: 'Résultat définitif en une journée, retour immédiat dans votre logement' },
               { icon: Shield, title: 'Pas de résistance', desc: 'Contrairement aux insecticides, les punaises ne peuvent pas résister à la chaleur' },
-              { icon: Clock, title: 'Pas de préparation', desc: 'Pas besoin de laver tout votre linge ou de jeter vos meubles' },
+              { icon: Clock, title: 'Pas de préparation', desc: "Pas besoin de laver tout votre linge ou de jeter vos meubles" },
               { icon: Award, title: 'Garantie 188 jours', desc: 'Contrat de résultat unique en Europe avec retraitement gratuit' }
             ].map((item, i) => (
               <AnimateOnScroll key={i} animation="scale-up" delay={(i % 3) + 1}>
