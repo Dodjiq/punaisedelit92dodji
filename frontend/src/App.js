@@ -18,6 +18,8 @@ import GarantiePage from "./pages/Garantie/GarantiePage";
 import CertificationsPage from "./pages/Certifications/CertificationsPage";
 import DevisPage from "./pages/Devis/DevisPage";
 import VillesPage from "./pages/Villes/VillesPage";
+import EquipePage from "./pages/Equipe/EquipePage";
+import AProposPage from "./pages/APropos/AProposPage";
 
 // Templates dynamiques
 import CityTemplate from "./templates/CityTemplate";
