@@ -73,9 +73,17 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
   - FAQ article avec accordion
   - Support Schema.org pour articles
   - 6+ sections de contenu détaillé
-- **Données enrichies** :
-  - Intervention "Studio Étudiant Boulogne" : ~500 mots de contenu
-  - Guide "Prix Nanterre 2026" : ~1200 mots de contenu
+- **Toutes les données enrichies** :
+  - 5 interventions complètes (~500 mots chacune) :
+    - Studio Étudiant Boulogne-Billancourt (988€)
+    - Bureaux Tour La Défense Courbevoie (4 850€)
+    - Résidence Pablo Picasso Nanterre (1 180€)
+    - Immeuble Haussmannien Levallois-Perret (8 900€)
+    - Hôtel 3 Étoiles Nanterre (7 200€)
+  - 3 articles guides complets (~1000-1200 mots chacun) :
+    - Prix Traitement Punaises Nanterre 2026 (6 sections + FAQ + grille)
+    - Signes Infestation Punaises Levallois (6 sections + FAQ)
+    - Loi ELAN Obligations Bailleurs 92 (6 sections + FAQ)
 
 ## Structure des Données JSON
 
