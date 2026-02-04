@@ -16,11 +16,29 @@ import AnimatedCounter from '../../components/shared/AnimatedCounter';
 import ComparisonTable from '../../components/shared/ComparisonTable';
 import StarRating from '../../components/shared/StarRating';
 import CityCard from '../../components/shared/CityCard';
+import SEO from '../../components/shared/SEO';
 import { CONTACT, BRAND, STATS, CITIES, SERVICES, FAQ, TESTIMONIALS } from '../../data/mock';
 
 const HomePage = () => {
+  // FAQs pour Schema.org
+  const homeFaqs = FAQ.map(f => ({ question: f.question, answer: f.answer }));
+  
   return (
     <main className="overflow-hidden">
+      <SEO 
+        title="Traitement Punaises de Lit Hauts-de-Seine (92) - Intervention 2h"
+        description="Expert en élimination des punaises de lit dans le 92. Traitement thermique HugeTri400 garanti 188 jours. Intervention en moins de 2h. Devis gratuit."
+        canonical="/"
+        faqs={homeFaqs}
+        service={{
+          name: "Traitement thermique punaises de lit",
+          description: "Élimination 100% des punaises de lit par traitement thermique professionnel HugeTri400. Sans produits chimiques, garanti 188 jours."
+        }}
+        breadcrumbs={[
+          { name: "Accueil" }
+        ]}
+      />
+      
       {/* ===== HERO SECTION ===== */}
       <section className="relative bg-gradient-to-b from-gray-50 via-white to-gray-50 py-12 md:py-20">
         {/* Decorative elements */}
