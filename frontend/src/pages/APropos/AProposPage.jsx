@@ -17,17 +17,40 @@ import { CONTACT, BRAND, STATS } from '../../data/mock';
 // DONNÉES ENTREPRISE
 const COMPANY_DATA = {
   // Histoire
-  founded: "2013",
-  story: `Expert Punaise 92 a été fondé en 2013 par François Pulicari, fort de son expérience dans la lutte antiparasitaire. 
-  Face à l'explosion des infestations de punaises de lit en Île-de-France et aux limites des traitements chimiques traditionnels, 
-  François a été parmi les premiers en France à adopter le traitement thermique professionnel. 
-  Aujourd'hui, avec plus de 12 ans d'expérience et une équipe de techniciens certifiés, nous sommes la référence dans les Hauts-de-Seine.`,
+  story: `François Pulicari, fort de 12 années d'expérience dans la lutte antiparasitaire, est également le fondateur du réseau Le Congélo Thermique, leader français du traitement thermique des punaises de lit. 
+  Face à l'explosion des infestations en Île-de-France et aux limites des traitements chimiques traditionnels, 
+  François a été parmi les premiers en France à adopter le traitement thermique professionnel avec la technologie HugeTri400.
+  Aujourd'hui, avec une équipe de techniciens certifiés, Expert Punaise 92 est la référence dans les Hauts-de-Seine.`,
   
   // Mission
   mission: "Offrir une solution définitive, écologique et garantie aux problèmes de punaises de lit dans les Hauts-de-Seine.",
   
   // Vision
   vision: "Devenir la référence du traitement thermique anti-punaises dans toute l'Île-de-France.",
+  
+  // Record de France
+  recordFrance: {
+    title: "Record de France de chauffe thermique",
+    subtitle: "Établissement public pour seniors",
+    description: "89 appartements dont 48 infestés par les punaises de lit, avec risque de fermeture par l'ARS. Nous avons effectué 48 chauffes en seulement 15 jours et tout est rentré dans l'ordre. Un exploit logistique et technique qui démontre notre capacité à gérer les situations les plus critiques.",
+    stats: {
+      appartements: "89",
+      infestes: "48",
+      jours: "15"
+    }
+  },
+  
+  // Expertise variée
+  expertise: [
+    "Chalets entiers",
+    "Hôtels du basic au 5 étoiles",
+    "Airbnb et locations saisonnières",
+    "Cabines de camions (N°1 en Europe)",
+    "Habitations bois (impossibles à traiter par pulvérisation)"
+  ],
+  
+  // Point technique sur le bois
+  boisExpertise: "Toutes les habitations en bois ne peuvent être traitées par pulvérisation : le produit chimique est absorbé par le bois et la molécule n'est pas activée. Seul le traitement thermique HugeTri400 a fait ses preuves sur ce type de structure.",
   
   // Valeurs
   values: [
@@ -55,7 +78,7 @@ const COMPANY_DATA = {
   
   // Chiffres clés
   stats: {
-    founded: "2013",
+    experience: "12 ans",
     interventions: "2847+",
     satisfaction: "100%",
     guarantee: "188 jours",
@@ -63,15 +86,19 @@ const COMPANY_DATA = {
     cities: "36 villes",
   },
   
+  // Certifications
+  certifications: ["Certibiocide"],
+  
   // Réseau
   network: {
     name: "Le Congélo Thermique",
-    description: "Expert Punaise 92 est membre du réseau Le Congélo Thermique, leader français du traitement thermique des punaises de lit.",
+    description: "François Pulicari est le fondateur du réseau Le Congélo Thermique, leader français du traitement thermique des punaises de lit. Expert Punaise 92 bénéficie ainsi de la technologie la plus avancée du marché.",
     benefits: [
       "Technologie HugeTri400 exclusive",
       "Formation continue des équipes",
       "Standards de qualité stricts",
-      "Garantie réseau national"
+      "Garantie réseau national",
+      "N°1 en Europe sur les cabines de camions"
     ]
   },
   
