@@ -227,8 +227,31 @@ const CityTemplate = () => {
   };
   const riskStyle = riskColors[risk_level] || riskColors[3];
 
+  // FAQs pour Schema.org
+  const cityFaqs = cityData.faq ? cityData.faq.map(f => ({ 
+    question: f.question, 
+    answer: f.answer 
+  })) : [];
+
   return (
     <main>
+      <SEO 
+        title={`Traitement Punaises de Lit ${city_name} (${zip_code}) - Intervention Rapide`}
+        description={`Expert en élimination des punaises de lit à ${city_name}. Intervention en ${intervention_speed}, traitement thermique HugeTri400 garanti ${contentData.site_config.guarantee_days} jours. Devis gratuit.`}
+        canonical={`/traitement-punaises-de-lit/${city_slug}`}
+        faqs={cityFaqs}
+        cityName={city_name}
+        service={{
+          name: `Traitement punaises de lit ${city_name}`,
+          description: `Service professionnel d'élimination des punaises de lit à ${city_name} (${zip_code}). Traitement thermique HugeTri400, intervention en ${intervention_speed}.`
+        }}
+        breadcrumbs={[
+          { name: "Accueil", url: "/" },
+          { name: "Villes 92", url: "/villes" },
+          { name: city_name }
+        ]}
+      />
+      
       {/* Breadcrumb */}
       <div className="bg-gray-50 py-3 border-b border-gray-100">
         <div className="container mx-auto px-4">
