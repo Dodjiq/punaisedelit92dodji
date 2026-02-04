@@ -244,14 +244,22 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 - [ ] Photos réelles interventions (remplacer placeholders IA)
 - [ ] Nettoyage backend: supprimer endpoints API orphelins dans server.py
 - [ ] Supprimer fichier obsolète `/app/frontend/src/pages/Villes/VilleDetailPage.jsx`
-- [ ] Enrichir les autres interventions avec le nouveau format (Courbevoie, Nanterre, Levallois)
-- [ ] Enrichir les autres articles avec grille tarifaire et FAQ
 
 ### P3 - Nice to Have
 - [ ] Intégration avis Google Business Profile dans GoogleReviews.jsx
 - [ ] Page mentions légales
 - [ ] Analytics / conversion tracking
 - [ ] Intégration WhatsApp
+
+### ✅ Tâches Complétées (Phase 5)
+- [x] Enrichir intervention "Studio Étudiant Boulogne" (500 mots)
+- [x] Enrichir intervention "Bureaux La Défense" (500 mots)
+- [x] Enrichir intervention "Résidence Pablo Picasso" (500 mots)
+- [x] Enrichir intervention "Immeuble Haussmannien Levallois" (500 mots)
+- [x] Enrichir intervention "Hôtel Nanterre" (500 mots)
+- [x] Enrichir article "Prix Nanterre 2026" (1200 mots + grille + FAQ)
+- [x] Enrichir article "Signes Infestation Levallois" (1000 mots + FAQ)
+- [x] Enrichir article "Loi ELAN Bailleurs 92" (1200 mots + FAQ)
 
 ## Contact
 - **Téléphone**: 07 85 71 62 07
