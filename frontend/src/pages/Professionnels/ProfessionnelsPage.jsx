@@ -10,29 +10,6 @@ import SEO from '../../components/shared/SEO';
 import { CONTACT, BRAND } from '../../data/mock';
 
 const ProfessionnelsPage = () => {
-  return (
-    <main>
-      <SEO 
-        title="Traitement Punaises Professionnels - Hôtels, Airbnb, Syndics"
-        description="Solutions anti-punaises pour professionnels : hôtels, Airbnb, syndics, gestionnaires. Intervention discrète, planifiée, sans perturbation de l'activité."
-        canonical="/professionnels"
-        service={{
-          name: "Traitement punaises de lit professionnels",
-          description: "Service B2B de traitement des punaises de lit pour hôtels, hébergements, locations, syndics et copropriétés dans le 92."
-        }}
-        breadcrumbs={[
-          { name: "Accueil", url: "/" },
-          { name: "Solutions Professionnels" }
-        ]}
-      />
-      
-      {/* Rest of component... */}
-    </main>
-  );
-};
-
-// Keep original component structure
-const OriginalProfessionnelsPage = () => {
   const sectors = [
     {
       icon: Hotel,
@@ -62,6 +39,20 @@ const OriginalProfessionnelsPage = () => {
 
   return (
     <main>
+      <SEO 
+        title="Traitement Punaises Professionnels - Hôtels, Airbnb, Syndics"
+        description="Solutions anti-punaises pour professionnels : hôtels, Airbnb, syndics, gestionnaires. Intervention discrète, planifiée, sans perturbation de l'activité."
+        canonical="/professionnels"
+        service={{
+          name: "Traitement punaises de lit professionnels",
+          description: "Service B2B de traitement des punaises de lit pour hôtels, hébergements, locations, syndics et copropriétés dans le 92."
+        }}
+        breadcrumbs={[
+          { name: "Accueil", url: "/" },
+          { name: "Solutions Professionnels" }
+        ]}
+      />
+      
       {/* Hero B2B */}
       <section className="relative bg-gradient-to-br from-[#1A1A2E] to-[#0f0f1a] py-16 md:py-24 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
@@ -101,7 +92,7 @@ const OriginalProfessionnelsPage = () => {
             </div>
             </div>
 
-            {/* Image professionnelle - poignée de main */}
+            {/* Image professionnelle */}
             <div className="hidden lg:block relative">
               <img 
                 src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/voxiooab_This_person_is_202602031130.jpeg"
@@ -109,7 +100,6 @@ const OriginalProfessionnelsPage = () => {
                 className="w-full h-[450px] object-cover rounded-2xl shadow-2xl border-2 border-white/10"
                 loading="eager"
               />
-              {/* Badge overlay */}
               <div className="absolute -bottom-4 -left-4 bg-[#0066B3] text-white px-5 py-3 rounded-xl shadow-lg">
                 <div className="font-bold">+500 partenaires</div>
                 <div className="text-sm text-white/80">Hôtels, syndics, gestionnaires</div>
