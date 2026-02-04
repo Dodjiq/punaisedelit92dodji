@@ -414,6 +414,9 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* ===== VIDEO TESTIMONIAL ===== */}
+      <VideoTestimonial />
+
       {/* ===== FAQ ===== */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
