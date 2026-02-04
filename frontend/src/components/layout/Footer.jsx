@@ -80,9 +80,10 @@ export const Footer = () => {
               <h4 className="font-bold text-lg mb-4 text-white">Informations</h4>
               <ul className="space-y-2">
                 {[
+                  { label: 'Notre Équipe', path: '/equipe' },
+                  { label: 'À Propos', path: '/a-propos' },
                   { label: 'Notre Garantie', path: '/garantie' },
                   { label: 'Certifications', path: '/certifications' },
-                  { label: 'FAQ', path: '/#faq' },
                   { label: 'Mentions légales', path: '/mentions-legales' }
                 ].map((link) => (
                   <li key={link.label}>
