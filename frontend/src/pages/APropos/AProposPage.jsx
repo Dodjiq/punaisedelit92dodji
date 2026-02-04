@@ -357,7 +357,7 @@ const AProposPage = () => {
               <div>
                 <span className="text-[#E31E24] font-semibold text-sm uppercase tracking-wider">Notre Réseau</span>
                 <h2 className="text-3xl md:text-4xl font-bold text-white mt-2 mb-6">
-                  Membre du réseau {COMPANY_DATA.network.name}
+                  Fondateur du réseau {COMPANY_DATA.network.name}
                 </h2>
                 <p className="text-gray-300 mb-6">
                   {COMPANY_DATA.network.description}
