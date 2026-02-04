@@ -252,7 +252,6 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 - [ ] Connecter webhook n8n pour `/api/quote-request` et `/api/callback-request` (URL à fournir)
 - [ ] Créer fiche Google Business Profile (action utilisateur)
 - [ ] Obtenir premiers avis Google (action utilisateur)
-- [ ] Page "État des lieux punaises 92" (contenu pilier hyper-local)
 
 ### P2 - Améliorations
 - [ ] Photos réelles interventions (remplacer placeholders IA)
@@ -264,6 +263,10 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 - [ ] Page mentions légales
 - [ ] Analytics / conversion tracking
 - [ ] Intégration WhatsApp
+
+### ✅ Tâches Complétées (Phase 6)
+- [x] Page "État des lieux punaises dans le 92"
+- [x] Photo François mise à jour (haute qualité)
 
 ### ✅ Tâches Complétées (Phase 5)
 - [x] Enrichir intervention "Studio Étudiant Boulogne" (500 mots)
