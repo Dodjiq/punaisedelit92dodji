@@ -22,6 +22,9 @@ import QuickQuoteForm from '../components/forms/QuickQuoteForm';
 // Import de la barre de réassurance
 import TrustBar from '../components/shared/TrustBar';
 
+// Import SEO
+import SEO from '../components/shared/SEO';
+
 // ============================================
 // COMPOSANTS DU DESIGN SYSTEM (Verrouillés)
 // ============================================
