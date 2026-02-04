@@ -209,7 +209,7 @@
     {
       "intervention_slug": "bureaux-tour-la-défense",
       "city_slug": "courbevoie",
-      "titre": "Bureaux Tour La Défense",
+      "titre": "Traitement Punaises Bureaux Tour La Défense",
       "quartier": "La Défense",
       "city_name": "Courbevoie",
       "zip_code": "92400",
@@ -221,21 +221,59 @@
       "technique_utilisee": "HugeTri400 Multi AIR-AIR°",
       "duree_intervention": "12 heures (intervention nocturne)",
       "resultat": "Traitement complet sans perturbation de l'activité - Aucune récidive",
+      "prix_indicatif": "4 850€ TTC",
+      
+      "contexte": "Cette société de conseil en management, installée dans une tour emblématique de La Défense, occupait 450m² répartis sur 3 étages. L'alerte a été donnée par plusieurs collaborateurs qui se plaignaient de démangeaisons après leurs journées de travail. Le DRH, soucieux de la confidentialité de la situation vis-à-vis des clients prestigieux reçus quotidiennement, a exigé une intervention absolument discrète. Le problème provenait vraisemblablement d'un canapé de la salle de repos, acheté d'occasion sur un site de revente entre particuliers trois mois auparavant.",
+      
+      "diagnostic": "Notre expert Jérôme s'est rendu sur place déguisé en technicien informatique, avec un badge visiteur classique. Le diagnostic, réalisé pendant la pause déjeuner, a confirmé une infestation modérée mais en expansion rapide. Le foyer principal se situait dans la salle de repos du 2ème étage : le fameux canapé d'occasion était infesté. Des individus avaient déjà migré vers les bureaux adjacents via les prises électriques et les plinthes. L'open space du 3ème étage présentait des traces suspectes dans plusieurs postes de travail.",
+      
+      "deroulement_intervention": "L'intervention a été planifiée sur une nuit complète, un vendredi soir, pour permettre un week-end complet de traitement et d'aération. Notre équipe de 3 techniciens est arrivée à 20h00, après le départ du dernier collaborateur. Nous avons installé 4 unités HugeTri400 pour couvrir les 450m². La température a été progressivement montée à 65°C dans toutes les zones, avec une attention particulière à la salle de repos. Le traitement a duré jusqu'à 6h00 du matin. Nous avons ensuite procédé à l'aération et au nettoyage complet des surfaces avant le retour des équipes le lundi.",
+      
+      "resultat_detail": "Le lundi matin, aucun collaborateur n'a remarqué quoi que ce soit d'anormal. Notre client a fait passer le message d'une 'maintenance technique du week-end'. Contrôle effectué 3 semaines plus tard : zéro trace de punaises. Le canapé infesté a été remplacé par un modèle neuf. Aucune plainte de démangeaisons depuis l'intervention. La garantie 188 jours couvre l'entreprise jusqu'en juillet 2026.",
+      
+      "conseils_post_traitement": [
+        "Inspecter tout mobilier d'occasion avant introduction dans les locaux",
+        "Sensibiliser les équipes d'entretien aux signes d'infestation",
+        "Mettre en place un protocole de signalement confidentiel",
+        "Éviter les canapés en tissu dans les espaces de repos professionnels"
+      ],
+      
+      "faq_locale": [
+        {
+          "question": "Combien coûte un traitement punaises pour des bureaux à La Défense ?",
+          "answer": "Pour des bureaux professionnels de 400-500m², comptez entre 4 500€ et 5 500€ TTC. Ce tarif inclut l'intervention nocturne (surcoût de discrétion), le traitement complet sur plusieurs étages, le certificat d'intervention (souvent exigé par les bailleurs de tours) et la garantie 188 jours."
+        },
+        {
+          "question": "L'intervention peut-elle se faire sans que les employés le sachent ?",
+          "answer": "Absolument. Nous sommes spécialisés dans les interventions discrètes pour les entreprises. Nos techniciens arrivent en civil, notre matériel est transporté dans des caisses neutres, et nous intervenons exclusivement en dehors des heures de bureau (nuit ou week-end). Aucun logo visible, aucune trace de notre passage."
+        },
+        {
+          "question": "Faut-il vider les bureaux avant le traitement ?",
+          "answer": "Non. Le traitement thermique n'endommage pas le matériel informatique ni les documents. Nous recommandons simplement de ranger les objets personnels sensibles (plantes, chocolats, médicaments). Les ordinateurs et écrans supportent parfaitement les températures de traitement."
+        }
+      ],
+      
       "temoignage": {
-        "texte": "Nous avions des punaises dans notre open space, situation catastrophique pour notre image. L'intervention nocturne nous a permis de continuer notre activité normalement. Discrétion et efficacité remarquables.",
-        "auteur": "M. Jean-Pierre L. - Directeur Administratif",
-        "note": 5
+        "texte": "Nous avions des punaises dans notre open space, situation catastrophique pour notre image. L'intervention nocturne nous a permis de continuer notre activité normalement. Discrétion et efficacité remarquables. Personne dans l'entreprise n'a su ce qui s'était passé, à part la direction.",
+        "auteur": "M. Jean-Pierre L.",
+        "qualite": "Directeur Administratif, Cabinet de conseil La Défense",
+        "note": 5,
+        "date": "Janvier 2026"
       },
+      
       "imageUrl": "https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/h3g6uajh_hf_20260203_173054_a9654c9e-c629-44c6-8753-f2a7e9bf4260.png",
       "galleryUrls": [],
       "tags": [
         "bureaux",
         "La Défense",
         "intervention nocturne",
-        "discrétion professionnelle"
+        "discrétion professionnelle",
+        "Courbevoie",
+        "B2B",
+        "4850€"
       ],
-      "seo_title": "Traitement Punaises Bureaux La Défense Courbevoie | Intervention Pro",
-      "seo_description": "Intervention discrète de nuit dans des bureaux à La Défense. Zéro perturbation activité."
+      "seo_title": "Traitement Punaises Bureaux La Défense Courbevoie | 4850€ Intervention Discrète",
+      "seo_description": "Intervention discrète de nuit dans des bureaux à La Défense (92400). 450m² traités sans perturbation. Témoignage directeur. Garantie 188 jours."
     },
     {
       "intervention_slug": "résidence-pablo-picasso",
