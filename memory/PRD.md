@@ -201,6 +201,33 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 
 ## CHANGELOG
 
+### 04/02/2026 - Pages Villes Enrichies SEO/GEO Local
+
+#### ✅ Contenu local optimisé pour chaque ville
+8 villes enrichies avec données locales spécifiques :
+
+**Fichier créé : `/data/city-seo-data.js`**
+Données locales pour : Boulogne-Billancourt, Nanterre, Courbevoie, Levallois-Perret, Asnières, Colombes, Rueil-Malmaison, Issy-les-Moulineaux
+
+**Pour chaque ville :**
+- Stats locales : population, densité, taux infestation, nb interventions
+- Tarifs locaux : prix studio, T2, T3 adaptés à la ville
+- Quartiers à risque avec niveau (Critique/Élevé/Modéré/Faible)
+- FAQ locale spécifique (4 questions par ville)
+- Contexte local SEO
+
+**Sections ajoutées au CityTemplate :**
+1. **Tarifs locaux** - Grille 3 colonnes avec "Le plus demandé"
+2. **Stats locales** - Interventions, satisfaction, délai, taux infestation
+3. **Quartiers à risque** - Cartes colorées selon niveau
+4. **FAQ locale** - Questions spécifiques à la ville
+5. **CTA Rappel** - Formulaire callback en fin de page
+
+**Impact SEO/LLM :**
+- Questions hyper-ciblées : "Combien coûte un traitement à [ville] ?"
+- Schema.org LocalBusiness enrichi par ville
+- Contenu unique par page = meilleur indexation
+
 ### 04/02/2026 - SEO/GEO LLM-Friendly - Contenu optimisé
 
 #### ✅ Nouvelles pages créées pour le SEO/GEO
