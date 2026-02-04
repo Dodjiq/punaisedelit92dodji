@@ -272,15 +272,17 @@ const HomePage = () => {
       {/* ===== SERVICES SECTION ===== */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <span className="text-[#0066B3] font-semibold text-sm uppercase tracking-wider">Nos services</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
-              Une solution pour chaque situation
-            </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              Du particulier au professionnel, nous adaptons notre intervention à vos besoins spécifiques.
-            </p>
-          </div>
+          <AnimateOnScroll animation="fade-in">
+            <div className="text-center mb-12">
+              <span className="text-[#0066B3] font-semibold text-sm uppercase tracking-wider">Nos services</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                Une solution pour chaque situation
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Du particulier au professionnel, nous adaptons notre intervention à vos besoins spécifiques.
+              </p>
+            </div>
+          </AnimateOnScroll>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {SERVICES.map((service, index) => {
@@ -292,20 +294,21 @@ const HomePage = () => {
               }[service.icon] || Zap;
 
               return (
-                <div 
-                  key={service.id}
-                  className="group p-6 bg-white rounded-2xl border border-gray-100 hover:border-[#E31E24]/30 hover:shadow-xl transition-all duration-300"
-                >
-                  <div className="w-14 h-14 bg-gradient-to-br from-[#E31E24]/10 to-[#0066B3]/10 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                    <IconComponent className="w-7 h-7 text-[#E31E24]" />
+                <AnimateOnScroll key={service.id} animation="scale-up" delay={index + 1}>
+                  <div 
+                    className="group p-6 bg-white rounded-2xl border border-gray-100 hover:border-[#E31E24]/30 hover:shadow-xl transition-all duration-300 card-hover h-full"
+                  >
+                    <div className="w-14 h-14 bg-gradient-to-br from-[#E31E24]/10 to-[#0066B3]/10 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform icon-hover-rotate">
+                      <IconComponent className="w-7 h-7 text-[#E31E24]" />
+                    </div>
+                    <h3 className="text-xl font-bold text-[#1A1A2E] mb-2">{service.title}</h3>
+                    <p className="text-gray-600 text-sm mb-4">{service.description}</p>
+                    <Link to={service.link} className="inline-flex items-center text-[#0066B3] font-semibold text-sm hover:text-[#E31E24] transition-colors link-underline">
+                      En savoir plus
+                      <ArrowRight className="w-4 h-4 ml-1" />
+                    </Link>
                   </div>
-                  <h3 className="text-xl font-bold text-[#1A1A2E] mb-2">{service.title}</h3>
-                  <p className="text-gray-600 text-sm mb-4">{service.description}</p>
-                  <Link to={service.link} className="inline-flex items-center text-[#0066B3] font-semibold text-sm hover:text-[#E31E24] transition-colors">
-                    En savoir plus
-                    <ArrowRight className="w-4 h-4 ml-1" />
-                  </Link>
-                </div>
+                </AnimateOnScroll>
               );
             })}
           </div>
@@ -315,43 +318,53 @@ const HomePage = () => {
       {/* ===== CITIES SECTION ===== */}
       <section className="py-16 md:py-24 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <span className="text-[#E31E24] font-semibold text-sm uppercase tracking-wider">Zones d&apos;intervention</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
-              Nous intervenons dans tout le 92
-            </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              {CITIES.length} villes couvertes avec intervention en moins de 2h. Cliquez sur votre ville pour plus d&apos;informations.
-            </p>
-          </div>
+          <AnimateOnScroll animation="fade-in">
+            <div className="text-center mb-12">
+              <span className="text-[#E31E24] font-semibold text-sm uppercase tracking-wider">Zones d&apos;intervention</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                Nous intervenons dans tout le 92
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                {CITIES.length} villes couvertes avec intervention en moins de 2h. Cliquez sur votre ville pour plus d&apos;informations.
+              </p>
+            </div>
+          </AnimateOnScroll>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {CITIES.slice(0, 8).map((city) => (
-              <CityCard key={city.id} city={city} />
+            {CITIES.slice(0, 8).map((city, index) => (
+              <AnimateOnScroll key={city.id} animation="slide-up" delay={(index % 4) + 1}>
+                <CityCard city={city} />
+              </AnimateOnScroll>
             ))}
           </div>
 
-          <div className="text-center mt-8">
-            <Link to="/villes">
-              <Button variant="outline" className="border-[#0066B3] text-[#0066B3] hover:bg-[#0066B3] hover:text-white">
-                Voir toutes les villes
-                <ArrowRight className="w-4 h-4 ml-2" />
-              </Button>
-            </Link>
-          </div>
+          <AnimateOnScroll animation="fade-in">
+            <div className="text-center mt-8">
+              <Link to="/villes">
+                <Button variant="outline" className="border-[#0066B3] text-[#0066B3] hover:bg-[#0066B3] hover:text-white btn-hover-lift">
+                  Voir toutes les villes
+                  <ArrowRight className="w-4 h-4 ml-2" />
+                </Button>
+              </Link>
+            </div>
+          </AnimateOnScroll>
         </div>
       </section>
 
       {/* ===== COMPARISON TABLE ===== */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <span className="text-[#10B981] font-semibold text-sm uppercase tracking-wider">Comparatif</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
-              Pourquoi choisir le traitement thermique ?
-            </h2>
-          </div>
-          <ComparisonTable />
+          <AnimateOnScroll animation="fade-in">
+            <div className="text-center mb-12">
+              <span className="text-[#10B981] font-semibold text-sm uppercase tracking-wider">Comparatif</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                Pourquoi choisir le traitement thermique ?
+              </h2>
+            </div>
+          </AnimateOnScroll>
+          <AnimateOnScroll animation="slide-up">
+            <ComparisonTable />
+          </AnimateOnScroll>
         </div>
       </section>
 
@@ -360,51 +373,55 @@ const HomePage = () => {
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             {/* Content */}
-            <div>
-              <span className="text-[#10B981] font-semibold text-sm uppercase tracking-wider">Nos valeurs</span>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
-                La confiance au cœur de notre métier
-              </h2>
-              <p className="text-gray-600 mb-6">
-                Chez Le Congélo Thermique, nous traitons chaque intervention avec le plus grand professionnalisme. 
-                Notre objectif : vous débarrasser des punaises de lit rapidement et définitivement.
-              </p>
-              <div className="grid grid-cols-2 gap-4">
-                {[
-                  { value: '100%', label: 'Satisfaction client' },
-                  { value: '188j', label: 'De garantie' },
-                  { value: '<2h', label: 'Temps intervention' },
-                  { value: '1', label: 'Seul passage' }
-                ].map((stat, i) => (
-                  <div key={i} className="bg-white rounded-xl p-4 border border-gray-100">
-                    <div className="text-2xl font-bold text-[#E31E24]">{stat.value}</div>
-                    <div className="text-sm text-gray-500">{stat.label}</div>
-                  </div>
-                ))}
+            <AnimateOnScroll animation="slide-in-left">
+              <div>
+                <span className="text-[#10B981] font-semibold text-sm uppercase tracking-wider">Nos valeurs</span>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                  La confiance au cœur de notre métier
+                </h2>
+                <p className="text-gray-600 mb-6">
+                  Chez Le Congélo Thermique, nous traitons chaque intervention avec le plus grand professionnalisme. 
+                  Notre objectif : vous débarrasser des punaises de lit rapidement et définitivement.
+                </p>
+                <div className="grid grid-cols-2 gap-4">
+                  {[
+                    { value: '100%', label: 'Satisfaction client' },
+                    { value: '188j', label: 'De garantie' },
+                    { value: '<2h', label: 'Temps intervention' },
+                    { value: '1', label: 'Seul passage' }
+                  ].map((stat, i) => (
+                    <div key={i} className="bg-white rounded-xl p-4 border border-gray-100 card-hover">
+                      <div className="text-2xl font-bold text-[#E31E24]">{stat.value}</div>
+                      <div className="text-sm text-gray-500">{stat.label}</div>
+                    </div>
+                  ))}
+                </div>
               </div>
-            </div>
+            </AnimateOnScroll>
             
             {/* Image */}
-            <div className="relative">
-              <img 
-                src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/7lqr83o8_These_three_people_202602031128.jpeg"
-                alt="Équipe Le Congélo Thermique avec clients satisfaits"
-                className="w-full h-[400px] object-cover rounded-2xl shadow-xl"
-                loading="lazy"
-              />
-              {/* Trust badge */}
-              <div className="absolute -bottom-4 -left-4 bg-white px-5 py-3 rounded-xl shadow-lg border border-gray-100">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 bg-[#10B981]/10 rounded-full flex items-center justify-center">
-                    <Shield className="w-5 h-5 text-[#10B981]" />
-                  </div>
-                  <div>
-                    <div className="font-bold text-[#1A1A2E]">+{STATS.interventions}</div>
-                    <div className="text-xs text-gray-500">Clients satisfaits</div>
+            <AnimateOnScroll animation="slide-in-right">
+              <div className="relative img-hover-zoom">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_bugbuster-dark/artifacts/7lqr83o8_These_three_people_202602031128.jpeg"
+                  alt="Équipe Le Congélo Thermique avec clients satisfaits"
+                  className="w-full h-[400px] object-cover rounded-2xl shadow-xl"
+                  loading="lazy"
+                />
+                {/* Trust badge */}
+                <div className="absolute -bottom-4 -left-4 bg-white px-5 py-3 rounded-xl shadow-lg border border-gray-100 float">
+                  <div className="flex items-center gap-3">
+                    <div className="w-10 h-10 bg-[#10B981]/10 rounded-full flex items-center justify-center">
+                      <Shield className="w-5 h-5 text-[#10B981]" />
+                    </div>
+                    <div>
+                      <div className="font-bold text-[#1A1A2E]">+{STATS.interventions}</div>
+                      <div className="text-xs text-gray-500">Clients satisfaits</div>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
+            </AnimateOnScroll>
           </div>
         </div>
       </section>
@@ -412,28 +429,32 @@ const HomePage = () => {
       {/* ===== TESTIMONIALS ===== */}
       <section className="py-16 md:py-24 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <span className="text-[#E31E24] font-semibold text-sm uppercase tracking-wider">Témoignages</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
-              Ce que disent nos clients
-            </h2>
-          </div>
+          <AnimateOnScroll animation="fade-in">
+            <div className="text-center mb-12">
+              <span className="text-[#E31E24] font-semibold text-sm uppercase tracking-wider">Témoignages</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                Ce que disent nos clients
+              </h2>
+            </div>
+          </AnimateOnScroll>
 
           <div className="grid md:grid-cols-3 gap-6">
-            {TESTIMONIALS.map((testimonial) => (
-              <div key={testimonial.id} className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
-                <div className="flex items-center gap-1 mb-4">
-                  <StarRating rating={testimonial.rating} />
-                </div>
-                <p className="text-gray-600 mb-4 italic">&ldquo;{testimonial.text}&rdquo;</p>
-                <div className="flex items-center justify-between">
-                  <div>
-                    <div className="font-semibold text-gray-900">{testimonial.name}</div>
-                    <div className="text-sm text-gray-500">{testimonial.city}</div>
+            {TESTIMONIALS.map((testimonial, index) => (
+              <AnimateOnScroll key={testimonial.id} animation="slide-up" delay={index + 1}>
+                <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover h-full">
+                  <div className="flex items-center gap-1 mb-4">
+                    <StarRating rating={testimonial.rating} />
                   </div>
-                  <span className="text-xs text-gray-400">{testimonial.date}</span>
+                  <p className="text-gray-600 mb-4 italic">&ldquo;{testimonial.text}&rdquo;</p>
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <div className="font-semibold text-gray-900">{testimonial.name}</div>
+                      <div className="text-sm text-gray-500">{testimonial.city}</div>
+                    </div>
+                    <span className="text-xs text-gray-400">{testimonial.date}</span>
+                  </div>
                 </div>
-              </div>
+              </AnimateOnScroll>
             ))}
           </div>
         </div>
@@ -446,25 +467,29 @@ const HomePage = () => {
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
-            <div className="text-center mb-12">
-              <span className="text-[#0066B3] font-semibold text-sm uppercase tracking-wider">FAQ</span>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
-                Questions fréquentes
-              </h2>
-            </div>
+            <AnimateOnScroll animation="fade-in">
+              <div className="text-center mb-12">
+                <span className="text-[#0066B3] font-semibold text-sm uppercase tracking-wider">FAQ</span>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                  Questions fréquentes
+                </h2>
+              </div>
+            </AnimateOnScroll>
 
-            <Accordion type="single" collapsible className="space-y-4">
-              {FAQ.map((item, index) => (
-                <AccordionItem key={index} value={`item-${index}`} className="bg-gray-50 rounded-xl border-none">
-                  <AccordionTrigger className="px-6 py-4 hover:no-underline text-left font-semibold text-[#1A1A2E]">
-                    {item.question}
-                  </AccordionTrigger>
-                  <AccordionContent className="px-6 pb-4 text-gray-600">
-                    {item.answer}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
+            <AnimateOnScroll animation="slide-up">
+              <Accordion type="single" collapsible className="space-y-4">
+                {FAQ.map((item, index) => (
+                  <AccordionItem key={index} value={`item-${index}`} className="bg-gray-50 rounded-xl border-none">
+                    <AccordionTrigger className="px-6 py-4 hover:no-underline text-left font-semibold text-[#1A1A2E]">
+                      {item.question}
+                    </AccordionTrigger>
+                    <AccordionContent className="px-6 pb-4 text-gray-600">
+                      {item.answer}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </AnimateOnScroll>
           </div>
         </div>
       </section>
