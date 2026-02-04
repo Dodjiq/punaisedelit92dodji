@@ -201,6 +201,25 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 
 ## CHANGELOG
 
+### 04/02/2026 - Phase 4 Conversion "Appel First" Complète
+
+#### ✅ Éléments orientés appel implémentés
+Stratégie axée sur la génération d'appels téléphoniques :
+
+**Composants créés :**
+- `AvailabilityBadge.jsx` - Badge "Disponible maintenant" avec animation pulsante
+- `CallbackForm.jsx` - Formulaire "Rappel en 5 min" ultra simple (nom + téléphone)
+- `LastIntervention.jsx` - Affiche la dernière intervention pour créer l'urgence sociale
+
+**Backend :**
+- Endpoint `POST /api/callback-request` - Sauvegarde les demandes de rappel
+- Intégration webhook n8n ready pour les rappels
+
+**Intégration :**
+- Badge disponibilité dans le Hero (sous les boutons d'appel)
+- "Dernière intervention" dans la section Stats
+- Section complète de rappel avant la FAQ avec formulaire + badge
+
 ### 04/02/2026 - Phase 3 Design "2026" Complète
 
 #### ✅ Animations au scroll implémentées
