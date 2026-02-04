@@ -3,7 +3,7 @@ import { Link, useParams, Navigate } from 'react-router-dom';
 import { 
   Phone, MapPin, Users, Clock, CheckCircle, AlertTriangle,
   ArrowRight, Shield, ChevronRight, X, Check, Calendar, Star,
-  FileText, Building, Briefcase
+  FileText, Building, Briefcase, Euro, TrendingUp, HelpCircle
 } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { 
@@ -16,6 +16,9 @@ import {
 // Import du fichier de données centralisé
 import contentData from '../data/content_data.json';
 
+// Import des données SEO locales enrichies
+import { getCitySEOData, generateCitySchema } from '../data/city-seo-data';
+
 // Import du formulaire de devis rapide
 import QuickQuoteForm from '../components/forms/QuickQuoteForm';
 
@@ -24,6 +27,9 @@ import TrustBar from '../components/shared/TrustBar';
 
 // Import SEO
 import SEO from '../components/shared/SEO';
+
+// Import composants conversion
+import CallbackForm from '../components/shared/CallbackForm';
 
 // ============================================
 // COMPOSANTS DU DESIGN SYSTEM (Verrouillés)
