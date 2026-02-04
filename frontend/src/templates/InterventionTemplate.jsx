@@ -10,6 +10,7 @@ import contentData from '../data/content_data.json';
 import TrustBar from '../components/shared/TrustBar';
 import DynamicImage from '../components/shared/DynamicImage';
 import BeforeAfterSlider from '../components/shared/BeforeAfterSlider';
+import SEO from '../components/shared/SEO';
 
 // ============================================
 // TEMPLATE INTERVENTION - PAGE PREUVE SOCIALE
