@@ -201,6 +201,38 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 
 ## CHANGELOG
 
+### 04/02/2026 - SEO/GEO LLM-Friendly - Contenu optimisé
+
+#### ✅ Nouvelles pages créées pour le SEO/GEO
+Contenu structuré pour être cité par les LLMs et optimisé pour les Featured Snippets :
+
+**Page Tarifs (`/tarifs`):**
+- Grille tarifaire complète particuliers (988€ à 2288€ selon surface)
+- Tarifs professionnels (contrats 48€ à 88€/mois)
+- 8 FAQ spécifiques aux tarifs
+- Schema.org PriceSpecification
+
+**Page FAQ (`/faq`):**
+- 27+ questions réparties en 8 catégories
+- Filtrage par catégorie + recherche
+- Schema.org FAQPage pour Featured Snippets
+- Questions optimisées long-tail SEO
+
+**Page Glossaire (`/glossaire`):**
+- 10 définitions techniques (punaise de lit, traitement thermique, HugeTri400...)
+- Synonymes pour chaque terme
+- Schema.org DefinedTermSet
+- Liens permanents pour citations
+
+**Fichier de données SEO (`/data/seo-content.js`):**
+- FAQ_COMPLETE avec keywords pour chaque question
+- FAQ_BY_CATEGORY pour filtrage
+- GLOSSAIRE avec définitions et synonymes
+
+**Navigation mise à jour:**
+- Header : Tarifs et FAQ ajoutés
+- Footer : Tarifs, FAQ, Glossaire ajoutés
+
 ### 04/02/2026 - Phase 4 Conversion "Appel First" Complète
 
 #### ✅ Éléments orientés appel implémentés
