@@ -152,42 +152,63 @@ const HomePage = () => {
             </div>
             
             {/* Floating stat badge */}
-            <div className="absolute -right-4 top-10 bg-[#10B981] text-white px-4 py-2 rounded-full shadow-lg font-bold text-sm">
+            <div className="absolute -right-4 top-10 bg-[#10B981] text-white px-4 py-2 rounded-full shadow-lg font-bold text-sm float">
               +{STATS.interventions} interventions
             </div>
           </div>
           </div>
         </div>
+        
+        {/* Scroll indicator */}
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:block">
+          <div className="scroll-indicator text-gray-400">
+            <ChevronDown className="w-6 h-6" />
+          </div>
+        </div>
       </section>
 
       {/* ===== STATS SECTION ===== */}
-      <section className="py-12 bg-[#1A1A2E]">
-        <div className="container mx-auto px-4">
+      <section className="py-12 bg-[#1A1A2E] relative overflow-hidden">
+        {/* Background decoration */}
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-0 left-1/4 w-64 h-64 bg-[#E31E24] rounded-full blur-3xl" />
+          <div className="absolute bottom-0 right-1/4 w-64 h-64 bg-[#0066B3] rounded-full blur-3xl" />
+        </div>
+        
+        <div className="container mx-auto px-4 relative">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">
-                <AnimatedCounter end={STATS.interventions} suffix="+" />
+            <AnimateOnScroll animation="slide-up" delay={1}>
+              <div className="text-center">
+                <div className="text-4xl md:text-5xl font-bold text-white mb-2">
+                  <AnimatedCounter end={STATS.interventions} suffix="+" />
+                </div>
+                <div className="text-gray-400">Interventions réalisées</div>
               </div>
-              <div className="text-gray-400">Interventions réalisées</div>
-            </div>
-            <div className="text-center">
-              <div className="text-4xl md:text-5xl font-bold text-[#10B981] mb-2">
-                <AnimatedCounter end={STATS.satisfaction} suffix="%" />
+            </AnimateOnScroll>
+            <AnimateOnScroll animation="slide-up" delay={2}>
+              <div className="text-center">
+                <div className="text-4xl md:text-5xl font-bold text-[#10B981] mb-2">
+                  <AnimatedCounter end={STATS.satisfaction} suffix="%" />
+                </div>
+                <div className="text-gray-400">Clients satisfaits</div>
               </div>
-              <div className="text-gray-400">Clients satisfaits</div>
-            </div>
-            <div className="text-center">
-              <div className="text-4xl md:text-5xl font-bold text-[#E31E24] mb-2">
-                <AnimatedCounter end={STATS.guarantee} />
+            </AnimateOnScroll>
+            <AnimateOnScroll animation="slide-up" delay={3}>
+              <div className="text-center">
+                <div className="text-4xl md:text-5xl font-bold text-[#E31E24] mb-2">
+                  <AnimatedCounter end={STATS.guarantee} />
+                </div>
+                <div className="text-gray-400">Jours de garantie</div>
               </div>
-              <div className="text-gray-400">Jours de garantie</div>
-            </div>
-            <div className="text-center">
-              <div className="text-4xl md:text-5xl font-bold text-[#0066B3] mb-2">
-                <AnimatedCounter end={STATS.responseTime} prefix="<" suffix="h" />
+            </AnimateOnScroll>
+            <AnimateOnScroll animation="slide-up" delay={4}>
+              <div className="text-center">
+                <div className="text-4xl md:text-5xl font-bold text-[#0066B3] mb-2">
+                  <AnimatedCounter end={STATS.responseTime} prefix="<" suffix="h" />
+                </div>
+                <div className="text-gray-400">Temps d&apos;intervention</div>
               </div>
-              <div className="text-gray-400">Temps d&apos;intervention</div>
-            </div>
+            </AnimateOnScroll>
           </div>
         </div>
       </section>
