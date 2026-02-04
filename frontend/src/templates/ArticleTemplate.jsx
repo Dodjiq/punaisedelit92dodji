@@ -3,9 +3,16 @@ import { Link, useParams, Navigate } from 'react-router-dom';
 import { 
   Phone, Calendar, Clock, Shield, ChevronRight,
   ArrowLeft, ArrowRight, FileText, User, ExternalLink,
-  BookOpen, Tag, Thermometer
+  BookOpen, Tag, Thermometer, Euro, HelpCircle, CheckCircle,
+  ChevronDown
 } from 'lucide-react';
 import { Button } from '../components/ui/button';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '../components/ui/accordion';
 import contentData from '../data/content_data.json';
 import TrustBar from '../components/shared/TrustBar';
 
