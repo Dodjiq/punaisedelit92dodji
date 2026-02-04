@@ -17,6 +17,7 @@ import ComparisonTable from '../../components/shared/ComparisonTable';
 import StarRating from '../../components/shared/StarRating';
 import CityCard from '../../components/shared/CityCard';
 import SEO from '../../components/shared/SEO';
+import VideoTestimonial from '../../components/shared/VideoTestimonial';
 import { CONTACT, BRAND, STATS, CITIES, SERVICES, FAQ, TESTIMONIALS } from '../../data/mock';
 
 const HomePage = () => {
