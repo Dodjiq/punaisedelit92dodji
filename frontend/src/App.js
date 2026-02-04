@@ -24,6 +24,7 @@ import AProposPage from "./pages/APropos/AProposPage";
 import TarifsPage from "./pages/Tarifs/TarifsPage";
 import FAQPage from "./pages/FAQ/FAQPage";
 import GlossairePage from "./pages/Glossaire/GlossairePage";
+import EtatDesLieuxPage from "./pages/EtatDesLieux/EtatDesLieuxPage";
 
 // Templates dynamiques
 import CityTemplate from "./templates/CityTemplate";
