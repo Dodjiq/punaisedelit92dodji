@@ -251,6 +251,99 @@ const InterventionTemplate = () => {
                 </div>
               </div>
 
+              {/* ============================================ */}
+              {/* CONTENU ENRICHI - SEO / LLM FRIENDLY */}
+              {/* ============================================ */}
+              
+              {/* Contexte de l'intervention */}
+              {contexte && (
+                <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
+                  <h2 className="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                    <Building className="w-6 h-6 text-[#0066B3]" />
+                    Contexte de l'intervention
+                  </h2>
+                  <p className="text-slate-300 leading-relaxed">{contexte}</p>
+                </div>
+              )}
+
+              {/* Diagnostic */}
+              {diagnostic && (
+                <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
+                  <h2 className="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                    <AlertTriangle className="w-6 h-6 text-orange-400" />
+                    Diagnostic sur place
+                  </h2>
+                  <p className="text-slate-300 leading-relaxed">{diagnostic}</p>
+                </div>
+              )}
+
+              {/* Déroulement de l'intervention */}
+              {deroulement_intervention && (
+                <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
+                  <h2 className="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                    <Thermometer className="w-6 h-6 text-[#E31E24]" />
+                    Déroulement du traitement
+                  </h2>
+                  <p className="text-slate-300 leading-relaxed">{deroulement_intervention}</p>
+                </div>
+              )}
+
+              {/* Résultat détaillé */}
+              {resultat_detail && (
+                <div className="bg-gradient-to-r from-[#10B981]/10 to-transparent border border-[#10B981]/20 rounded-2xl p-6 md:p-8">
+                  <h2 className="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                    <CheckCircle className="w-6 h-6 text-[#10B981]" />
+                    Suivi & Résultat final
+                  </h2>
+                  <p className="text-slate-300 leading-relaxed">{resultat_detail}</p>
+                </div>
+              )}
+
+              {/* Conseils post-traitement */}
+              {conseils_post_traitement && conseils_post_traitement.length > 0 && (
+                <div className="bg-[#0066B3]/10 border border-[#0066B3]/30 rounded-2xl p-6 md:p-8">
+                  <h2 className="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+                    <Shield className="w-6 h-6 text-[#0066B3]" />
+                    Conseils post-traitement
+                  </h2>
+                  <ul className="space-y-3">
+                    {conseils_post_traitement.map((conseil, index) => (
+                      <li key={index} className="flex items-start gap-3 text-slate-300">
+                        <CheckCircle className="w-5 h-5 text-[#10B981] flex-shrink-0 mt-0.5" />
+                        <span>{conseil}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {/* FAQ locale de l'intervention */}
+              {faq_locale && faq_locale.length > 0 && (
+                <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
+                  <h2 className="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                    <Star className="w-6 h-6 text-yellow-400" />
+                    Questions fréquentes - {type_logement} à {city_name}
+                  </h2>
+                  <div className="space-y-4">
+                    {faq_locale.map((faq, index) => (
+                      <div key={index} className="border-b border-white/10 pb-4 last:border-0 last:pb-0">
+                        <h3 className="font-semibold text-white mb-2">{faq.question}</h3>
+                        <p className="text-slate-400 text-sm leading-relaxed">{faq.answer}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Prix indicatif */}
+              {prix_indicatif && (
+                <div className="bg-gradient-to-r from-[#E31E24]/20 to-[#E31E24]/5 border border-[#E31E24]/30 rounded-2xl p-6 md:p-8 text-center">
+                  <div className="text-slate-400 mb-2">Prix de cette intervention</div>
+                  <div className="text-4xl font-bold text-white mb-2">{prix_indicatif}</div>
+                  <div className="text-sm text-slate-500">Incluant garantie {contentData.site_config.guarantee_days} jours</div>
+                </div>
+              )}
+
               {/* Témoignage */}
               <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
                 <h2 className="text-2xl font-bold text-white mb-6 flex items-center gap-3">
