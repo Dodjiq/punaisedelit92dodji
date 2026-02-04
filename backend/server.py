@@ -441,6 +441,134 @@ async def update_cities(cities: List[Dict[str, Any]]):
         raise HTTPException(status_code=500, detail=str(e))
 
 
+# ============================================
+# SEO ENDPOINTS - Sitemap & Robots
+# ============================================
+
+from fastapi.responses import Response
+
+SITE_URL = "https://expert-punaise-de-lit-92.fr"
+
+@api_router.get("/sitemap.xml")
+async def get_sitemap():
+    """
+    Génère dynamiquement le sitemap XML basé sur content_data.json
+    """
+    import json
+    from datetime import datetime
+    
+    content_file = Path(__file__).parent.parent / "frontend" / "src" / "data" / "content_data.json"
+    
+    try:
+        with open(content_file, "r", encoding="utf-8") as f:
+            content = json.load(f)
+        
+        today = datetime.now().strftime("%Y-%m-%d")
+        
+        urls = []
+        
+        # Pages statiques principales
+        static_pages = [
+            {"loc": "/", "priority": "1.0", "changefreq": "weekly"},
+            {"loc": "/urgence", "priority": "0.9", "changefreq": "weekly"},
+            {"loc": "/technologie", "priority": "0.8", "changefreq": "monthly"},
+            {"loc": "/professionnels", "priority": "0.8", "changefreq": "monthly"},
+            {"loc": "/garantie", "priority": "0.7", "changefreq": "monthly"},
+            {"loc": "/certifications", "priority": "0.7", "changefreq": "monthly"},
+            {"loc": "/devis", "priority": "0.9", "changefreq": "weekly"},
+            {"loc": "/villes", "priority": "0.8", "changefreq": "weekly"},
+        ]
+        
+        for page in static_pages:
+            urls.append(f"""
+    <url>
+        <loc>{SITE_URL}{page['loc']}</loc>
+        <lastmod>{today}</lastmod>
+        <changefreq>{page['changefreq']}</changefreq>
+        <priority>{page['priority']}</priority>
+    </url>""")
+        
+        # Pages villes dynamiques
+        for city in content.get("cities", []):
+            slug = city.get("city_slug")
+            if slug:
+                urls.append(f"""
+    <url>
+        <loc>{SITE_URL}/traitement-punaises-de-lit/{slug}</loc>
+        <lastmod>{today}</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>""")
+                # Page Pillar
+                urls.append(f"""
+    <url>
+        <loc>{SITE_URL}/interventions-punaises/{slug}</loc>
+        <lastmod>{today}</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>""")
+        
+        # Pages interventions
+        for intervention in content.get("interventions", []):
+            slug = intervention.get("intervention_slug")
+            if slug:
+                urls.append(f"""
+    <url>
+        <loc>{SITE_URL}/intervention/{slug}</loc>
+        <lastmod>{today}</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>""")
+        
+        # Pages articles
+        for article in content.get("articles_info", []):
+            slug = article.get("article_slug")
+            if slug:
+                urls.append(f"""
+    <url>
+        <loc>{SITE_URL}/guide/{slug}</loc>
+        <lastmod>{today}</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>""")
+        
+        sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{''.join(urls)}
+</urlset>"""
+        
+        return Response(content=sitemap, media_type="application/xml")
+    
+    except Exception as e:
+        logger.error(f"Error generating sitemap: {str(e)}")
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@api_router.get("/robots.txt")
+async def get_robots():
+    """
+    Génère le fichier robots.txt
+    """
+    robots = f"""# robots.txt for Expert Punaise 92
+# https://expert-punaise-de-lit-92.fr
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: {SITE_URL}/api/sitemap.xml
+
+# Crawl-delay (optionnel, respecté par certains bots)
+Crawl-delay: 1
+
+# Disallow admin/api paths that shouldn't be indexed
+Disallow: /api/quote-requests
+Disallow: /api/update-content
+Disallow: /api/content/
+"""
+    
+    return Response(content=robots, media_type="text/plain")
+
+
 # Include the router in the main app
 app.include_router(api_router)
 
