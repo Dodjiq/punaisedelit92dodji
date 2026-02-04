@@ -49,41 +49,43 @@ const DarkLayout = ({ children }) => {
 
 function App() {
   return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          {/* Main Pages */}
-          <Route path="/" element={<Layout><HomePage /></Layout>} />
-          <Route path="/urgence" element={<Layout><UrgencePage /></Layout>} />
-          <Route path="/professionnels" element={<Layout><ProfessionnelsPage /></Layout>} />
-          <Route path="/technologie" element={<Layout><TechnologiePage /></Layout>} />
-          <Route path="/garantie" element={<Layout><GarantiePage /></Layout>} />
-          <Route path="/certifications" element={<Layout><CertificationsPage /></Layout>} />
-          <Route path="/devis" element={<Layout><DevisPage /></Layout>} />
-          
-          {/* Cities Hub */}
-          <Route path="/villes" element={<Layout><VillesPage /></Layout>} />
-          
-          {/* Route dynamique SEO-friendly pour les villes */}
-          <Route path="/traitement-punaises-de-lit/:slug" element={<Layout><CityTemplate /></Layout>} />
-          
-          {/* Template Pillar - Hub Local (Interventions & Infos) */}
-          <Route path="/interventions-punaises/:slug" element={<DarkLayout><PillarTemplate /></DarkLayout>} />
-          
-          {/* Template Intervention - Preuve Sociale */}
-          <Route path="/intervention/:slug" element={<DarkLayout><InterventionTemplate /></DarkLayout>} />
-          
-          {/* Template Article Info - Longue Traîne SEO */}
-          <Route path="/guide/:slug" element={<DarkLayout><ArticleTemplate /></DarkLayout>} />
-          
-          {/* Redirection ancienne route vers nouvelle route SEO */}
-          <Route path="/ville/:slug" element={<Navigate to="/villes" replace />} />
-          
-          {/* Fallback */}
-          <Route path="*" element={<Layout><HomePage /></Layout>} />
-        </Routes>
-      </BrowserRouter>
-    </div>
+    <HelmetProvider>
+      <div className="App">
+        <BrowserRouter>
+          <Routes>
+            {/* Main Pages */}
+            <Route path="/" element={<Layout><HomePage /></Layout>} />
+            <Route path="/urgence" element={<Layout><UrgencePage /></Layout>} />
+            <Route path="/professionnels" element={<Layout><ProfessionnelsPage /></Layout>} />
+            <Route path="/technologie" element={<Layout><TechnologiePage /></Layout>} />
+            <Route path="/garantie" element={<Layout><GarantiePage /></Layout>} />
+            <Route path="/certifications" element={<Layout><CertificationsPage /></Layout>} />
+            <Route path="/devis" element={<Layout><DevisPage /></Layout>} />
+            
+            {/* Cities Hub */}
+            <Route path="/villes" element={<Layout><VillesPage /></Layout>} />
+            
+            {/* Route dynamique SEO-friendly pour les villes */}
+            <Route path="/traitement-punaises-de-lit/:slug" element={<Layout><CityTemplate /></Layout>} />
+            
+            {/* Template Pillar - Hub Local (Interventions & Infos) */}
+            <Route path="/interventions-punaises/:slug" element={<DarkLayout><PillarTemplate /></DarkLayout>} />
+            
+            {/* Template Intervention - Preuve Sociale */}
+            <Route path="/intervention/:slug" element={<DarkLayout><InterventionTemplate /></DarkLayout>} />
+            
+            {/* Template Article Info - Longue Traîne SEO */}
+            <Route path="/guide/:slug" element={<DarkLayout><ArticleTemplate /></DarkLayout>} />
+            
+            {/* Redirection ancienne route vers nouvelle route SEO */}
+            <Route path="/ville/:slug" element={<Navigate to="/villes" replace />} />
+            
+            {/* Fallback */}
+            <Route path="*" element={<Layout><HomePage /></Layout>} />
+          </Routes>
+        </BrowserRouter>
+      </div>
+    </HelmetProvider>
   );
 }
 
