@@ -37,7 +37,10 @@ const ArticleTemplate = () => {
     lien_hub_national,
     ancre_lien_hub,
     tags,
-    city_slug
+    city_slug,
+    // Champs enrichis
+    grille_tarifaire,
+    faq_article
   } = article;
 
   // Catégorie colors
