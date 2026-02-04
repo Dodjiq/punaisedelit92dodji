@@ -179,8 +179,8 @@ const AProposPage = () => {
                   className="w-full h-[400px] object-cover rounded-2xl shadow-xl"
                 />
                 <div className="absolute -bottom-4 -right-4 bg-[#E31E24] text-white px-5 py-3 rounded-xl shadow-lg">
-                  <div className="font-bold">Depuis {COMPANY_DATA.founded}</div>
-                  <div className="text-sm text-white/80">à votre service</div>
+                  <div className="font-bold">{COMPANY_DATA.stats.experience}</div>
+                  <div className="text-sm text-white/80">d'expérience</div>
                 </div>
               </div>
 
@@ -188,13 +188,132 @@ const AProposPage = () => {
               <div>
                 <span className="text-[#E31E24] font-semibold text-sm uppercase tracking-wider">Notre Histoire</span>
                 <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-6">
-                  Comment tout a commencé
+                  Le fondateur du réseau Le Congélo Thermique
                 </h2>
                 <div className="prose prose-lg text-gray-600">
                   <p>{COMPANY_DATA.story}</p>
                   <p className="mt-4">
                     Aujourd'hui, Expert Punaise 92 est fier d'avoir réalisé plus de {COMPANY_DATA.stats.interventions} interventions 
                     avec un taux de satisfaction de {COMPANY_DATA.stats.satisfaction}.
+                  </p>
+                </div>
+                
+                {/* Certification */}
+                <div className="mt-6 flex items-center gap-3 bg-[#0066B3]/10 rounded-xl p-4">
+                  <Award className="w-8 h-8 text-[#0066B3]" />
+                  <div>
+                    <div className="font-bold text-[#1A1A2E]">Certification Certibiocide</div>
+                    <div className="text-sm text-gray-500">Agrément officiel pour l'application de biocides</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Record de France */}
+      <section className="py-16 md:py-24 bg-gradient-to-br from-[#1A1A2E] to-[#0f172a]">
+        <div className="container mx-auto px-4">
+          <div className="max-w-5xl mx-auto">
+            <div className="text-center mb-12">
+              <div className="inline-flex items-center gap-2 bg-[#E31E24]/20 text-[#E31E24] px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                <Trophy className="w-4 h-4" />
+                Record de France
+              </div>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+                {COMPANY_DATA.recordFrance.title}
+              </h2>
+              <p className="text-xl text-[#E31E24] font-semibold">
+                {COMPANY_DATA.recordFrance.subtitle}
+              </p>
+            </div>
+
+            <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-8 md:p-12">
+              <p className="text-lg text-gray-300 text-center mb-10 max-w-3xl mx-auto">
+                {COMPANY_DATA.recordFrance.description}
+              </p>
+              
+              <div className="grid md:grid-cols-3 gap-6">
+                <div className="text-center bg-white/5 rounded-2xl p-6">
+                  <div className="text-5xl font-bold text-white mb-2">{COMPANY_DATA.recordFrance.stats.appartements}</div>
+                  <div className="text-gray-400">appartements</div>
+                </div>
+                <div className="text-center bg-[#E31E24]/20 rounded-2xl p-6 border border-[#E31E24]/30">
+                  <div className="text-5xl font-bold text-[#E31E24] mb-2">{COMPANY_DATA.recordFrance.stats.infestes}</div>
+                  <div className="text-gray-400">appartements traités</div>
+                </div>
+                <div className="text-center bg-[#10B981]/20 rounded-2xl p-6 border border-[#10B981]/30">
+                  <div className="text-5xl font-bold text-[#10B981] mb-2">{COMPANY_DATA.recordFrance.stats.jours}</div>
+                  <div className="text-gray-400">jours seulement</div>
+                </div>
+              </div>
+              
+              <div className="mt-8 text-center">
+                <div className="inline-flex items-center gap-2 text-[#10B981] font-semibold">
+                  <CheckCircle className="w-5 h-5" />
+                  Risque de fermeture ARS évité - Établissement sauvé
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Expertise variée */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-5xl mx-auto">
+            <div className="text-center mb-12">
+              <span className="text-[#0066B3] font-semibold text-sm uppercase tracking-wider">Notre Expertise</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
+                N°1 en Europe sur les cas complexes
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Nous avons déjà traité tous types de structures, des plus classiques aux plus atypiques.
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-4 mb-12">
+              {[
+                { icon: Home, label: "Chalets entiers", color: "#10B981" },
+                { icon: Hotel, label: "Hôtels basic au 5★", color: "#0066B3" },
+                { icon: Building, label: "Airbnb", color: "#E31E24" },
+                { icon: Truck, label: "Cabines camions", highlight: true, sublabel: "N°1 Europe" },
+                { icon: Home, label: "Habitations bois", color: "#F59E0B" },
+              ].map((item, i) => {
+                const Icon = item.icon;
+                return (
+                  <div 
+                    key={i} 
+                    className={`rounded-2xl p-5 text-center transition-all hover:scale-105 ${
+                      item.highlight 
+                        ? 'bg-[#E31E24] text-white' 
+                        : 'bg-gray-50 border border-gray-100'
+                    }`}
+                  >
+                    <Icon className={`w-10 h-10 mx-auto mb-3 ${item.highlight ? 'text-white' : ''}`} style={{ color: item.highlight ? undefined : item.color }} />
+                    <div className={`font-semibold ${item.highlight ? 'text-white' : 'text-[#1A1A2E]'}`}>{item.label}</div>
+                    {item.sublabel && (
+                      <div className="text-xs mt-1 bg-white/20 rounded-full px-2 py-1 inline-block">{item.sublabel}</div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Expertise bois */}
+            <div className="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-6 md:p-8">
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <Home className="w-6 h-6 text-amber-600" />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-[#1A1A2E] mb-2">
+                    Spécialiste des habitations en bois
+                  </h3>
+                  <p className="text-gray-600">
+                    {COMPANY_DATA.boisExpertise}
                   </p>
                 </div>
               </div>
