@@ -111,14 +111,32 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 }
 ```
 
-### Articles Info (3 exemples)
+### Articles Info Enrichis (Nouveau format)
 ```json
 {
-  "article_slug": "prix-traitement-punaises-nanterre-2026",
-  "titre_seo": "Prix Traitement Punaises de Lit à Nanterre en 2026",
+  "article_slug": "prix-traitement-punaises-de-lit-à-nanterre-en-2026-:-tarifs-et-devis",
+  "city_slug": "nanterre",
+  "titre_seo": "Prix Traitement Punaises de Lit à Nanterre en 2026 : Tarifs Détaillés",
   "categorie": "tarifs",
-  "temps_lecture": "8 min",
-  "corps_texte": { "introduction": "...", "sections": [...], "conclusion": "..." },
+  "temps_lecture": 12,
+  "auteur": "Jérôme Lecomte - Expert Punaise 92",
+  "corps_texte": { 
+    "introduction": "Introduction complète (~100 mots)", 
+    "sections": [
+      { "titre": "Section 1", "contenu": "Contenu détaillé (~200 mots)" },
+      // 6 sections au total
+    ], 
+    "conclusion": "Conclusion avec CTA (~80 mots)" 
+  },
+  "grille_tarifaire": [
+    { "type": "Studio", "surface": "< 25m²", "prix_min": 450, "prix_max": 600 },
+    { "type": "T2", "surface": "25-45m²", "prix_min": 600, "prix_max": 850 },
+    { "type": "T3", "surface": "45-70m²", "prix_min": 850, "prix_max": 1100 },
+    { "type": "T4+", "surface": "> 70m²", "prix_min": 1100, "prix_max": 1500 }
+  ],
+  "faq_article": [
+    { "question": "Question fréquente?", "answer": "Réponse détaillée" }
+  ],
   "lien_hub_national": "https://lecongelothermique.fr/processus-traitement-thermique-punaises-de-lit/",
   "ancre_lien_hub": "Découvrir le procédé thermique Multi AIR-AIR°"
 }
