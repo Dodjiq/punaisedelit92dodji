@@ -74,6 +74,9 @@ function App() {
             <Route path="/faq" element={<Layout><FAQPage /></Layout>} />
             <Route path="/glossaire" element={<Layout><GlossairePage /></Layout>} />
             
+            {/* État des lieux - Contenu Pilier SEO */}
+            <Route path="/etat-des-lieux-92" element={<Layout><EtatDesLieuxPage /></Layout>} />
+            
             {/* Cities Hub */}
             <Route path="/villes" element={<Layout><VillesPage /></Layout>} />
             
