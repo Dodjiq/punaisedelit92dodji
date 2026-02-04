@@ -67,8 +67,33 @@ const ArticleTemplate = () => {
   // Ville associée (si applicable)
   const cityData = city_slug ? contentData.cities.find(c => c.city_slug === city_slug) : null;
 
+  // FAQ pour Schema.org
+  const articleFaqs = faq_article ? faq_article.map(f => ({
+    question: f.question,
+    answer: f.answer
+  })) : [];
+
   return (
     <main className="bg-slate-900 min-h-screen">
+      <SEO 
+        title={titre_seo}
+        description={article.seo_description || corps_texte.introduction.substring(0, 160)}
+        canonical={`/guide/${slug}`}
+        faqs={articleFaqs}
+        cityName={cityData?.city_name}
+        article={{
+          headline: titre_seo,
+          author: auteur,
+          datePublished: date_publication,
+          dateModified: date_mise_a_jour
+        }}
+        breadcrumbs={[
+          { name: "Accueil", url: "/" },
+          { name: "Guides", url: "/villes" },
+          { name: titre_court }
+        ]}
+      />
+      
       {/* Hero Section */}
       <section className="relative py-12 md:py-20 overflow-hidden">
         {/* Background */}
