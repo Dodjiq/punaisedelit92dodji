@@ -15,6 +15,7 @@ import {
 } from '../components/ui/accordion';
 import contentData from '../data/content_data.json';
 import TrustBar from '../components/shared/TrustBar';
+import SEO from '../components/shared/SEO';
 
 // ============================================
 // TEMPLATE ARTICLE INFO - LONGUE TRAÎNE SEO
