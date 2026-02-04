@@ -151,7 +151,7 @@ const AProposPage = () => {
             {/* Stats rapides */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
               {[
-                { value: COMPANY_DATA.stats.founded, label: "Année de création" },
+                { value: COMPANY_DATA.stats.experience, label: "d'expérience" },
                 { value: COMPANY_DATA.stats.interventions, label: "Interventions" },
                 { value: COMPANY_DATA.stats.satisfaction, label: "Satisfaction" },
                 { value: COMPANY_DATA.stats.cities, label: "Villes couvertes" },
