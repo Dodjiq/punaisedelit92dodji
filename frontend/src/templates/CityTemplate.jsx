@@ -240,6 +240,16 @@ const CityTemplate = () => {
     answer: f.answer 
   })) : [];
 
+  // Données SEO enrichies locales
+  const citySEOData = getCitySEOData(slug);
+  const enrichedSchema = citySEOData ? generateCitySchema(cityData, citySEOData) : null;
+
+  // Combiner les FAQ existantes avec les FAQ locales enrichies
+  const allFaqs = [
+    ...cityFaqs,
+    ...(citySEOData?.local_faq || [])
+  ];
+
   return (
     <main>
       <SEO 
