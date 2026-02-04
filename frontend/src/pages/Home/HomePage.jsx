@@ -74,7 +74,7 @@ const HomePage = () => {
             </p>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-12">
+            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-6">
               <a 
                 href={`tel:${CONTACT.phoneRaw}`}
                 className="flex items-center justify-center gap-3 bg-[#E31E24] hover:bg-[#B91C20] text-white px-8 py-4 rounded-full font-bold text-lg transition-all pulse-glow shadow-lg shadow-[#E31E24]/30 whitespace-nowrap btn-hover-lift"
@@ -91,6 +91,11 @@ const HomePage = () => {
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
               </Link>
+            </div>
+
+            {/* Availability Badge */}
+            <div className="mb-8">
+              <AvailabilityBadge variant="inline" />
             </div>
 
             {/* Trust Badges */}
