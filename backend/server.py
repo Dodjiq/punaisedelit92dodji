@@ -191,6 +191,87 @@ async def create_quote_request(request: QuoteRequest):
     }
 
 
+# ============================================
+# CALLBACK REQUEST ENDPOINT (Rappel immédiat)
+# ============================================
+
+class CallbackRequest(BaseModel):
+    name: str
+    phone: str
+    source: str = "callback_form"
+    timestamp: Optional[str] = None
+
+class CallbackRequestDB(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    name: str
+    phone: str
+    source: str
+    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    callback_done: bool = False
+
+@api_router.post("/callback-request")
+async def create_callback_request(request: CallbackRequest):
+    """
+    Endpoint pour recevoir les demandes de rappel immédiat.
+    Ultra simple : nom + téléphone → notification pour rappel.
+    """
+    logger.info(f"Callback request from {request.name} - {request.phone}")
+    
+    # Créer l'objet pour la base de données
+    callback_db = CallbackRequestDB(
+        name=request.name,
+        phone=request.phone,
+        source=request.source
+    )
+    
+    # Sauvegarder en base MongoDB
+    doc = callback_db.model_dump()
+    doc['created_at'] = doc['created_at'].isoformat()
+    
+    await db.callback_requests.insert_one(doc)
+    logger.info(f"Callback request saved: {callback_db.id}")
+    
+    # Envoyer vers n8n webhook si configuré (même webhook que les devis)
+    if N8N_WEBHOOK_URL:
+        try:
+            async with httpx.AsyncClient() as http_client:
+                webhook_payload = {
+                    "type": "callback_request",
+                    "id": callback_db.id,
+                    "timestamp": doc['created_at'],
+                    "name": request.name,
+                    "phone": request.phone,
+                    "urgency": "HIGH"  # Les rappels sont prioritaires
+                }
+                
+                await http_client.post(
+                    N8N_WEBHOOK_URL,
+                    json=webhook_payload,
+                    timeout=10.0
+                )
+                logger.info("Callback webhook sent to n8n")
+                
+        except Exception as e:
+            logger.error(f"Failed to send callback webhook: {str(e)}")
+    
+    return {
+        "success": True,
+        "message": "Callback request received",
+        "id": callback_db.id
+    }
+
+
+@api_router.get("/callback-requests")
+async def get_callback_requests():
+    """
+    Récupère toutes les demandes de rappel (pour admin).
+    """
+    requests = await db.callback_requests.find({}, {"_id": 0}).to_list(1000)
+    return requests
+
+
 @api_router.get("/quote-requests")
 async def get_quote_requests():
     """
