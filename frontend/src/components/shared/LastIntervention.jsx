@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { MapPin, Clock, CheckCircle, Phone } from 'lucide-react';
 import { CONTACT } from '../../data/mock';
 import contentData from '../../data/content_data.json';
@@ -9,16 +9,18 @@ import contentData from '../../data/content_data.json';
  */
 export const LastIntervention = ({ variant = 'default', className = '' }) => {
   const [timeAgo, setTimeAgo] = useState('');
-  const [intervention, setIntervention] = useState(null);
-
-  useEffect(() => {
-    // Sélectionne une intervention aléatoire parmi les données
+  
+  // Sélectionne une intervention aléatoire une seule fois au montage
+  const intervention = useMemo(() => {
     const interventions = contentData.interventions || [];
     if (interventions.length > 0) {
       const randomIndex = Math.floor(Math.random() * interventions.length);
-      setIntervention(interventions[randomIndex]);
+      return interventions[randomIndex];
     }
+    return null;
+  }, []);
 
+  useEffect(() => {
     // Simule un temps écoulé réaliste (entre 30min et 4h)
     const updateTimeAgo = () => {
       const minutes = Math.floor(Math.random() * 210) + 30; // 30 à 240 minutes
