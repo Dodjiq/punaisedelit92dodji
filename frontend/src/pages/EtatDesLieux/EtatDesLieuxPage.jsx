@@ -326,7 +326,7 @@ const EtatDesLieuxPage = () => {
             {CITY_STATS.map((city, index) => (
               <Link 
                 key={city.slug}
-                to={`/ville/${city.slug}`}
+                to={`/traitement-punaises-de-lit/${city.slug}`}
                 className="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 hover:border-[#E31E24]/50 hover:bg-white/10 transition-all"
               >
                 {/* Rang */}
