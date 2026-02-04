@@ -165,6 +165,85 @@ const ArticleTemplate = () => {
                   </p>
                 </div>
 
+                {/* ============================================ */}
+                {/* GRILLE TARIFAIRE ENRICHIE */}
+                {/* ============================================ */}
+                {grille_tarifaire && grille_tarifaire.length > 0 && (
+                  <div className="mt-12 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
+                    <div className="flex items-center gap-3 mb-6">
+                      <div className="w-10 h-10 bg-[#10B981]/20 rounded-xl flex items-center justify-center">
+                        <Euro className="w-5 h-5 text-[#10B981]" />
+                      </div>
+                      <h2 className="text-2xl font-bold text-white">
+                        Grille tarifaire {cityData ? cityData.city_name : '2026'}
+                      </h2>
+                    </div>
+                    
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                      {grille_tarifaire.map((tarif, index) => (
+                        <div 
+                          key={index}
+                          className={`rounded-xl p-5 text-center transition-all hover:scale-105 ${
+                            index === 1 
+                              ? 'bg-[#0066B3]/20 border-2 border-[#0066B3] relative' 
+                              : 'bg-white/5 border border-white/10'
+                          }`}
+                        >
+                          {index === 1 && (
+                            <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#0066B3] text-white text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">
+                              Le + demandé
+                            </div>
+                          )}
+                          <div className="text-sm text-slate-400 mb-1">{tarif.type}</div>
+                          <div className="text-xs text-slate-500 mb-3">{tarif.surface}</div>
+                          <div className={`text-2xl font-bold ${index === 1 ? 'text-[#0066B3]' : 'text-[#10B981]'}`}>
+                            {tarif.prix_min}€ - {tarif.prix_max}€
+                          </div>
+                          <div className="text-xs text-slate-500 mt-2">TTC • Garantie 188j</div>
+                        </div>
+                      ))}
+                    </div>
+                    
+                    <div className="mt-6 pt-6 border-t border-white/10 flex items-center justify-center gap-2 text-slate-400 text-sm">
+                      <CheckCircle className="w-4 h-4 text-[#10B981]" />
+                      Déplacement, diagnostic et certificat inclus
+                    </div>
+                  </div>
+                )}
+
+                {/* ============================================ */}
+                {/* FAQ ARTICLE ENRICHIE */}
+                {/* ============================================ */}
+                {faq_article && faq_article.length > 0 && (
+                  <div className="mt-12 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8">
+                    <div className="flex items-center gap-3 mb-6">
+                      <div className="w-10 h-10 bg-[#E31E24]/20 rounded-xl flex items-center justify-center">
+                        <HelpCircle className="w-5 h-5 text-[#E31E24]" />
+                      </div>
+                      <h2 className="text-2xl font-bold text-white">
+                        Questions fréquentes
+                      </h2>
+                    </div>
+                    
+                    <Accordion type="single" collapsible className="space-y-3">
+                      {faq_article.map((faq, index) => (
+                        <AccordionItem 
+                          key={index} 
+                          value={`faq-${index}`}
+                          className="bg-white/5 border border-white/10 rounded-xl overflow-hidden"
+                        >
+                          <AccordionTrigger className="px-5 py-4 text-left font-semibold text-white hover:no-underline hover:bg-white/5">
+                            {faq.question}
+                          </AccordionTrigger>
+                          <AccordionContent className="px-5 pb-4 text-slate-300">
+                            {faq.answer}
+                          </AccordionContent>
+                        </AccordionItem>
+                      ))}
+                    </Accordion>
+                  </div>
+                )}
+
                 {/* Hub National Link - Important for SEO */}
                 <div className="mt-12 bg-gradient-to-r from-[#E31E24]/10 to-[#E31E24]/5 border border-[#E31E24]/30 rounded-2xl p-6 md:p-8">
                   <div className="flex items-start gap-4">
