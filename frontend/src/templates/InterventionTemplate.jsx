@@ -44,8 +44,19 @@ const InterventionTemplate = () => {
     tags,
     seo_title,
     imageUrl,
-    galleryUrls
+    galleryUrls,
+    // Champs enrichis (contenu long-form)
+    contexte,
+    diagnostic,
+    deroulement_intervention,
+    resultat_detail,
+    conseils_post_traitement,
+    faq_locale,
+    prix_indicatif
   } = intervention;
+
+  // Vérifie si l'intervention a du contenu enrichi
+  const hasEnrichedContent = contexte || diagnostic || deroulement_intervention;
 
   // Vérifier si on a des images pour le slider Avant/Après
   const hasGallery = galleryUrls && galleryUrls.length >= 2;
