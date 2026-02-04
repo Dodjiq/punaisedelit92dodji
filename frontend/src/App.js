@@ -21,6 +21,9 @@ import DevisPage from "./pages/Devis/DevisPage";
 import VillesPage from "./pages/Villes/VillesPage";
 import EquipePage from "./pages/Equipe/EquipePage";
 import AProposPage from "./pages/APropos/AProposPage";
+import TarifsPage from "./pages/Tarifs/TarifsPage";
+import FAQPage from "./pages/FAQ/FAQPage";
+import GlossairePage from "./pages/Glossaire/GlossairePage";
 
 // Templates dynamiques
 import CityTemplate from "./templates/CityTemplate";
@@ -66,6 +69,9 @@ function App() {
             <Route path="/devis" element={<Layout><DevisPage /></Layout>} />
             <Route path="/equipe" element={<Layout><EquipePage /></Layout>} />
             <Route path="/a-propos" element={<Layout><AProposPage /></Layout>} />
+            <Route path="/tarifs" element={<Layout><TarifsPage /></Layout>} />
+            <Route path="/faq" element={<Layout><FAQPage /></Layout>} />
+            <Route path="/glossaire" element={<Layout><GlossairePage /></Layout>} />
             
             {/* Cities Hub */}
             <Route path="/villes" element={<Layout><VillesPage /></Layout>} />
