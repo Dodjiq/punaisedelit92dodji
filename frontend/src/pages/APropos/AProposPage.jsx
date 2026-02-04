@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import { 
   Award, Shield, Clock, MapPin, Phone, Mail,
   CheckCircle, Star, Calendar, Target, Heart,
-  ArrowRight, Users, Building, Leaf, Zap, Eye
+  ArrowRight, Users, Building, Leaf, Zap, Eye,
+  Trophy, Truck, Home, Hotel
 } from 'lucide-react';
 import { Button } from '../../components/ui/button';
 import SEO from '../../components/shared/SEO';
