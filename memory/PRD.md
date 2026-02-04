@@ -196,3 +196,57 @@ Site vitrine "Mobile First" & "SEO Driven" pour un service de traitement des pun
 - **Téléphone**: 07 85 71 62 07
 - **Email**: contact@expertpunaise92.fr
 - **Réseau**: Le Congélo Thermique
+
+---
+
+## CHANGELOG
+
+### 04/02/2026 - Phase 3 Design "2026" Complète
+
+#### ✅ Animations au scroll implémentées
+Système d'animations complètement intégré sur les pages principales :
+
+**Fichiers créés/modifiés :**
+- `/app/frontend/src/styles/animations.css` - Animations CSS (fade-in, slide-up, slide-in-left/right, scale-up, stagger delays, pulse-glow, float, glassmorphism, hover effects)
+- `/app/frontend/src/hooks/useAnimations.js` - Hook personnalisé avec Intersection Observer API
+- Composants `AnimateOnScroll`, `AnimatedNumber` exportés
+
+**Pages avec animations :**
+- `HomePage.jsx` - Toutes les sections animées
+- `TechnologiePage.jsx` - Hero, phases, avantages, comparaison
+- `GarantiePage.jsx` - Hero, garanties, timeline, process
+- `UrgencePage.jsx` - Process urgence, infos critiques, zones
+- `VillesPage.jsx` - Hero, carte interactive, sections risque
+
+**Types d'animations disponibles :**
+| Animation | Description |
+|-----------|-------------|
+| `fade-in` | Fondu simple |
+| `slide-up` | Glissement vers le haut |
+| `slide-in-left` | Glissement depuis la gauche |
+| `slide-in-right` | Glissement depuis la droite |
+| `scale-up` | Effet de zoom |
+| `stagger-1 à 6` | Délais échelonnés |
+
+**Classes CSS utilitaires :**
+- `card-hover` - Effet hover sur cartes
+- `btn-hover-lift` - Effet hover boutons
+- `icon-hover-rotate` - Rotation icônes au hover
+- `img-hover-zoom` - Zoom images au hover
+- `link-underline` - Soulignement animé liens
+- `float` - Animation flottante
+- `pulse-glow` - Pulsation avec glow
+
+### Sessions précédentes
+
+#### 03/02/2026 - SEO Foundation (Phase 1) & E-E-A-T (Phase 2)
+- Meta tags dynamiques avec `react-helmet-async`
+- Schema.org : LocalBusiness, FAQPage, Service, BreadcrumbList
+- Endpoints `/api/sitemap.xml` et `/api/robots.txt`
+- Pages `/equipe` et `/a-propos` créées (contenu placeholder)
+- Composant `SEO.jsx` centralisé
+
+#### 03/06/2026 - Intégration médias
+- Photos professionnelles intégrées
+- Vidéo témoignage Vimeo sur homepage
+- Refonte TrustBar, Footer, FloatingCTA
