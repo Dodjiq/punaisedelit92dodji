@@ -14,6 +14,7 @@ export const Header = () => {
     { label: 'Accueil', path: '/' },
     { label: 'Technologie', path: '/technologie' },
     { label: 'Tarifs', path: '/tarifs' },
+    { label: 'Garantie', path: '/garantie' },
     { label: 'Professionnels', path: '/professionnels' },
     { label: 'FAQ', path: '/faq' },
     { label: 'Villes 92', path: '/villes', submenu: true },

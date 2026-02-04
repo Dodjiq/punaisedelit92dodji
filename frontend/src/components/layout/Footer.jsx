@@ -81,10 +81,31 @@ export const Footer = () => {
               <ul className="space-y-2">
                 {[
                   { label: 'Nos Tarifs', path: '/tarifs' },
+                  { label: 'Notre Garantie', path: '/garantie' },
                   { label: 'FAQ', path: '/faq' },
                   { label: 'Glossaire', path: '/glossaire' },
-                  { label: 'Notre Garantie', path: '/garantie' },
                   { label: 'Certifications', path: '/certifications' }
+                ].map((link) => (
+                  <li key={link.label}>
+                    <Link 
+                      to={link.path}
+                      className="text-gray-400 hover:text-white transition-colors text-sm"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* À propos */}
+            <div>
+              <h4 className="font-bold text-lg mb-4 text-white">À propos</h4>
+              <ul className="space-y-2">
+                {[
+                  { label: 'Notre Équipe', path: '/equipe' },
+                  { label: 'Qui sommes-nous', path: '/a-propos' },
+                  { label: 'Mentions légales', path: '/mentions-legales' }
                 ].map((link) => (
                   <li key={link.label}>
                     <Link 
