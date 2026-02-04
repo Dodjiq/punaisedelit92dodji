@@ -7,6 +7,7 @@ import {
 import { Button } from '../../components/ui/button';
 import AnimatedCounter from '../../components/shared/AnimatedCounter';
 import SEO from '../../components/shared/SEO';
+import { AnimateOnScroll } from '../../hooks/useAnimations';
 import { CONTACT, BRAND, STATS, CITIES } from '../../data/mock';
 
 const UrgencePage = () => {
@@ -111,14 +112,16 @@ const UrgencePage = () => {
       {/* Process d'urgence */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-4">
-              Comment fonctionne notre intervention d'urgence ?
-            </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              Un processus simple et rapide pour vous libérer des punaises de lit au plus vite.
-            </p>
-          </div>
+          <AnimateOnScroll animation="fade-in">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-4">
+                Comment fonctionne notre intervention d'urgence ?
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Un processus simple et rapide pour vous libérer des punaises de lit au plus vite.
+              </p>
+            </div>
+          </AnimateOnScroll>
 
           <div className="grid md:grid-cols-4 gap-6">
             {[
@@ -127,23 +130,25 @@ const UrgencePage = () => {
               { step: 3, icon: FileText, title: 'Diagnostic gratuit', desc: 'Évaluation de l\'infestation et devis immédiat', color: 'bg-[#10B981]' },
               { step: 4, icon: Zap, title: 'Traitement', desc: 'Élimination totale en un seul passage garanti', color: 'bg-orange-500' }
             ].map((item) => (
-              <div key={item.step} className="relative">
-                <div className="bg-gray-50 rounded-2xl p-6 h-full border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                  <div className={`w-12 h-12 ${item.color} rounded-xl flex items-center justify-center text-white font-bold text-xl mb-4`}>
-                    {item.step}
+              <AnimateOnScroll key={item.step} animation="scale-up" delay={item.step}>
+                <div className="relative">
+                  <div className="bg-gray-50 rounded-2xl p-6 h-full border border-gray-100 card-hover">
+                    <div className={`w-12 h-12 ${item.color} rounded-xl flex items-center justify-center text-white font-bold text-xl mb-4`}>
+                      {item.step}
+                    </div>
+                    <div className="w-10 h-10 bg-white shadow-md rounded-lg flex items-center justify-center mb-4">
+                      <item.icon className="w-5 h-5 text-gray-700" />
+                    </div>
+                    <h3 className="text-lg font-bold text-[#1A1A2E] mb-2">{item.title}</h3>
+                    <p className="text-sm text-gray-600">{item.desc}</p>
                   </div>
-                  <div className="w-10 h-10 bg-white shadow-md rounded-lg flex items-center justify-center mb-4">
-                    <item.icon className="w-5 h-5 text-gray-700" />
-                  </div>
-                  <h3 className="text-lg font-bold text-[#1A1A2E] mb-2">{item.title}</h3>
-                  <p className="text-sm text-gray-600">{item.desc}</p>
+                  {item.step < 4 && (
+                    <div className="hidden md:block absolute top-1/2 -right-3 transform -translate-y-1/2">
+                      <ArrowRight className="w-6 h-6 text-gray-300" />
+                    </div>
+                  )}
                 </div>
-                {item.step < 4 && (
-                  <div className="hidden md:block absolute top-1/2 -right-3 transform -translate-y-1/2">
-                    <ArrowRight className="w-6 h-6 text-gray-300" />
-                  </div>
-                )}
-              </div>
+              </AnimateOnScroll>
             ))}
           </div>
         </div>
@@ -153,74 +158,78 @@ const UrgencePage = () => {
       <section className="py-16 md:py-24 bg-gradient-to-b from-red-50 to-white">
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <div className="inline-flex items-center gap-2 bg-[#E31E24]/10 text-[#E31E24] px-4 py-2 rounded-full text-sm font-semibold mb-4">
-                <AlertTriangle className="w-4 h-4" />
-                Information critique
-              </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-6">
-                Pourquoi agir vite est essentiel ?
-              </h2>
-              
-              <div className="space-y-4">
-                {[
-                  {
-                    title: 'Reproduction exponentielle',
-                    desc: 'Une femelle pond 5 à 15 œufs par jour. En 1 mois, une punaise peut engendrer 500 descendants.'
-                  },
-                  {
-                    title: 'Propagation rapide',
-                    desc: 'Les punaises migrent vers les pièces voisines et les appartements adjacents en quelques semaines.'
-                  },
-                  {
-                    title: 'Impact santé',
-                    desc: 'Troubles du sommeil, stress, réactions allergiques... Les conséquences s\'aggravent avec le temps.'
-                  },
-                  {
-                    title: 'Coût croissant',
-                    desc: 'Plus l\'infestation est avancée, plus le traitement est long et coûteux.'
-                  }
-                ].map((item, i) => (
-                  <div key={i} className="flex items-start gap-4 p-4 bg-white rounded-xl border border-red-100">
-                    <div className="w-8 h-8 bg-[#E31E24] rounded-lg flex items-center justify-center flex-shrink-0">
-                      <AlertTriangle className="w-4 h-4 text-white" />
+            <AnimateOnScroll animation="slide-in-left">
+              <div>
+                <div className="inline-flex items-center gap-2 bg-[#E31E24]/10 text-[#E31E24] px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                  <AlertTriangle className="w-4 h-4" />
+                  Information critique
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-6">
+                  Pourquoi agir vite est essentiel ?
+                </h2>
+                
+                <div className="space-y-4">
+                  {[
+                    {
+                      title: 'Reproduction exponentielle',
+                      desc: 'Une femelle pond 5 à 15 œufs par jour. En 1 mois, une punaise peut engendrer 500 descendants.'
+                    },
+                    {
+                      title: 'Propagation rapide',
+                      desc: 'Les punaises migrent vers les pièces voisines et les appartements adjacents en quelques semaines.'
+                    },
+                    {
+                      title: 'Impact santé',
+                      desc: 'Troubles du sommeil, stress, réactions allergiques... Les conséquences s\'aggravent avec le temps.'
+                    },
+                    {
+                      title: 'Coût croissant',
+                      desc: 'Plus l\'infestation est avancée, plus le traitement est long et coûteux.'
+                    }
+                  ].map((item, i) => (
+                    <div key={i} className="flex items-start gap-4 p-4 bg-white rounded-xl border border-red-100 card-hover">
+                      <div className="w-8 h-8 bg-[#E31E24] rounded-lg flex items-center justify-center flex-shrink-0">
+                        <AlertTriangle className="w-4 h-4 text-white" />
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-[#1A1A2E]">{item.title}</h4>
+                        <p className="text-sm text-gray-600">{item.desc}</p>
+                      </div>
                     </div>
-                    <div>
-                      <h4 className="font-semibold text-[#1A1A2E]">{item.title}</h4>
-                      <p className="text-sm text-gray-600">{item.desc}</p>
-                    </div>
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
-            </div>
+            </AnimateOnScroll>
 
             {/* Timeline visuelle */}
-            <div className="bg-[#1A1A2E] rounded-2xl p-8 text-white">
-              <h3 className="text-xl font-bold mb-6">Progression d'une infestation non traitée</h3>
-              <div className="space-y-6">
-                {[
-                  { week: 'Semaine 1', count: '10-50', level: 'Début', color: 'bg-yellow-500', width: '20%' },
-                  { week: 'Semaine 2', count: '50-200', level: 'Légère', color: 'bg-orange-500', width: '35%' },
-                  { week: 'Mois 1', count: '200-500', level: 'Modérée', color: 'bg-orange-600', width: '55%' },
-                  { week: 'Mois 2', count: '500-2000', level: 'Sévère', color: 'bg-red-500', width: '75%' },
-                  { week: 'Mois 3+', count: '2000+', level: 'Critique', color: 'bg-red-700', width: '100%' }
-                ].map((item, i) => (
-                  <div key={i}>
-                    <div className="flex justify-between text-sm mb-2">
-                      <span className="text-gray-400">{item.week}</span>
-                      <span className="font-semibold">{item.count} punaises</span>
+            <AnimateOnScroll animation="slide-in-right">
+              <div className="bg-[#1A1A2E] rounded-2xl p-8 text-white">
+                <h3 className="text-xl font-bold mb-6">Progression d'une infestation non traitée</h3>
+                <div className="space-y-6">
+                  {[
+                    { week: 'Semaine 1', count: '10-50', level: 'Début', color: 'bg-yellow-500', width: '20%' },
+                    { week: 'Semaine 2', count: '50-200', level: 'Légère', color: 'bg-orange-500', width: '35%' },
+                    { week: 'Mois 1', count: '200-500', level: 'Modérée', color: 'bg-orange-600', width: '55%' },
+                    { week: 'Mois 2', count: '500-2000', level: 'Sévère', color: 'bg-red-500', width: '75%' },
+                    { week: 'Mois 3+', count: '2000+', level: 'Critique', color: 'bg-red-700', width: '100%' }
+                  ].map((item, i) => (
+                    <div key={i}>
+                      <div className="flex justify-between text-sm mb-2">
+                        <span className="text-gray-400">{item.week}</span>
+                        <span className="font-semibold">{item.count} punaises</span>
+                      </div>
+                      <div className="h-3 bg-gray-700 rounded-full overflow-hidden">
+                        <div 
+                          className={`h-full ${item.color} rounded-full transition-all duration-1000`}
+                          style={{ width: item.width }}
+                        />
+                      </div>
+                      <div className="text-xs text-gray-500 mt-1">Niveau : {item.level}</div>
                     </div>
-                    <div className="h-3 bg-gray-700 rounded-full overflow-hidden">
-                      <div 
-                        className={`h-full ${item.color} rounded-full transition-all duration-1000`}
-                        style={{ width: item.width }}
-                      />
-                    </div>
-                    <div className="text-xs text-gray-500 mt-1">Niveau : {item.level}</div>
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
-            </div>
+            </AnimateOnScroll>
           </div>
         </div>
       </section>
@@ -228,30 +237,34 @@ const UrgencePage = () => {
       {/* Zones couvertes */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-4">
-              Intervention rapide dans tout le 92
-            </h2>
-            <p className="text-gray-600">Temps d'intervention moyen par ville</p>
-          </div>
+          <AnimateOnScroll animation="fade-in">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mb-4">
+                Intervention rapide dans tout le 92
+              </h2>
+              <p className="text-gray-600">Temps d'intervention moyen par ville</p>
+            </div>
+          </AnimateOnScroll>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {CITIES.map((city) => (
-              <Link 
-                key={city.id}
-                to={`/ville/${city.slug}`}
-                className="bg-gray-50 hover:bg-[#E31E24] group rounded-xl p-4 transition-all duration-300 border border-gray-100 hover:border-[#E31E24]"
-              >
-                <div className="flex items-center gap-3">
-                  <MapPin className="w-5 h-5 text-[#E31E24] group-hover:text-white" />
-                  <div>
-                    <div className="font-semibold text-[#1A1A2E] group-hover:text-white">{city.name}</div>
-                    <div className="text-sm text-gray-500 group-hover:text-white/80">{city.avgResponseTime}</div>
+          <AnimateOnScroll animation="slide-up">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              {CITIES.map((city) => (
+                <Link 
+                  key={city.id}
+                  to={`/ville/${city.slug}`}
+                  className="bg-gray-50 hover:bg-[#E31E24] group rounded-xl p-4 transition-all duration-300 border border-gray-100 hover:border-[#E31E24] card-hover"
+                >
+                  <div className="flex items-center gap-3">
+                    <MapPin className="w-5 h-5 text-[#E31E24] group-hover:text-white" />
+                    <div>
+                      <div className="font-semibold text-[#1A1A2E] group-hover:text-white">{city.name}</div>
+                      <div className="text-sm text-gray-500 group-hover:text-white/80">{city.avgResponseTime}</div>
+                    </div>
                   </div>
-                </div>
-              </Link>
-            ))}
-          </div>
+                </Link>
+              ))}
+            </div>
+          </AnimateOnScroll>
         </div>
       </section>
     </main>
