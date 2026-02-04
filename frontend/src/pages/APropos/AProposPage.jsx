@@ -14,12 +14,14 @@ import { CONTACT, BRAND, STATS } from '../../data/mock';
 // Histoire, valeurs, mission de l'entreprise
 // ============================================
 
-// DONNÉES ENTREPRISE - À REMPLACER PAR LES VRAIES DONNÉES
+// DONNÉES ENTREPRISE
 const COMPANY_DATA = {
   // Histoire
-  founded: "[Année]", // Ex: "2018"
-  story: `[Racontez l'histoire de création de l'entreprise. Comment et pourquoi a-t-elle été fondée ? 
-  Quel problème cherchiez-vous à résoudre ? Quelle est votre expérience dans le domaine ?]`,
+  founded: "2013",
+  story: `Expert Punaise 92 a été fondé en 2013 par François Pulicari, fort de son expérience dans la lutte antiparasitaire. 
+  Face à l'explosion des infestations de punaises de lit en Île-de-France et aux limites des traitements chimiques traditionnels, 
+  François a été parmi les premiers en France à adopter le traitement thermique professionnel. 
+  Aujourd'hui, avec plus de 12 ans d'expérience et une équipe de techniciens certifiés, nous sommes la référence dans les Hauts-de-Seine.`,
   
   // Mission
   mission: "Offrir une solution définitive, écologique et garantie aux problèmes de punaises de lit dans les Hauts-de-Seine.",
@@ -53,11 +55,11 @@ const COMPANY_DATA = {
   
   // Chiffres clés
   stats: {
-    founded: "[Année]",
+    founded: "2013",
     interventions: "2847+",
     satisfaction: "100%",
     guarantee: "188 jours",
-    employees: "[X]",
+    employees: "4",
     cities: "36 villes",
   },
   
