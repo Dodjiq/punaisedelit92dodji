@@ -200,8 +200,8 @@ export const GoogleReviewsSection = ({ variant = 'light', maxReviews = 4 }) => {
           </div>
 
           {/* CTA vers Google */}
-          <div className="text-center mt-8">
-            {GOOGLE_REVIEWS.googleMapsUrl ? (
+          <div className="text-center mt-8 space-y-4">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a 
                 href={GOOGLE_REVIEWS.googleMapsUrl}
                 target="_blank"
@@ -212,14 +212,23 @@ export const GoogleReviewsSection = ({ variant = 'light', maxReviews = 4 }) => {
                     : 'bg-[#1A1A2E] text-white hover:bg-[#2D2D44]'
                 }`}
               >
-                Voir tous les avis sur Google
+                <MapPin className="w-4 h-4" />
+                Voir sur Google Maps
+              </a>
+              <a 
+                href={GOOGLE_REVIEWS.googleReviewUrl || GOOGLE_REVIEWS.googleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold bg-[#E31E24] text-white hover:bg-[#c91920] transition-all"
+              >
+                <Star className="w-4 h-4" />
+                Laisser un avis
                 <ExternalLink className="w-4 h-4" />
               </a>
-            ) : (
-              <p className={`text-sm ${isDark ? 'text-gray-500' : 'text-gray-400'}`}>
-                Fiche Google Business Profile en cours de création
-              </p>
-            )}
+            </div>
+            <p className={`text-sm ${isDark ? 'text-gray-500' : 'text-gray-400'}`}>
+              Votre avis nous aide à améliorer nos services
+            </p>
           </div>
         </div>
       </div>
