@@ -21,6 +21,7 @@ import VideoTestimonial from '../../components/shared/VideoTestimonial';
 import AvailabilityBadge from '../../components/shared/AvailabilityBadge';
 import CallbackForm from '../../components/shared/CallbackForm';
 import LastIntervention from '../../components/shared/LastIntervention';
+import { GoogleReviewsSection, GoogleReviewsBadge } from '../../components/shared/GoogleReviews';
 import { AnimateOnScroll, AnimatedNumber } from '../../hooks/useAnimations';
 import { CONTACT, BRAND, STATS, CITIES, SERVICES, FAQ, TESTIMONIALS } from '../../data/mock';
 
