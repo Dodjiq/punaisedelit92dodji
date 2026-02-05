@@ -396,7 +396,7 @@ async def update_homepage(homepage: Dict[str, Any]):
     Exemple: {"hero": {...}, "stats": {...}, "services": [...]}
     """
     try:
-        content = update_json_section("homepage", homepage)
+        update_json_section("homepage", homepage)
         logger.info("Homepage updated successfully")
         return {"success": True, "message": "Homepage mise à jour", "section": "homepage"}
     except Exception as e:
@@ -409,7 +409,7 @@ async def update_site_config(site_config: Dict[str, Any]):
     Modifier UNIQUEMENT site_config (téléphone, email, garantie, etc.)
     """
     try:
-        content = update_json_section("site_config", site_config)
+        update_json_section("site_config", site_config)
         logger.info("Site config updated successfully")
         return {"success": True, "message": "Site config mis à jour", "section": "site_config"}
     except Exception as e:
@@ -422,7 +422,7 @@ async def update_interventions(interventions: List[Dict[str, Any]]):
     Modifier UNIQUEMENT la liste des interventions.
     """
     try:
-        content = update_json_section("interventions", interventions)
+        update_json_section("interventions", interventions)
         logger.info(f"Interventions updated: {len(interventions)} items")
         return {"success": True, "message": f"{len(interventions)} interventions mises à jour", "section": "interventions"}
     except Exception as e:
@@ -470,7 +470,7 @@ async def update_articles(articles_info: List[Dict[str, Any]]):
     Modifier UNIQUEMENT la liste des articles.
     """
     try:
-        content = update_json_section("articles_info", articles_info)
+        update_json_section("articles_info", articles_info)
         logger.info(f"Articles updated: {len(articles_info)} items")
         return {"success": True, "message": f"{len(articles_info)} articles mis à jour", "section": "articles_info"}
     except Exception as e:
@@ -515,7 +515,7 @@ async def update_cities(cities: List[Dict[str, Any]]):
     Modifier UNIQUEMENT la liste des villes.
     """
     try:
-        content = update_json_section("cities", cities)
+        update_json_section("cities", cities)
         logger.info(f"Cities updated: {len(cities)} items")
         return {"success": True, "message": f"{len(cities)} villes mises à jour", "section": "cities"}
     except Exception as e:
