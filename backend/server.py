@@ -1,5 +1,4 @@
 from fastapi import FastAPI, APIRouter, HTTPException
-from fastapi.responses import Response
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
@@ -527,7 +526,6 @@ async def update_cities(cities: List[Dict[str, Any]]):
 # SEO ENDPOINTS - Sitemap & Robots
 # ============================================
 
-from fastapi.responses import Response
 
 SITE_URL = "https://expert-punaise-de-lit-92.fr"
 
