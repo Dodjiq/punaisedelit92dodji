@@ -172,13 +172,21 @@ export const GoogleReviewsSection = ({ variant = 'light', maxReviews = 4 }) => {
                       <p className={`font-semibold ${isDark ? 'text-white' : 'text-[#1A1A2E]'}`}>
                         {review.author}
                       </p>
-                      <p className={`text-xs ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>
-                        {review.date}
-                      </p>
+                      <div className="flex items-center gap-2">
+                        <p className={`text-xs ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>
+                          {review.date}
+                        </p>
+                        {review.isLocalGuide && (
+                          <span className="text-xs bg-[#0066B3]/10 text-[#0066B3] px-2 py-0.5 rounded-full">
+                            Local Guide
+                          </span>
+                        )}
+                      </div>
                     </div>
                   </div>
                   {review.isVerified && (
-                    <span className="text-xs bg-[#10B981]/10 text-[#10B981] px-2 py-1 rounded-full">
+                    <span className="text-xs bg-[#10B981]/10 text-[#10B981] px-2 py-1 rounded-full flex items-center gap-1">
+                      <CheckCircle className="w-3 h-3" />
                       Vérifié
                     </span>
                   )}
