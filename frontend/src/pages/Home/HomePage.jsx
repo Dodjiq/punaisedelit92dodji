@@ -441,40 +441,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* ===== TESTIMONIALS ===== */}
-      <section className="py-16 md:py-24 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <AnimateOnScroll animation="fade-in">
-            <div className="text-center mb-12">
-              <span className="text-[#E31E24] font-semibold text-sm uppercase tracking-wider">Témoignages</span>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A2E] mt-2 mb-4">
-                Ce que disent nos clients
-              </h2>
-            </div>
-          </AnimateOnScroll>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {TESTIMONIALS.map((testimonial, index) => (
-              <AnimateOnScroll key={testimonial.id} animation="slide-up" delay={index + 1}>
-                <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover h-full">
-                  <div className="flex items-center gap-1 mb-4">
-                    <StarRating rating={testimonial.rating} />
-                  </div>
-                  <p className="text-gray-600 mb-4 italic">&ldquo;{testimonial.text}&rdquo;</p>
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <div className="font-semibold text-gray-900">{testimonial.name}</div>
-                      <div className="text-sm text-gray-500">{testimonial.city}</div>
-                    </div>
-                    <span className="text-xs text-gray-400">{testimonial.date}</span>
-                  </div>
-                </div>
-              </AnimateOnScroll>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ===== VIDEO TESTIMONIAL ===== */}
       <VideoTestimonial />
 
