@@ -10,9 +10,8 @@ import { Star, ExternalLink, MapPin } from 'lucide-react';
 const GOOGLE_REVIEWS = {
   // Informations Google Business Profile
   businessName: "Expert Punaise 92 | Le Congélo Thermique Île-de-France",
-  googleMapsUrl: "https://www.google.com/maps/place/Tous+les+nuisibles+%2F+LeCONGELO+THERMIQUE+Ile-de-France/@48.8973868,2.2476138,17z/data=!3m1!4b1!4m6!3m5!1s0x47e665dba27c73dd:0x476578795b00b89!8m2!3d48.8973868!4d2.2476138",
-  // Même lien pour laisser un avis (l'utilisateur cliquera sur "Avis" depuis la fiche)
-  googleReviewUrl: "https://www.google.com/maps/place/Tous+les+nuisibles+%2F+LeCONGELO+THERMIQUE+Ile-de-France/@48.8973868,2.2476138,17z/data=!3m1!4b1!4m6!3m5!1s0x47e665dba27c73dd:0x476578795b00b89!8m2!3d48.8973868!4d2.2476138",
+  googleMapsUrl: "https://www.google.com/maps/place/Tous+les+nuisibles+%2F+LeCONGELO+THERMIQUE+Ile-de-France/@48.8973903,2.2450335,17z/data=!3m1!4b1!4m6!3m5!1s0x47e665dba27c73dd:0x476578795b00b89!8m2!3d48.8973868!4d2.2476138!16s%2Fg%2F11q41grcfh?entry=ttu&g_ep=EgoyMDI2MDIwMS4wIKXMDSoASAFQAw%3D%3D",
+  googleReviewUrl: "https://www.google.com/maps/place/Tous+les+nuisibles+%2F+LeCONGELO+THERMIQUE+Ile-de-France/@48.8973903,2.2450335,17z/data=!3m1!4b1!4m6!3m5!1s0x47e665dba27c73dd:0x476578795b00b89!8m2!3d48.8973868!4d2.2476138!16s%2Fg%2F11q41grcfh?entry=ttu&g_ep=EgoyMDI2MDIwMS4wIKXMDSoASAFQAw%3D%3D",
   
   // Stats globales (à mettre à jour avec vos vrais avis)
   rating: 5.0,
