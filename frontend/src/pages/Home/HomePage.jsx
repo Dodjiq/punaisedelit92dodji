@@ -478,6 +478,9 @@ const HomePage = () => {
       {/* ===== VIDEO TESTIMONIAL ===== */}
       <VideoTestimonial />
 
+      {/* ===== AVIS GOOGLE ===== */}
+      <GoogleReviewsSection variant="light" maxReviews={4} />
+
       {/* ===== CALLBACK CTA SECTION ===== */}
       <section className="py-16 md:py-20 bg-gradient-to-br from-gray-50 to-white">
         <div className="container mx-auto px-4">
