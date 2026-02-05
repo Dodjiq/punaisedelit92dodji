@@ -13,9 +13,9 @@ const GOOGLE_REVIEWS = {
   googleMapsUrl: "https://www.google.com/maps/place/Tous+les+nuisibles+%2F+LeCONGELO+THERMIQUE+Ile-de-France/@48.8973903,2.2450335,17z/data=!3m1!4b1!4m6!3m5!1s0x47e665dba27c73dd:0x476578795b00b89!8m2!3d48.8973868!4d2.2476138!16s%2Fg%2F11q41grcfh?entry=ttu&g_ep=EgoyMDI2MDIwMS4wIKXMDSoASAFQAw%3D%3D",
   googleReviewUrl: "https://www.google.com/maps/place/Tous+les+nuisibles+%2F+LeCONGELO+THERMIQUE+Ile-de-France/@48.8973903,2.2450335,17z/data=!3m1!4b1!4m6!3m5!1s0x47e665dba27c73dd:0x476578795b00b89!8m2!3d48.8973868!4d2.2476138!16s%2Fg%2F11q41grcfh?entry=ttu&g_ep=EgoyMDI2MDIwMS4wIKXMDSoASAFQAw%3D%3D",
   
-  // Stats globales (à mettre à jour avec vos vrais avis)
+  // Stats globales
   rating: 5.0,
-  totalReviews: 47, // Mettez à jour ce nombre quand vous avez de vrais avis
+  totalReviews: 4,
   
   // Adresse (pour cohérence NAP)
   address: {
@@ -25,34 +25,35 @@ const GOOGLE_REVIEWS = {
     department: "Hauts-de-Seine"
   },
   
-  // Derniers avis (remplacez par vos vrais avis Google)
+  // Vrais avis Google
   reviews: [
     {
-      author: "Marie L.",
+      author: "Sylvain Denri",
       rating: 5,
-      date: "Il y a 2 semaines",
-      text: "Intervention rapide et efficace. L'équipe est très professionnelle et a pris le temps de tout m'expliquer. Plus aucune punaise depuis leur passage !",
+      date: "Il y a 3 mois",
+      text: "Plus de punaises de lit suite à la chauffe, alors que d'autres traitements d'autres entreprises en pulvérisation n'ont rien donné. Un immense merci à François et son équipe !",
+      isVerified: true,
+      isLocalGuide: true,
+    },
+    {
+      author: "Gael Pelerin",
+      rating: 5,
+      date: "Février 2026",
+      text: "Investisseur immobilier à Courbevoie, j'ai fait appel aux services de François pour une infestation dans un de nos logements. L'équipe est efficace et la méthode de traitement thermique est vraiment fiable. Mon choix s'est porté sur une méthode naturelle car nous ne souhaitons pas de chimie dans nos logements et nous sommes très satisfait du résultat. L'intervention est rapide et il suffit d'un passage.",
       isVerified: true,
     },
     {
-      author: "Thomas D.",
+      author: "Martin Kraemer",
       rating: 5,
-      date: "Il y a 1 mois",
-      text: "Excellent service, intervention en urgence le jour même. Prix correct et résultat garanti. Je recommande vivement.",
+      date: "Février 2026",
+      text: "Gérant d'une conciergerie Airbnb à Nanterre nous sommes confrontés régulièrement à des invasions de punaises de lit et après avoir testé plusieurs solutions, je recommande aujourd'hui à tous mes clients l'équipe de François du congélo thermique. C'est simple efficace et surtout le traitement thermique permet de reprendre l'activité quasi instantanément après l'intervention.",
       isVerified: true,
     },
     {
-      author: "Sophie M.",
+      author: "Vincent Martinez",
       rating: 5,
-      date: "Il y a 1 mois",
-      text: "Très satisfaite de l'intervention. Équipe ponctuelle, travail soigné, et surtout efficace ! Merci pour votre réactivité.",
-      isVerified: true,
-    },
-    {
-      author: "Jean-Pierre R.",
-      rating: 5,
-      date: "Il y a 2 mois",
-      text: "Professionnel et efficace. Traitement thermique sans produits chimiques, parfait pour notre famille avec enfants.",
+      date: "Il y a 3 mois",
+      text: "Entreprise très professionnelle",
       isVerified: true,
     },
   ]
