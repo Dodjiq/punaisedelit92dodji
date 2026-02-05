@@ -136,18 +136,16 @@ export const GoogleReviewsSection = ({ variant = 'light', maxReviews = 4 }) => {
             </div>
             
             {/* Lien vers Google Maps */}
-            {GOOGLE_REVIEWS.googleMapsUrl && (
-              <a 
-                href={GOOGLE_REVIEWS.googleMapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-[#0066B3] hover:underline text-sm"
-              >
-                <MapPin className="w-4 h-4" />
-                Voir sur Google Maps
-                <ExternalLink className="w-3 h-3" />
-              </a>
-            )}
+            <a 
+              href={GOOGLE_REVIEWS.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`inline-flex items-center gap-2 hover:underline text-sm ${isDark ? 'text-[#0066B3]' : 'text-[#0066B3]'}`}
+            >
+              <MapPin className="w-4 h-4" />
+              {GOOGLE_REVIEWS.address.street}, {GOOGLE_REVIEWS.address.zipCode} {GOOGLE_REVIEWS.address.city}
+              <ExternalLink className="w-3 h-3" />
+            </a>
           </div>
 
           {/* Liste des avis */}
