@@ -1,5 +1,5 @@
 import React from 'react';
-import { Star, ExternalLink, MapPin } from 'lucide-react';
+import { Star, ExternalLink, MapPin, CheckCircle } from 'lucide-react';
 
 // ============================================
 // WIDGET AVIS GOOGLE - Template E-E-A-T
