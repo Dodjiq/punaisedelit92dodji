@@ -623,9 +623,10 @@ const CityTemplate = () => {
               </Link>
             ))}
 
-            {/* Article Guide */}
+            {/* Articles Guides */}
             <div className="space-y-4">
-              {contentData.articles_info.slice(0, 2).map((article) => (
+              <h3 className="text-lg font-bold text-white mb-4">Guides & Ressources</h3>
+              {contentData.articles_info.slice(0, 4).map((article) => (
                 <Link 
                   key={article.article_slug}
                   to={`/guide/${article.article_slug}`}
@@ -640,17 +641,17 @@ const CityTemplate = () => {
                   </h3>
                   <div className="flex items-center gap-2 text-xs text-slate-500">
                     <Clock className="w-3 h-3" />
-                    {article.temps_lecture}
+                    {article.temps_lecture} min de lecture
                   </div>
                 </Link>
               ))}
               
               {/* CTA vers tous les guides */}
               <Link 
-                to={`/interventions-punaises/${slug}`}
+                to="/faq"
                 className="block text-center py-4 text-[#0066B3] font-medium hover:text-white transition-colors"
               >
-                Voir tous les guides →
+                Voir la FAQ complète →
               </Link>
             </div>
           </div>
