@@ -34,6 +34,7 @@ export const useScrollAnimation = (options = {}) => {
         observer.unobserve(currentRef);
       }
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [options.threshold, options.rootMargin]);
 
   return [ref, isVisible];
