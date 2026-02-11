@@ -123,7 +123,7 @@ async def get_status_checks():
 async def create_quote_request(request: QuoteRequest):
     """
     Endpoint pour recevoir les demandes de devis.
-    Sauvegarde en base + envoi vers webhook n8n.
+    Sauvegarde en base + envoi email + envoi vers webhook n8n.
     """
     logger.info(f"Received quote request from {request.data.firstName} - {request.data.city}")
     
@@ -145,6 +145,33 @@ async def create_quote_request(request: QuoteRequest):
     
     await db.quote_requests.insert_one(doc)
     logger.info(f"Quote request saved to database: {quote_db.id}")
+    
+    # Envoyer email via Resend
+    email_sent = False
+    try:
+        resend.emails.send({
+            "from": "Expert Punaise 92 <onboarding@resend.dev>",
+            "to": [EMAIL_TO],
+            "subject": f"🔴 Nouvelle demande de devis - {request.data.firstName} ({request.data.city})",
+            "html": f"""
+            <h2>Nouvelle demande de devis</h2>
+            <table style="border-collapse: collapse; width: 100%;">
+                <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Prénom</strong></td><td style="padding: 8px; border: 1px solid #ddd;">{request.data.firstName}</td></tr>
+                <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Téléphone</strong></td><td style="padding: 8px; border: 1px solid #ddd;"><a href="tel:{request.data.phone}">{request.data.phone}</a></td></tr>
+                <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Ville</strong></td><td style="padding: 8px; border: 1px solid #ddd;">{request.data.city}</td></tr>
+                <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Type de bien</strong></td><td style="padding: 8px; border: 1px solid #ddd;">{request.data.propertyType}</td></tr>
+                <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Niveau d'infestation</strong></td><td style="padding: 8px; border: 1px solid #ddd;">{request.data.infestationLevel}</td></tr>
+                <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Page source</strong></td><td style="padding: 8px; border: 1px solid #ddd;">{request.metadata.page}</td></tr>
+                <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Date</strong></td><td style="padding: 8px; border: 1px solid #ddd;">{doc['timestamp']}</td></tr>
+            </table>
+            <br>
+            <p><a href="tel:{request.data.phone}" style="background-color: #E31E24; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">📞 Appeler maintenant</a></p>
+            """
+        })
+        email_sent = True
+        logger.info(f"Email sent to {EMAIL_TO}")
+    except Exception as e:
+        logger.error(f"Failed to send email: {str(e)}")
     
     # Envoyer vers n8n webhook si configuré
     webhook_response = None
@@ -186,14 +213,15 @@ async def create_quote_request(request: QuoteRequest):
     # Mettre à jour le statut webhook
     await db.quote_requests.update_one(
         {"id": quote_db.id},
-        {"$set": {"webhook_sent": webhook_sent, "webhook_response": webhook_response}}
+        {"$set": {"webhook_sent": webhook_sent, "webhook_response": webhook_response, "email_sent": email_sent}}
     )
     
     return {
         "success": True,
         "message": "Quote request received",
         "id": quote_db.id,
-        "webhook_sent": webhook_sent
+        "webhook_sent": webhook_sent,
+        "email_sent": email_sent
     }
 
 
