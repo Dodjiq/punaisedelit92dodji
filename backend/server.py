@@ -11,10 +11,15 @@ from typing import List, Optional, Dict, Any
 import uuid
 from datetime import datetime, timezone
 import httpx
+import resend
 
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
+
+# Resend configuration
+resend.api_key = os.environ.get('RESEND_API_KEY')
+EMAIL_TO = "contact@lecongelo.fr"
 
 # MongoDB connection
 mongo_url = os.environ['MONGO_URL']
