@@ -64,7 +64,7 @@ class QuoteRequestMetadata(BaseModel):
     userAgent: str
 
 class QuoteRequest(BaseModel):
-    timestamp: str
+    timestamp: Optional[str] = None
     source: str
     data: QuoteRequestData
     metadata: QuoteRequestMetadata
