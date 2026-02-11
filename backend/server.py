@@ -249,7 +249,7 @@ class CallbackRequestDB(BaseModel):
 async def create_callback_request(request: CallbackRequest):
     """
     Endpoint pour recevoir les demandes de rappel immédiat.
-    Ultra simple : nom + téléphone → notification pour rappel.
+    Ultra simple : nom + téléphone → notification email pour rappel.
     """
     logger.info(f"Callback request from {request.name} - {request.phone}")
     
@@ -266,6 +266,35 @@ async def create_callback_request(request: CallbackRequest):
     
     await db.callback_requests.insert_one(doc)
     logger.info(f"Callback request saved: {callback_db.id}")
+    
+    # Envoyer email via Resend (URGENT)
+    email_sent = False
+    try:
+        resend.emails.send({
+            "from": "Expert Punaise 92 <onboarding@resend.dev>",
+            "to": [EMAIL_TO],
+            "subject": f"🚨 URGENT - Demande de rappel - {request.name}",
+            "html": f"""
+            <div style="background-color: #E31E24; color: white; padding: 20px; text-align: center;">
+                <h1>⚡ DEMANDE DE RAPPEL URGENT</h1>
+            </div>
+            <div style="padding: 20px;">
+                <h2>Un client demande à être rappelé immédiatement !</h2>
+                <table style="border-collapse: collapse; width: 100%; margin: 20px 0;">
+                    <tr><td style="padding: 12px; border: 1px solid #ddd; background: #f5f5f5;"><strong>Nom</strong></td><td style="padding: 12px; border: 1px solid #ddd; font-size: 18px;">{request.name}</td></tr>
+                    <tr><td style="padding: 12px; border: 1px solid #ddd; background: #f5f5f5;"><strong>Téléphone</strong></td><td style="padding: 12px; border: 1px solid #ddd; font-size: 20px; font-weight: bold;"><a href="tel:{request.phone}" style="color: #E31E24;">{request.phone}</a></td></tr>
+                    <tr><td style="padding: 12px; border: 1px solid #ddd; background: #f5f5f5;"><strong>Date/Heure</strong></td><td style="padding: 12px; border: 1px solid #ddd;">{doc['created_at']}</td></tr>
+                </table>
+                <p style="text-align: center;">
+                    <a href="tel:{request.phone}" style="background-color: #E31E24; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-size: 18px; display: inline-block;">📞 APPELER {request.name.upper()}</a>
+                </p>
+            </div>
+            """
+        })
+        email_sent = True
+        logger.info(f"Urgent callback email sent to {EMAIL_TO}")
+    except Exception as e:
+        logger.error(f"Failed to send callback email: {str(e)}")
     
     # Envoyer vers n8n webhook si configuré (même webhook que les devis)
     if N8N_WEBHOOK_URL:
@@ -293,7 +322,8 @@ async def create_callback_request(request: CallbackRequest):
     return {
         "success": True,
         "message": "Callback request received",
-        "id": callback_db.id
+        "id": callback_db.id,
+        "email_sent": email_sent
     }
 
 
