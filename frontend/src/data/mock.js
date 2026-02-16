@@ -207,28 +207,32 @@ export const SERVICES = [
     title: "Urgence 24h/7j",
     description: "Intervention express en moins de 2 heures, 7 jours sur 7",
     icon: "AlertCircle",
-    features: ["Disponibilité permanente", "Diagnostic gratuit sur place", "Devis immédiat"]
+    features: ["Disponibilité permanente", "Diagnostic gratuit sur place", "Devis immédiat"],
+    link: '/urgence#formulaire-rappel'
   },
   {
     id: "thermique",
     title: "Traitement Thermique",
     description: "Technologie HugeTri400 - Élimination par la chaleur (58°C-88°C)",
     icon: "Flame",
-    features: ["100% écologique", "Sans produits chimiques", "1 seul passage"]
+    features: ["100% écologique", "Sans produits chimiques", "1 seul passage"],
+    link: "/technologie"
   },
   {
     id: "garantie",
     title: "Garantie 188 Jours",
     description: "Contrat de résultat unique en Europe",
     icon: "Shield",
-    features: ["Retraitement gratuit si besoin", "Certificat de traitement", "Suivi personnalisé"]
+    features: ["Retraitement gratuit si besoin", "Certificat de traitement", "Suivi personnalisé"],
+    link: "/garantie"
   },
   {
     id: "pro",
     title: "Solutions Professionnels",
     description: "Offres dédiées hôtels, Airbnb, syndics et gestionnaires",
     icon: "Building",
-    features: ["Discrétion sur demande", "Interventions planifiées", "Continuité d'exploitation"]
+    features: ["Discrétion sur demande", "Interventions planifiées", "Continuité d'exploitation"],
+    link: "/professionnels"
   }
 ];
 
