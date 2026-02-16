@@ -399,7 +399,7 @@ const AProposPage = () => {
             </h2>
             <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
               Notre équipe intervient dans les 36 communes du département des Hauts-de-Seine. 
-              Intervention en moins de 2h dans la plupart des villes.
+              Intervention très rapide après validation de votre devis dans la plupart des villes.
             </p>
 
             <div className="bg-gray-50 rounded-2xl p-8 mb-8">

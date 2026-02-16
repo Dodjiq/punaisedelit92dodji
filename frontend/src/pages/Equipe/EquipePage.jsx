@@ -264,7 +264,7 @@ const EquipePage = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
             {[
               { icon: Shield, title: "Certifiés", desc: "Tous nos techniciens sont certifiés Certibiocide et formés HugeTri400", color: "text-[#E31E24]", bg: "bg-[#E31E24]/10" },
-              { icon: Clock, title: "Réactifs", desc: "Intervention en moins de 2h dans tout le département 92", color: "text-[#0066B3]", bg: "bg-[#0066B3]/10" },
+              { icon: Clock, title: "Réactifs", desc: "Intervention très rapide après validation de votre devis dans tout le département 92", color: "text-[#0066B3]", bg: "bg-[#0066B3]/10" },
               { icon: Award, title: "Garantis", desc: "188 jours de garantie avec retraitement gratuit si nécessaire", color: "text-[#10B981]", bg: "bg-[#10B981]/10" },
               { icon: Users, title: "Disponibles", desc: "Équipe disponible 7j/7 de 7h à 20h pour vos urgences", color: "text-orange-500", bg: "bg-orange-100" },
             ].map((item, i) => (
