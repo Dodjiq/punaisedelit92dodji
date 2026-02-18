@@ -107,7 +107,7 @@ const HomePage = () => {
                 </div>
                 <div className="text-left">
                   <div className="font-bold text-gray-900">Intervention</div>
-                  <div className="text-sm text-gray-500">En moins de 2h</div>
+                  <div className="text-sm text-gray-500">Trés rapide</div>
                 </div>
               </div>
               <div className="flex items-center gap-2">

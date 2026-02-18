@@ -388,7 +388,7 @@ const InterventionTemplate = () => {
                   Même situation chez vous ?
                 </h3>
                 <p className="text-white/90 text-sm mb-6">
-                  Notre équipe intervient en moins de 2h à {city_name} avec la même technologie HugeTri400™.
+                  Notre équipe trés rapidement à {city_name} avec la même technologie HugeTri400™.
                 </p>
 
                 <a 

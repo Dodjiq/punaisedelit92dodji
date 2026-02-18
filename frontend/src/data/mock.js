@@ -205,7 +205,7 @@ export const SERVICES = [
   {
     id: "urgence",
     title: "Urgence 24h/7j",
-    description: "Intervention express en moins de 2 heures, 7 jours sur 7",
+    description: "Intervention trés rapide, 7 jours sur 7",
     icon: "AlertCircle",
     features: ["Disponibilité permanente", "Diagnostic gratuit sur place", "Devis immédiat"],
     link: '/urgence#formulaire-rappel'
@@ -313,7 +313,7 @@ export const FAQ = [
   },
   {
     question: "Intervenez-vous dans tout le 92 ?",
-    answer: "Oui, nous couvrons l'intégralité des Hauts-de-Seine : Boulogne-Billancourt, Nanterre, Asnières, Colombes, Courbevoie, Rueil-Malmaison, Issy-les-Moulineaux, Levallois-Perret et toutes les autres communes. Intervention sous 2h maximum."
+    answer: "Oui, nous couvrons l'intégralité des Hauts-de-Seine : Boulogne-Billancourt, Nanterre, Asnières, Colombes, Courbevoie, Rueil-Malmaison, Issy-les-Moulineaux, Levallois-Perret et toutes les autres communes. Intervention Trés rapide."
   }
 ];
 
