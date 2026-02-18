@@ -85,6 +85,55 @@ const GarantiePage = () => {
         </div>
       </section>
 
+      {/* Important : Conditions de garantie */}
+{/* <section className="py-12 bg-amber-50 border-y border-amber-200">
+  <div className="container mx-auto px-4">
+    <AnimateOnScroll animation="fade-in">
+      <div className="max-w-4xl mx-auto">
+        <div className="flex items-start gap-4 bg-white p-6 rounded-xl border-2 border-amber-300 shadow-sm">
+          <div className="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center flex-shrink-0">
+            <Shield className="w-6 h-6 text-amber-600" />
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-[#1A1A2E] mb-3">
+              Conditions de la garantie
+            </h3>
+            <div className="space-y-2 text-gray-700">
+              <p>
+                <strong>Notre garantie couvre uniquement les punaises persistantes du traitement initial.</strong> 
+                Si une nouvelle infestation est importée de l'extérieur (voyage, meuble d'occasion, visiteur), 
+                elle n'est pas couverte par la garantie.
+              </p>
+              <p className="text-sm bg-amber-50 p-3 rounded-lg border border-amber-200">
+                💡 <strong>Pourquoi nous le savons rapidement :</strong> N'utilisant pas de produits chimiques rémanents, 
+                toute punaise encore présente après notre traitement thermique recommence à vivre normalement immédiatement. 
+                <strong> Un éventuel problème se manifeste donc dans les 10 premiers jours</strong>, 
+                pas 6 mois après.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </AnimateOnScroll>
+  </div>
+</section> */}
+{/* Note importante */}
+<section className="py-8 bg-gray-50">
+  <div className="container mx-auto px-4">
+    <div className="max-w-3xl mx-auto">
+      <div className="flex items-start gap-3 text-sm text-gray-600 bg-white p-4 rounded-lg border border-gray-200">
+        <Shield className="w-5 h-5 text-[#10B981] flex-shrink-0 mt-0.5" />
+        <p>
+          <strong className="text-[#1A1A2E]">Important :</strong> La garantie couvre uniquement les punaises persistantes du traitement initial. 
+          Une nouvelle infestation importée de l'extérieur n'est pas couverte. 
+          Grâce à notre traitement thermique sans produits chimiques rémanents, 
+          tout problème se manifeste dans les 10 premiers jours, pas 6 mois après.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
       {/* Pourquoi 188 jours */}
       <section className="py-16 md:py-24 bg-gray-50">
         <div className="container mx-auto px-4">

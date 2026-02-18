@@ -19,12 +19,12 @@ import { CONTACT, BRAND } from '../../data/mock';
 
 // Données tarifaires structurées pour SEO
 const TARIFS_PARTICULIERS = [
-  { surface: '1 à 15 m²', prix: '988€ TTC', description: 'Studio, chambre isolée' },
-  { surface: '16 à 25 m²', prix: '1 188€ TTC', description: 'T1, petit appartement' },
-  { surface: '26 à 35 m²', prix: '1 388€ TTC', description: 'T2, appartement standard' },
-  { surface: '36 à 45 m²', prix: '1 688€ TTC', description: 'T3, grand appartement' },
-  { surface: '46 à 55 m²', prix: '1 888€ TTC', description: 'T4, appartement familial' },
-  { surface: '56 à 65 m²', prix: '2 288€ TTC', description: 'T5+, grande surface' },
+  { surface: '1 à 15 m²', prix: '1 188€ HT', description: 'Studio, chambre isolée' },
+  { surface: '16 à 25 m²', prix: '1 388€ HT', description: 'T1, petit appartement' },
+  { surface: '26 à 35 m²', prix: '1 588€ HT', description: 'T2, appartement standard' },
+  { surface: '36 à 45 m²', prix: '1 888€ HT', description: 'T3, grand appartement' },
+  { surface: '46 à 55 m²', prix: '2 078 HT', description: 'T4, appartement familial' },
+  { surface: '56 à 65 m²', prix: '2 488€ HT', description: 'T5+, grande surface' },
 ];
 
 const TARIFS_PROS = [
@@ -194,9 +194,8 @@ const TarifsPage = () => {
                 <div>
                   <h3 className="font-bold text-[#1A1A2E] mb-2">Comment sont calculés nos tarifs ?</h3>
                   <p className="text-gray-600 text-sm mb-4">
-                    Ces tarifs indicatifs sont basés sur un logement standard : propre, rangé, meublé sans surcharge, 
-                    hauteur sous plafond de 2,40m, dans un rayon de 50km. Un devis personnalisé confirme le tarif 
-                    exact après diagnostic gratuit sur place.
+                    Ces tarifs indicatifs sont basés sur un logement standard : RDC, propre, non meublé, hauteur sous plafond de 2,40m, dans un rayon de 50km du siège, pour un volume d’une chauffe
+                    . Un devis personnalisé confirme le tarif exact après diagnostic gratuit sur place.
                   </p>
                   <div className="grid md:grid-cols-3 gap-4 text-sm">
                     <div className="flex items-center gap-2">

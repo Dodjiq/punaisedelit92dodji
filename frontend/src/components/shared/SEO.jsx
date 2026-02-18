@@ -10,7 +10,7 @@ import { Helmet } from 'react-helmet-async';
 const BUSINESS_DATA = {
   name: "Expert Punaise 92",
   legalName: "Expert Punaise 92 - Le Congélo Thermique",
-  description: "Traitement thermique professionnel des punaises de lit dans les Hauts-de-Seine (92). Intervention en moins de 2h, garantie 188 jours.",
+  description: "Traitement thermique professionnel des punaises de lit dans les Hauts-de-Seine (92). Intervention très rapide après validation de votre devis, garantie 188 jours.",
   url: "https://expert-punaise-de-lit-92.fr",
   telephone: "+33785716207",
   email: "contact@expertpunaise92.fr",

@@ -327,7 +327,7 @@ const ArticleTemplate = () => {
                   Besoin d&apos;un expert ?
                 </h3>
                 <p className="text-white/90 text-sm mb-6">
-                  Notre équipe intervient en moins de 2h dans tout le 92. Diagnostic gratuit et devis immédiat.
+                  Notre équipe trés rapidement dans tout le 92. Diagnostic gratuit et devis immédiat.
                 </p>
 
                 <a 
