@@ -33,7 +33,7 @@ const HomePage = () => {
     <main className="overflow-hidden">
       <SEO 
         title="Traitement Punaises de Lit Hauts-de-Seine (92) - Intervention 2h"
-        description="Expert en élimination des punaises de lit dans le 92. Traitement thermique HugeTri400 garanti 188 jours. Intervention en moins de 2h. Devis gratuit."
+        description="Expert en élimination des punaises de lit dans le 92. Traitement thermique HugeTri400 garanti 188 jours. Intervention très rapide après validation de votre devis. Devis gratuit."
         canonical="/"
         faqs={homeFaqs}
         service={{
@@ -71,7 +71,7 @@ const HomePage = () => {
             {/* Subtitle */}
             <p className="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
               Traitement thermique professionnel <strong>HugeTri400</strong> - Sans produits chimiques, 
-              en <strong>1 seul passage</strong>. Intervention en moins de 2h dans tout les Hauts-de-Seine.
+              en <strong>1 seul passage</strong>. Intervention très rapide après validation de votre devis dans tout les Hauts-de-Seine.
             </p>
 
             {/* CTA Buttons */}
@@ -107,7 +107,7 @@ const HomePage = () => {
                 </div>
                 <div className="text-left">
                   <div className="font-bold text-gray-900">Intervention</div>
-                  <div className="text-sm text-gray-500">En moins de 2h</div>
+                  <div className="text-sm text-gray-500">Trés rapide</div>
                 </div>
               </div>
               <div className="flex items-center gap-2">
@@ -263,7 +263,7 @@ const HomePage = () => {
                   {[
                     'Équipe formée et certifiée',
                     'Techniciens expérimentés et équipés',
-                    'Intervention en moins de 2h',
+                    'Intervention très rapide après validation de votre devis',
                     'Suivi personnalisé post-intervention'
                   ].map((item, i) => (
                     <li key={i} className="flex items-center gap-3">
@@ -340,7 +340,7 @@ const HomePage = () => {
                 Nous intervenons dans tout le 92
               </h2>
               <p className="text-gray-600 max-w-2xl mx-auto">
-                {CITIES.length} villes couvertes avec intervention en moins de 2h. Cliquez sur votre ville pour plus d&apos;informations.
+                {CITIES.length} villes couvertes, et aussi l’Île-de-France et les départements limitrophes, avec une intervention très rapide après validation de votre devis. Cliquez sur votre ville pour plus d’informations.
               </p>
             </div>
           </AnimateOnScroll>

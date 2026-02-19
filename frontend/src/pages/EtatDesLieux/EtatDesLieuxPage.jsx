@@ -687,7 +687,7 @@ const EtatDesLieuxPage = () => {
                     Diagnostic gratuit
                   </div>
                   <div className="text-slate-400 mb-6">
-                    Intervention en moins de 2h dans tout le 92
+                    Intervention très rapide après validation de votre devis dans tout le 92
                   </div>
                   <a 
                     href={`tel:${CONTACT.phone}`}
@@ -740,7 +740,7 @@ const EtatDesLieuxPage = () => {
           </h2>
           <p className="text-slate-400 mb-8">
             Expert Punaise 92 intervient dans toutes les villes des Hauts-de-Seine. 
-            Diagnostic gratuit, intervention en moins de 2h, garantie 188 jours.
+            Diagnostic gratuit, Intervention très rapide après validation de votre devis, garantie 188 jours.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
